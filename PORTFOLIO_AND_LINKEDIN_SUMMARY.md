@@ -10,8 +10,7 @@
 
 | Screen | Preview | Feature Highlights |
 | :--- | :--- | :--- |
-| **Home Portal (Desktop)** | ![Home Portal Desktop](./portfolio_assets/01-home-desktop.png) | Live PHT clock, Open-Meteo Rosales weather, PHP/USD FX rate, Rosales Presidencia hero backdrop, Service Search, Rosales at a Glance (`66,711` residents, `37` barangays), Transparency Dashboard, Weather & Leaflet Map, Landmarks, Mayors Timeline, Leadership, and Emergency Hotlines. |
-| **Home Portal (Mobile 390×844)** | ![Home Portal Mobile](./portfolio_assets/20-home-mobile-390x844.png) | Responsive mobile-first header, emergency hotline ticker, `EN / FIL / ILO` language switcher, and stacked hero CTAs + service finder. |
+| **Home Portal (Desktop)** | ![Home Portal Desktop](./portfolio_assets/01-home-desktop.png) | Live PHT clock, Open-Meteo Rosales weather, PHP/USD FX rate, Rosales Presidencia hero backdrop, Service Search, and quick access links (`1440×900` PC viewport). |
 | **Highlight-to-Report Popover** | ![Highlight-to-Report Popover](./portfolio_assets/19-highlight-to-report-popover.png) | Site-wide text selection floating pill (`Report Incorrect Info` / `Add Info`) that infers the active portal section and autofills `#feedback-form` across pages via `sessionStorage` + URL query fallback. |
 
 ### Municipal Services & Detail Pages
