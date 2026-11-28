@@ -733,6 +733,15 @@
       selectedIndex = -1;
     }
 
+    // Auto-run search when navigated via ?q= (Schema.org WebSite SearchAction)
+    try {
+      const urlQuery = new URLSearchParams(window.location.search).get('q');
+      if (urlQuery && urlQuery.trim().length >= 2) {
+        input.value = urlQuery.trim();
+        performSearch(urlQuery.trim());
+      }
+    } catch (_) {}
+
     // Handle keyboard navigation
     input.addEventListener('keydown', function (e) {
       const items = dropdown.querySelectorAll('.search-result-item, .search-suggestion-item');
