@@ -5,6 +5,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 ## [Unreleased]
 
 ### Added
+- **Official Forms & National Portals Hub** (`services/forms.html`, `assets/js/forms-hub.js`, `assets/css/ui-enhancements.css`): added searchable, category-filterable directory of 15 verified Philippine national agency portals (PSAHelpline, PSA, DTI BNRS, BIR, BLGF, PhilHealth, Pag-IBIG, SSS, eFOI, COA, PhilGEPS) and LGU Rosales printable checklists, linked from `services/index.html` and `assets/js/global-search.js`.
 - **Real Property Tax (Amilyar) & Cedula Estimator** (`services/rpt-estimator.html`, `assets/js/rpt-estimator.js`): added dual-tab RA 7160 statutory calculator (Sec. 218 assessment levels, Sec. 233(a) 1% Basic RPT + Sec. 235 1% SEF, Sec. 250–251 quarterly & prompt-payment cap; Sec. 157 Individual & Sec. 158 Corporate Cedula) with links from `services/tax-payments.html` and `assets/js/global-search.js`.
 
 ### Fixed
