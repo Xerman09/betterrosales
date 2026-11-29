@@ -5146,3 +5146,33 @@
     scroll-snap-align: start;
   }
 }
+
+
+/* --------------------------------------------------------------------------
+   QA Fix #7: Align mobile/tablet menu toggle right & hide Ctrl+K on touch
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px), (hover: none) {
+  .gs-trigger-kbd {
+    display: none !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .site-header .header-inner {
+    justify-content: flex-start !important;
+    gap: 8px;
+  }
+
+  .site-header .header-actions {
+    margin-left: auto;
+    order: 2;
+    gap: 6px;
+  }
+
+  .site-header .mobile-menu-toggle {
+    order: 3;
+    margin-left: 2px;
+    min-width: 38px;
+    min-height: 38px;
+  }
+}
