@@ -2,482 +2,482 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://betterrosales.org/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/" />
-    <lastmod>2026-11-23</lastmod>
+    <loc>https://betterrosales.vercel.app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/services/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/services/" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/services/?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/services/?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/services/" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/services/" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/services/?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/services/?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/services/" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/budget/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/budget/" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/budget/?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/budget/?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/budget/" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/budget/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/budget/" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/budget/?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/budget/?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/budget/" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/government/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/government/" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/government/?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/government/?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/government/" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/government/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/government/" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/government/?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/government/?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/government/" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/news/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/news/" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/news/?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/news/?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/news/" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/news/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/news/" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/news/?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/news/?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/news/" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/services/business</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/services/business" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/services/business?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/services/business?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/services/business" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/services/business</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/services/business" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/services/business?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/services/business?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/services/business" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/services/certificates</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/services/certificates" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/services/certificates?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/services/certificates?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/services/certificates" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/services/certificates</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/services/certificates" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/services/certificates?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/services/certificates?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/services/certificates" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/services/health</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/services/health" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/services/health?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/services/health?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/services/health" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/services/health</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/services/health" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/services/health?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/services/health?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/services/health" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/services/social-services</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/services/social-services" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/services/social-services?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/services/social-services?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/services/social-services" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/services/social-services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/services/social-services" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/services/social-services?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/services/social-services?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/services/social-services" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/services/tax-payments</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/services/tax-payments" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/services/tax-payments?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/services/tax-payments?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/services/tax-payments" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/services/tax-payments</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/services/tax-payments" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/services/tax-payments?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/services/tax-payments?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/services/tax-payments" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/statistics/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/statistics/" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/statistics/?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/statistics/?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/statistics/" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/statistics/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/statistics/" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/statistics/?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/statistics/?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/statistics/" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/contact/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/contact/" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/contact/?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/contact/?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/contact/" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/contact/" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/contact/?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/contact/?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/contact/" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/faq/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/faq/" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/faq/?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/faq/?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/faq/" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/faq/" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/faq/?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/faq/?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/faq/" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/government/officials</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/government/officials" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/government/officials?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/government/officials?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/government/officials" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/government/officials</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/government/officials" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/government/officials?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/government/officials?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/government/officials" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/legislative/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/legislative/" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/legislative/?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/legislative/?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/legislative/" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/legislative/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/legislative/" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/legislative/?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/legislative/?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/legislative/" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/legislative/ordinance-framework</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/legislative/ordinance-framework" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/legislative/ordinance-framework?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/legislative/ordinance-framework?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/legislative/ordinance-framework" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/legislative/ordinance-framework</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/legislative/ordinance-framework" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/legislative/ordinance-framework?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/legislative/ordinance-framework?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/legislative/ordinance-framework" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/legislative/resolution-framework</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/legislative/resolution-framework" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/legislative/resolution-framework?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/legislative/resolution-framework?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/legislative/resolution-framework" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/legislative/resolution-framework</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/legislative/resolution-framework" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/legislative/resolution-framework?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/legislative/resolution-framework?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/legislative/resolution-framework" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/services/agriculture</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/services/agriculture" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/services/agriculture?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/services/agriculture?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/services/agriculture" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/services/agriculture</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/services/agriculture" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/services/agriculture?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/services/agriculture?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/services/agriculture" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/services/education</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/services/education" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/services/education?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/services/education?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/services/education" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/services/education</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/services/education" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/services/education?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/services/education?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/services/education" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/services/environment</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/services/environment" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/services/environment?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/services/environment?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/services/environment" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/services/environment</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/services/environment" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/services/environment?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/services/environment?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/services/environment" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/services/infrastructure</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/services/infrastructure" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/services/infrastructure?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/services/infrastructure?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/services/infrastructure" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/services/infrastructure</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/services/infrastructure" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/services/infrastructure?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/services/infrastructure?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/services/infrastructure" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/services/public-safety</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/services/public-safety" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/services/public-safety?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/services/public-safety?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/services/public-safety" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/services/public-safety</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/services/public-safety" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/services/public-safety?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/services/public-safety?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/services/public-safety" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/birth-certificate</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/birth-certificate" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/birth-certificate?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/birth-certificate?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/birth-certificate" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/birth-certificate</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/birth-certificate" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/birth-certificate?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/birth-certificate?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/birth-certificate" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/business-permits-licensing</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/business-permits-licensing" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/business-permits-licensing?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/business-permits-licensing?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/business-permits-licensing" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/business-permits-licensing</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/business-permits-licensing" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/business-permits-licensing?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/business-permits-licensing?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/business-permits-licensing" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/civil-registrar</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/civil-registrar" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/civil-registrar?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/civil-registrar?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/civil-registrar" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/civil-registrar</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/civil-registrar" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/civil-registrar?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/civil-registrar?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/civil-registrar" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/death-certificate</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/death-certificate" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/death-certificate?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/death-certificate?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/death-certificate" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/death-certificate</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/death-certificate" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/death-certificate?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/death-certificate?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/death-certificate" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/general-services</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/general-services" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/general-services?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/general-services?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/general-services" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/general-services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/general-services" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/general-services?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/general-services?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/general-services" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/human-resource-management</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/human-resource-management" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/human-resource-management?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/human-resource-management?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/human-resource-management" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/human-resource-management</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/human-resource-management" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/human-resource-management?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/human-resource-management?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/human-resource-management" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/marriage-certificate</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/marriage-certificate" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/marriage-certificate?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/marriage-certificate?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/marriage-certificate" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/marriage-certificate</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/marriage-certificate" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/marriage-certificate?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/marriage-certificate?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/marriage-certificate" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/mswdo</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/mswdo" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/mswdo?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/mswdo?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/mswdo" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/mswdo</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/mswdo" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/mswdo?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/mswdo?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/mswdo" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/mswdo-services</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/mswdo-services" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/mswdo-services?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/mswdo-services?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/mswdo-services" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/mswdo-services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/mswdo-services" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/mswdo-services?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/mswdo-services?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/mswdo-services" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/municipal-accounting</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/municipal-accounting" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/municipal-accounting?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/municipal-accounting?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/municipal-accounting" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/municipal-accounting</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/municipal-accounting" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/municipal-accounting?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/municipal-accounting?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/municipal-accounting" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/municipal-agriculture</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/municipal-agriculture" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/municipal-agriculture?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/municipal-agriculture?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/municipal-agriculture" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/municipal-agriculture</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/municipal-agriculture" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/municipal-agriculture?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/municipal-agriculture?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/municipal-agriculture" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/municipal-assessor</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/municipal-assessor" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/municipal-assessor?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/municipal-assessor?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/municipal-assessor" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/municipal-assessor</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/municipal-assessor" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/municipal-assessor?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/municipal-assessor?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/municipal-assessor" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/municipal-budget</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/municipal-budget" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/municipal-budget?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/municipal-budget?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/municipal-budget" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/municipal-budget</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/municipal-budget" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/municipal-budget?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/municipal-budget?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/municipal-budget" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/municipal-civil-registrar</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/municipal-civil-registrar" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/municipal-civil-registrar?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/municipal-civil-registrar?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/municipal-civil-registrar" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/municipal-civil-registrar</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/municipal-civil-registrar" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/municipal-civil-registrar?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/municipal-civil-registrar?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/municipal-civil-registrar" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/municipal-engineering</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/municipal-engineering" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/municipal-engineering?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/municipal-engineering?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/municipal-engineering" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/municipal-engineering</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/municipal-engineering" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/municipal-engineering?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/municipal-engineering?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/municipal-engineering" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/municipal-general-services</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/municipal-general-services" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/municipal-general-services?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/municipal-general-services?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/municipal-general-services" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/municipal-general-services</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/municipal-general-services" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/municipal-general-services?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/municipal-general-services?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/municipal-general-services" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/municipal-planning</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/municipal-planning" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/municipal-planning?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/municipal-planning?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/municipal-planning" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/municipal-planning</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/municipal-planning" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/municipal-planning?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/municipal-planning?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/municipal-planning" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/municipal-treasurer</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/municipal-treasurer" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/municipal-treasurer?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/municipal-treasurer?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/municipal-treasurer" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/municipal-treasurer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/municipal-treasurer" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/municipal-treasurer?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/municipal-treasurer?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/municipal-treasurer" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/property-declaration</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/property-declaration" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/property-declaration?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/property-declaration?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/property-declaration" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/property-declaration</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/property-declaration" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/property-declaration?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/property-declaration?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/property-declaration" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/seedo-public-market</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/seedo-public-market" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/seedo-public-market?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/seedo-public-market?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/seedo-public-market" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/seedo-public-market</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/seedo-public-market" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/seedo-public-market?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/seedo-public-market?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/seedo-public-market" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/seedo-slaughterhouse</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/seedo-slaughterhouse" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/seedo-slaughterhouse?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/seedo-slaughterhouse?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/seedo-slaughterhouse" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/seedo-slaughterhouse</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/seedo-slaughterhouse" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/seedo-slaughterhouse?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/seedo-slaughterhouse?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/seedo-slaughterhouse" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/service-details/tricycle-franchising</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/service-details/tricycle-franchising" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/service-details/tricycle-franchising?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/service-details/tricycle-franchising?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/service-details/tricycle-franchising" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/service-details/tricycle-franchising</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/service-details/tricycle-franchising" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/service-details/tricycle-franchising?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/service-details/tricycle-franchising?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/service-details/tricycle-franchising" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/accessibility/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/accessibility/" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/accessibility/?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/accessibility/?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/accessibility/" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/accessibility/" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/accessibility/?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/accessibility/?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/accessibility/" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/sitemap/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/sitemap/" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/sitemap/?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/sitemap/?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/sitemap/" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/sitemap/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/sitemap/" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/sitemap/?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/sitemap/?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/sitemap/" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/privacy/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/privacy/" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/privacy/?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/privacy/?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/privacy/" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/privacy/" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/privacy/?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/privacy/?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/privacy/" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://betterrosales.org/terms/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.org/terms/" />
-    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.org/terms/?lang=fil" />
-    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.org/terms/?lang=ilo" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.org/terms/" />
-    <lastmod>2026-11-22</lastmod>
+    <loc>https://betterrosales.vercel.app/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://betterrosales.vercel.app/terms/" />
+    <xhtml:link rel="alternate" hreflang="fil" href="https://betterrosales.vercel.app/terms/?lang=fil" />
+    <xhtml:link rel="alternate" hreflang="ilo" href="https://betterrosales.vercel.app/terms/?lang=ilo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://betterrosales.vercel.app/terms/" />
+    <lastmod>2026-11-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
