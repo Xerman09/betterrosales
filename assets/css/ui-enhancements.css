@@ -4487,3 +4487,132 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* --------------------------------------------------------------------------
+   Phase 1: Government Directory "On This Page" Jump Bar, Office Filter & Source Footers
+   -------------------------------------------------------------------------- */
+.on-this-page-bar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #e2e8f0;
+  padding: 12px 0;
+}
+
+.otp-inner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.otp-inner::-webkit-scrollbar {
+  display: none;
+}
+
+.otp-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #64748b;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.otp-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+
+.otp-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  color: #334155;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.otp-link:hover,
+.otp-link.is-active {
+  background: #0032a0;
+  border-color: #0032a0;
+  color: #ffffff;
+}
+
+.gov-section-anchor {
+  scroll-margin-top: 68px;
+}
+
+.office-controls-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.office-count-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #475569;
+  font-variant-numeric: tabular-nums;
+}
+
+.office-emblem--icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 50, 160, 0.08);
+  color: #0032a0;
+  font-size: 1.5rem;
+  border-radius: 12px;
+}
+
+.section-source-bar {
+  margin-top: 24px;
+  padding-top: 14px;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.8125rem;
+  color: #64748b;
+}
+
+.section-source-bar span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.section-source-bar i {
+  color: #0032a0;
+}
+
+.section-source-bar a {
+  color: #0032a0;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.section-source-bar a:hover {
+  text-decoration: underline;
+}

@@ -343,8 +343,34 @@
         </div>
       </section>
 
+      <!-- On This Page Quick Jump Bar -->
+      <nav class="on-this-page-bar" aria-label="On this page">
+        <div class="container">
+          <div class="otp-inner">
+            <span class="otp-label">On this page:</span>
+            <div class="otp-links">
+              <a href="#executive" class="otp-link is-active">
+                <i class="bi bi-star-fill" aria-hidden="true"></i> Executive Branch
+              </a>
+              <a href="#sangguniang-bayan" class="otp-link">
+                <i class="bi bi-bank2" aria-hidden="true"></i> Sangguniang Bayan (10)
+              </a>
+              <a href="#offices" class="otp-link">
+                <i class="bi bi-building-fill" aria-hidden="true"></i> Municipal Offices (17)
+              </a>
+              <a href="#barangays" class="otp-link">
+                <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> 37 Barangays
+              </a>
+              <a href="#feedback-form" class="otp-link">
+                <i class="bi bi-flag-fill" aria-hidden="true"></i> Suggest a Correction
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
       <!-- Executive Branch -->
-      <section class="section" style="background: var(--color-bg-alt)">
+      <section id="executive" class="section gov-section-anchor" style="background: var(--color-bg-alt)">
         <div class="container">
           <!-- Section Header -->
           <div class="text-center" style="margin-bottom: var(--spacing-xl)">
@@ -423,11 +449,15 @@
               </div>
             </article>
           </div>
+          <div class="section-source-bar">
+            <span><i class="bi bi-patch-check-fill" aria-hidden="true"></i> Source: DILG / COMELEC / LGU Rosales · Verified Nov 29, 2026</span>
+            <a href="#feedback-form">Report an update <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </div>
         </div>
       </section>
 
       <!-- Municipal Council -->
-      <section class="section">
+      <section id="sangguniang-bayan" class="section gov-section-anchor">
         <div class="container">
           <!-- Section Header -->
           <div class="text-center" style="margin-bottom: var(--spacing-xl)">
@@ -714,11 +744,15 @@
               if (searchInput) searchInput.addEventListener('input', applyFilters);
             })();
           </script>
+          <div class="section-source-bar">
+            <span><i class="bi bi-patch-check-fill" aria-hidden="true"></i> Source: Sangguniang Bayan of Rosales / DILG · Verified Nov 29, 2026</span>
+            <a href="../legislative/">View Ordinances &amp; Resolutions <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </div>
         </div>
       </section>
 
-      <!-- Department Heads -->
-      <section class="section" style="background: var(--color-bg-alt)">
+      <!-- Department Heads & Municipal Offices -->
+      <section id="offices" class="section gov-section-anchor" style="background: var(--color-bg-alt)">
         <div class="container">
           <!-- Section Header -->
           <div style="text-align: center; margin-bottom: var(--spacing-xl)">
@@ -748,8 +782,22 @@
             </p>
           </div>
 
+          <div class="office-controls-bar">
+            <span class="office-count-label" id="office-count-label">Showing 17 of 17 municipal offices</span>
+            <div class="sb-search-wrap">
+              <i class="bi bi-search" aria-hidden="true"></i>
+              <input
+                type="search"
+                id="office-search-input"
+                class="sb-search-input"
+                placeholder="Filter municipal offices (e.g., BPLO, Assessor, Health)..."
+                aria-label="Filter Rosales municipal offices"
+              />
+            </div>
+          </div>
+
           <!-- Departments Grid -->
-          <div class="office-dir-grid">
+          <div class="office-dir-grid" id="office-dir-grid">
             <article class="office-dir-card">
               <div class="office-card-head">
                 <div class="office-emblem">
@@ -826,9 +874,9 @@
                 Emergency 911 dispatch, disaster preparedness, and rescue operations.
               </p>
               <div class="office-card-footer">
-                <a href="tel:0755827022" class="office-meta-link">
+                <a href="tel:0755824920" class="office-meta-link">
                   <i class="bi bi-telephone" aria-hidden="true"></i>
-                  (075) 582-7022 · 911
+                  (075) 582-4920 · 911
                 </a>
               </div>
             </article>
@@ -852,7 +900,7 @@
               <div class="office-card-footer">
                 <span class="office-meta-item">
                   <i class="bi bi-geo-alt" aria-hidden="true"></i>
-                  Rural Health Unit (RHU) · (075) 582-7153
+                  Rural Health Unit (RHU) · (075) 582-7114
                 </span>
                 <a href="../services/health.html" class="office-service-link"
                   >Services <i class="bi bi-arrow-right" aria-hidden="true"></i
@@ -992,12 +1040,278 @@
                 ></a>
               </div>
             </article>
+            <article class="office-dir-card">
+              <div class="office-card-head">
+                <div class="office-emblem office-emblem--icon" aria-hidden="true">
+                  <i class="bi bi-shop"></i>
+                </div>
+                <div class="office-title-wrap">
+                  <span class="office-acronym">BPLO</span>
+                  <h4>Business Permits &amp; Licensing Office</h4>
+                </div>
+              </div>
+              <p class="office-desc">
+                New business permit processing, annual BPLS renewals, and tricycle franchise clearances.
+              </p>
+              <div class="office-card-footer">
+                <span class="office-meta-item">
+                  <i class="bi bi-briefcase" aria-hidden="true"></i>
+                  Permits &amp; Licensing
+                </span>
+                <a href="../service-details/business-permits-licensing.html" class="office-service-link"
+                  >Services <i class="bi bi-arrow-right" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="office-dir-card">
+              <div class="office-card-head">
+                <div class="office-emblem office-emblem--icon" aria-hidden="true">
+                  <i class="bi bi-pie-chart-fill"></i>
+                </div>
+                <div class="office-title-wrap">
+                  <span class="office-acronym">MBO</span>
+                  <h4>Municipal Budget Office</h4>
+                </div>
+              </div>
+              <p class="office-desc">
+                Preparation of the annual municipal budget, appropriation reviews, and barangay budget evaluation.
+              </p>
+              <div class="office-card-footer">
+                <span class="office-meta-item">
+                  <i class="bi bi-journal-check" aria-hidden="true"></i>
+                  Appropriations &amp; AIP
+                </span>
+                <a href="../service-details/municipal-budget.html" class="office-service-link"
+                  >Services <i class="bi bi-arrow-right" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="office-dir-card">
+              <div class="office-card-head">
+                <div class="office-emblem office-emblem--icon" aria-hidden="true">
+                  <i class="bi bi-calculator-fill"></i>
+                </div>
+                <div class="office-title-wrap">
+                  <span class="office-acronym">MACCO</span>
+                  <h4>Municipal Accounting Office</h4>
+                </div>
+              </div>
+              <p class="office-desc">
+                Financial statements, voucher pre-audit, disbursement accounting, and COA compliance filings.
+              </p>
+              <div class="office-card-footer">
+                <span class="office-meta-item">
+                  <i class="bi bi-file-earmark-spreadsheet" aria-hidden="true"></i>
+                  Public Accounting
+                </span>
+                <a href="../service-details/municipal-accounting.html" class="office-service-link"
+                  >Services <i class="bi bi-arrow-right" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="office-dir-card">
+              <div class="office-card-head">
+                <div class="office-emblem office-emblem--icon" aria-hidden="true">
+                  <i class="bi bi-person-lines-fill"></i>
+                </div>
+                <div class="office-title-wrap">
+                  <span class="office-acronym">HRMO</span>
+                  <h4>Human Resource Management Office</h4>
+                </div>
+              </div>
+              <p class="office-desc">
+                Civil service recruitment, personnel records, service records, and LGU employee development.
+              </p>
+              <div class="office-card-footer">
+                <span class="office-meta-item">
+                  <i class="bi bi-people" aria-hidden="true"></i>
+                  Civil Service &amp; Careers
+                </span>
+                <a href="../service-details/human-resource-management.html" class="office-service-link"
+                  >Services <i class="bi bi-arrow-right" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="office-dir-card">
+              <div class="office-card-head">
+                <div class="office-emblem office-emblem--icon" aria-hidden="true">
+                  <i class="bi bi-flower1"></i>
+                </div>
+                <div class="office-title-wrap">
+                  <span class="office-acronym">MAO</span>
+                  <h4>Municipal Agriculture Office</h4>
+                </div>
+              </div>
+              <p class="office-desc">
+                RSBSA farmer registration, seed &amp; fertilizer distribution, livestock health, and crop support.
+              </p>
+              <div class="office-card-footer">
+                <span class="office-meta-item">
+                  <i class="bi bi-tree" aria-hidden="true"></i>
+                  Farming &amp; Livestock
+                </span>
+                <a href="../service-details/municipal-agriculture.html" class="office-service-link"
+                  >Services <i class="bi bi-arrow-right" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="office-dir-card">
+              <div class="office-card-head">
+                <div class="office-emblem office-emblem--icon" aria-hidden="true">
+                  <i class="bi bi-tools"></i>
+                </div>
+                <div class="office-title-wrap">
+                  <span class="office-acronym">MGSO</span>
+                  <h4>Municipal General Services Office</h4>
+                </div>
+              </div>
+              <p class="office-desc">
+                Municipal asset custody, supply &amp; property management, and public facility reservations.
+              </p>
+              <div class="office-card-footer">
+                <span class="office-meta-item">
+                  <i class="bi bi-building-gear" aria-hidden="true"></i>
+                  Facilities &amp; Assets
+                </span>
+                <a href="../service-details/municipal-general-services.html" class="office-service-link"
+                  >Services <i class="bi bi-arrow-right" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="office-dir-card">
+              <div class="office-card-head">
+                <div class="office-emblem office-emblem--icon" aria-hidden="true">
+                  <i class="bi bi-basket2-fill"></i>
+                </div>
+                <div class="office-title-wrap">
+                  <span class="office-acronym">MARKET</span>
+                  <h4>Rosales Public Market Office</h4>
+                </div>
+              </div>
+              <p class="office-desc">
+                Market stall administration, vendor clearances, cash ticket collection, and market sanitation.
+              </p>
+              <div class="office-card-footer">
+                <span class="office-meta-item">
+                  <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                  Economic Enterprise
+                </span>
+                <a href="../service-details/seedo-public-market.html" class="office-service-link"
+                  >Services <i class="bi bi-arrow-right" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="office-dir-card">
+              <div class="office-card-head">
+                <div class="office-emblem office-emblem--icon" aria-hidden="true">
+                  <i class="bi bi-shield-check"></i>
+                </div>
+                <div class="office-title-wrap">
+                  <span class="office-acronym">ABATTOIR</span>
+                  <h4>Rosales Slaughterhouse Office</h4>
+                </div>
+              </div>
+              <p class="office-desc">
+                Ante-mortem and post-mortem meat inspection, slaughter permits, and food safety compliance.
+              </p>
+              <div class="office-card-footer">
+                <span class="office-meta-item">
+                  <i class="bi bi-clipboard2-check" aria-hidden="true"></i>
+                  Meat Inspection
+                </span>
+                <a href="../service-details/seedo-slaughterhouse.html" class="office-service-link"
+                  >Services <i class="bi bi-arrow-right" aria-hidden="true"></i
+                ></a>
+              </div>
+            </article>
           </div>
+
+          <div id="office-empty-state" class="brgy-empty-state" hidden>
+            <i class="bi bi-search" aria-hidden="true"></i>
+            <p>No municipal offices match your search.</p>
+            <button type="button" id="office-reset-btn" class="td-pill is-active">
+              Show All 17 Offices
+            </button>
+          </div>
+
+          <div class="section-source-bar">
+            <span><i class="bi bi-patch-check-fill" aria-hidden="true"></i> Source: LGU Rosales Citizen's Charter &amp; Municipal Hall Directory · Verified Nov 29, 2026</span>
+            <a href="../services/">Browse all 50+ services <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </div>
+
+          <script>
+            (function () {
+              const input = document.getElementById('office-search-input');
+              const grid = document.getElementById('office-dir-grid');
+              const countEl = document.getElementById('office-count-label');
+              const emptyState = document.getElementById('office-empty-state');
+              const resetBtn = document.getElementById('office-reset-btn');
+              if (!grid || !input) return;
+              const cards = Array.from(grid.querySelectorAll('.office-dir-card'));
+              const total = cards.length;
+
+              function filterOffices() {
+                const q = input.value.trim().toLowerCase();
+                let visible = 0;
+                cards.forEach((card) => {
+                  const text = card.textContent.toLowerCase();
+                  const show = !q || text.includes(q);
+                  card.style.display = show ? '' : 'none';
+                  if (show) visible++;
+                });
+                if (countEl) {
+                  countEl.textContent = 'Showing ' + visible + ' of ' + total + ' municipal offices';
+                }
+                if (emptyState) emptyState.hidden = visible > 0;
+              }
+
+              input.addEventListener('input', filterOffices);
+              if (resetBtn) {
+                resetBtn.addEventListener('click', () => {
+                  input.value = '';
+                  filterOffices();
+                  input.focus();
+                });
+              }
+
+              // Highlight active "On this page" pill on scroll
+              const otpLinks = Array.from(document.querySelectorAll('.otp-link'));
+              const sectionIds = otpLinks
+                .map((a) => a.getAttribute('href'))
+                .filter((h) => h && h.startsWith('#'))
+                .map((h) => h.slice(1));
+              if ('IntersectionObserver' in window && sectionIds.length) {
+                const io = new IntersectionObserver(
+                  (entries) => {
+                    entries.forEach((entry) => {
+                      if (entry.isIntersecting) {
+                        otpLinks.forEach((a) => {
+                          a.classList.toggle('is-active', a.getAttribute('href') === '#' + entry.target.id);
+                        });
+                      }
+                    });
+                  },
+                  { rootMargin: '-20% 0px -65% 0px', threshold: 0 }
+                );
+                sectionIds.forEach((id) => {
+                  const sec = document.getElementById(id);
+                  if (sec) io.observe(sec);
+                });
+              }
+            })();
+          </script>
         </div>
       </section>
 
       <!-- Barangays -->
-      <section class="section">
+      <section id="barangays" class="section gov-section-anchor">
         <div class="container">
           <!-- Section Header -->
           <div style="text-align: center; margin-bottom: var(--spacing-xl)">
@@ -2136,6 +2450,10 @@
               }
             })();
           </script>
+          <div class="section-source-bar">
+            <span><i class="bi bi-patch-check-fill" aria-hidden="true"></i> Source: PSA PSGC (0105532000) / DILG / COMELEC · Verified Nov 29, 2026</span>
+            <a href="https://psa.gov.ph/classification/psgc/barangays/0105532000" target="_blank" rel="noopener noreferrer">Official PSA PSGC List <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+          </div>
         </div>
       </section>
       <!-- Feedback & Data Correction Form -->
