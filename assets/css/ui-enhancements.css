@@ -4863,3 +4863,171 @@
     padding: 16px 10px;
   }
 }
+
+
+/* --------------------------------------------------------------------------
+   Phase 3: Business Tax Estimator Split Panel (Civic UI/UX)
+   -------------------------------------------------------------------------- */
+.bte-split {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.bte-panel {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.bte-panel--result {
+  background: linear-gradient(155deg, #061844 0%, #0032a0 100%);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.bte-field {
+  margin-bottom: 20px;
+}
+
+.bte-label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.bte-input,
+.bte-select {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  color: #0f172a;
+  background: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+
+.bte-input:focus,
+.bte-select:focus {
+  outline: none;
+  border-color: #0032a0;
+  box-shadow: 0 0 0 3px rgba(0, 50, 160, 0.12);
+}
+
+.bte-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.bte-preset-btn {
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #334155;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+}
+
+.bte-preset-btn:hover {
+  border-color: #0032a0;
+  color: #0032a0;
+  background: #eff6ff;
+}
+
+.bte-res-kicker {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #f2c91d;
+  margin-bottom: 6px;
+}
+
+.bte-res-amount {
+  font-size: clamp(1.85rem, 3vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 18px;
+}
+
+.bte-res-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.bte-res-tile {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.bte-res-tile-lbl {
+  display: block;
+  font-size: 0.74rem;
+  color: rgba(241, 245, 249, 0.8);
+  margin-bottom: 4px;
+}
+
+.bte-res-tile-val {
+  font-size: 1.05rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #ffffff;
+}
+
+.bte-legal-box {
+  background: rgba(15, 23, 42, 0.34);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 18px;
+  font-size: 0.835rem;
+  line-height: 1.55;
+  color: rgba(241, 245, 249, 0.92);
+}
+
+.bte-legal-box strong {
+  display: block;
+  color: #f2c91d;
+  margin-bottom: 4px;
+}
+
+.bte-disclaimer {
+  margin-top: 22px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  color: #78350f;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.bte-disclaimer i {
+  color: #d97706;
+  font-size: 1.1rem;
+  margin-top: 2px;
+}
+
+@media (max-width: 900px) {
+  .bte-split {
+    grid-template-columns: 1fr;
+  }
+}
