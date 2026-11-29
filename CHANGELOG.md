@@ -28,6 +28,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - Fixed extensionless `service-details/*.html` and navbar links in `services/business.html` for Rosales BPLO and Public Market.
 - Fixed extensionless `service-details/*.html` and navbar links in `services/certificates.html` for Rosales Local Civil Registry Office.
 ### Fixed
+- **QA Fix #5**: Fixed `<h1>` → `<h3>` heading hierarchy skips by promoting major section titles to `<h2>` in `government/index.html` and adding semantic `.sr-only` `<h2>` landmarks in `services/index.html` and `contact/index.html`.
 - **QA Fix #4**: Stacked `#executive .grid-2` and `.home-leadership-grid` to `1fr` below `960px` and constrained `.leader-meta` width in `assets/css/ui-enhancements.css` so official names no longer overlap portraits on tablet (`768px`).
 - **QA Fix #3**: Increased touch target heights (`>=34px–36px`) on mobile and tablet (`<=1024px`) for `.td-pill`, `.gs-trigger-btn`, `.lang-btn`, `.otp-link`, and `.brgy-alpha-btn` in `assets/css/ui-enhancements.css`.
 - **QA Fix #2**: Fixed mobile `.info-bar-inner` left-edge clipping on `<=768px` viewports in `assets/css/ui-enhancements.css` by switching to left-aligned horizontal scroll (`justify-content: flex-start; overflow-x: auto; scroll-snap-type: x proximity`).
