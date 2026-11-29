@@ -5129,3 +5129,20 @@
     max-width: 62%;
   }
 }
+
+
+/* --------------------------------------------------------------------------
+   QA Fix #6: Right-edge scroll fade affordance on .on-this-page-bar
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  .otp-inner {
+    scroll-snap-type: x proximity;
+    padding-right: 28px;
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 88%, transparent 100%);
+    mask-image: linear-gradient(to right, #000 0%, #000 88%, transparent 100%);
+  }
+
+  .otp-link {
+    scroll-snap-align: start;
+  }
+}
