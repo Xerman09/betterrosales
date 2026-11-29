@@ -5114,3 +5114,18 @@
     min-height: 34px;
   }
 }
+
+
+/* --------------------------------------------------------------------------
+   QA Fix #4: Prevent text overlapping portraits in leader cards on tablet
+   -------------------------------------------------------------------------- */
+@media (max-width: 960px) {
+  #executive .grid-2,
+  .home-leadership-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .home-leader-card--bg .leader-meta {
+    max-width: 62%;
+  }
+}
