@@ -4492,14 +4492,30 @@
 /* --------------------------------------------------------------------------
    Phase 1: Government Directory "On This Page" Jump Bar, Office Filter & Source Footers
    -------------------------------------------------------------------------- */
+:root {
+  --site-header-h: 81px;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --site-header-h: 66px;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --site-header-h: 61px;
+  }
+}
+
 .on-this-page-bar {
   position: sticky;
-  top: 0;
-  z-index: 40;
+  top: var(--site-header-h);
+  z-index: 900;
   background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid #e2e8f0;
-  padding: 12px 0;
+  padding: 10px 0;
 }
 
 .otp-inner {
@@ -4555,7 +4571,7 @@
 }
 
 .gov-section-anchor {
-  scroll-margin-top: 68px;
+  scroll-margin-top: calc(var(--site-header-h) + 64px);
 }
 
 .office-controls-bar {
