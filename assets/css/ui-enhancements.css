@@ -5076,3 +5076,41 @@
     scroll-snap-align: start;
   }
 }
+
+
+/* --------------------------------------------------------------------------
+   QA Fix #3: Accessible mobile & tablet touch target sizes (>= 34px-40px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  .td-pill {
+    min-height: 36px;
+    padding: 7px 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .gs-trigger-btn {
+    min-height: 36px;
+    min-width: 36px;
+    justify-content: center;
+  }
+
+  .header-actions .lang-btn {
+    min-height: 34px;
+    min-width: 34px;
+    padding: 5px 9px !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .otp-link {
+    min-height: 36px;
+  }
+
+  .brgy-alpha-btn {
+    min-width: 32px;
+    min-height: 34px;
+  }
+}
