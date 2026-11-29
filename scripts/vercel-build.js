@@ -46,6 +46,11 @@ for (const f of files) {
   }
 }
 
+// Also emit sitemap-main.xml alias to bypass stale GSC "Couldn't fetch" cache
+if (fs.existsSync(path.join(repoRoot, 'sitemap.xml'))) {
+  fs.copyFileSync(path.join(repoRoot, 'sitemap.xml'), path.join(outDir, 'sitemap-main.xml'));
+}
+
 for (const d of dirs) {
   const src = path.join(repoRoot, d);
   if (fs.existsSync(src)) {

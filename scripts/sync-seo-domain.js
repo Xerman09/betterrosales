@@ -286,17 +286,12 @@ sitemapEntries.sort((a, b) => {
 
 const xmlLines = [
   '<?xml version="1.0" encoding="UTF-8"?>',
-  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
-  '        xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
 ];
 for (const entry of sitemapEntries) {
   xmlLines.push(
     '  <url>',
     `    <loc>${entry.loc}</loc>`,
-    `    <xhtml:link rel="alternate" hreflang="en" href="${entry.loc}" />`,
-    `    <xhtml:link rel="alternate" hreflang="fil" href="${entry.loc}?lang=fil" />`,
-    `    <xhtml:link rel="alternate" hreflang="ilo" href="${entry.loc}?lang=ilo" />`,
-    `    <xhtml:link rel="alternate" hreflang="x-default" href="${entry.loc}" />`,
     `    <lastmod>${entry.lastmod}</lastmod>`,
     `    <changefreq>${entry.changefreq}</changefreq>`,
     `    <priority>${entry.priority}</priority>`,
