@@ -28,6 +28,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - Fixed extensionless `service-details/*.html` and navbar links in `services/business.html` for Rosales BPLO and Public Market.
 - Fixed extensionless `service-details/*.html` and navbar links in `services/certificates.html` for Rosales Local Civil Registry Office.
 ### Fixed
+- **QA Fix #8**: Made `.breadcrumbs` single-line scrollable on mobile (`<=640px`) in `assets/css/ui-enhancements.css`, shortened `#bte-category` `<option>` labels in `services/business-tax-estimator.html` to prevent mid-word truncation, and bumped `sw.js` to `v17`.
 - **QA Fix #7**: Right-aligned `.mobile-menu-toggle` next to `.header-actions` on mobile/tablet (`<=1024px`) and hid `.gs-trigger-kbd` (`Ctrl K`) on touch/tablet viewports in `assets/css/ui-enhancements.css`.
 - **QA Fix #6**: Added a right-edge horizontal scroll fade mask and `scroll-snap` on `.otp-inner` (`<=1024px`) in `assets/css/ui-enhancements.css`, and removed the redundant inline `"Executive Branch"` pill directly below `.on-this-page-bar` in `government/index.html`.
 - **QA Fix #5**: Fixed `<h1>` → `<h3>` heading hierarchy skips by promoting major section titles to `<h2>` in `government/index.html` and adding semantic `.sr-only` `<h2>` landmarks in `services/index.html` and `contact/index.html`.

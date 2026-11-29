@@ -5176,3 +5176,24 @@
     min-height: 38px;
   }
 }
+
+
+/* --------------------------------------------------------------------------
+   QA Fix #8: Keep breadcrumbs single-line scrollable on mobile (<= 640px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 640px) {
+  .breadcrumbs {
+    display: flex;
+    flex-wrap: nowrap !important;
+    align-items: center;
+    gap: 6px;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+    font-size: 0.78rem;
+  }
+
+  .breadcrumbs::-webkit-scrollbar {
+    display: none;
+  }
+}
