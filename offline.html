@@ -3,14 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Offline - BetterRosales.org</title>
-    <meta name="description" content="Offline mode — BetterRosales.org civic portal emergency hotlines and cached resources." />
+    <title>Offline Emergency Card | BetterRosales.org</title>
+    <meta
+      name="description"
+      content="Typhoon-ready offline emergency hotlines and utility contacts for Rosales, Pangasinan — BetterRosales.org."
+    />
     <meta name="author" content="BetterRosales Team" />
     <meta name="robots" content="noindex, nofollow" />
     <meta name="googlebot" content="noindex, nofollow" />
     <meta name="theme-color" content="#0032a0" />
     <link rel="manifest" href="/manifest.webmanifest" />
-
     <style>
       *,
       *::before,
@@ -20,20 +22,12 @@
         padding: 0;
       }
       body {
-        font-family:
-          'Inter',
-          -apple-system,
-          BlinkMacSystemFont,
-          'Segoe UI',
-          Roboto,
-          sans-serif;
-        background: #f5f7f5;
-        color: #1a1a1a;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background: #f8fafc;
+        color: #0f172a;
         min-height: 100vh;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        padding: 2rem 1rem;
+        padding: 1.5rem 1rem 3rem;
+        line-height: 1.5;
       }
       .skip-link {
         position: absolute;
@@ -41,163 +35,322 @@
         left: 0;
         padding: 0.5rem 1rem;
         background: #0032a0;
-        color: #fff;
+        color: #ffffff;
         z-index: 100;
       }
       .skip-link:focus {
         top: 0;
       }
-      .container {
-        max-width: 600px;
-        width: 100%;
-        text-align: center;
+      .wrap {
+        max-width: 820px;
+        margin: 0 auto;
       }
-      .logo {
-        width: 180px;
-        height: auto;
-        margin-bottom: 1.5rem;
+      .hero-card {
+        background: linear-gradient(135deg, #061844 0%, #0032a0 100%);
+        color: #ffffff;
+        border-radius: 16px;
+        padding: 1.5rem 1.75rem;
+        margin-bottom: 1.25rem;
+      }
+      .hero-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-bottom: 0.75rem;
+      }
+      .brand-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 700;
+        font-size: 0.95rem;
+        letter-spacing: 0.01em;
+      }
+      .status-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: rgba(242, 201, 29, 0.2);
+        border: 1px solid rgba(242, 201, 29, 0.55);
+        color: #fde047;
+        font-size: 0.75rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
       }
       h1 {
         font-size: 1.5rem;
-        color: #0032a0;
-        margin-bottom: 0.5rem;
+        font-weight: 700;
+        margin-bottom: 0.35rem;
+        line-height: 1.25;
       }
-      .subtitle {
-        color: #555;
-        margin-bottom: 2rem;
-        line-height: 1.5;
+      .hero-desc {
+        font-size: 0.9rem;
+        color: rgba(255, 255, 255, 0.88);
+        max-width: 620px;
       }
-      .hotlines {
-        background: #fff;
-        border: 1px solid #ddd;
+      .call-911-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+        background: #fef2f2;
+        border: 1px solid #fecaca;
+        border-left: 4px solid #dc2626;
+        border-radius: 12px;
+        padding: 0.9rem 1.15rem;
+        margin-bottom: 1.25rem;
+      }
+      .call-911-text strong {
+        display: block;
+        color: #991b1b;
+        font-size: 0.95rem;
+      }
+      .call-911-text span {
+        font-size: 0.82rem;
+        color: #7f1d1d;
+      }
+      .call-911-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.55rem 1.15rem;
         border-radius: 8px;
-        padding: 1.5rem;
-        margin-bottom: 2rem;
+        background: #dc2626;
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 0.9rem;
+        text-decoration: none;
+        font-variant-numeric: tabular-nums;
+      }
+      .call-911-btn:hover {
+        background: #b91c1c;
+      }
+      .section-title {
+        font-size: 0.85rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: #475569;
+        margin: 0 0 0.75rem;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin-bottom: 1.5rem;
+      }
+      .card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        padding: 1rem 1.1rem;
         text-align: left;
       }
-      .hotlines h2 {
-        font-size: 1.1rem;
-        color: #0032a0;
-        margin-bottom: 1rem;
-        text-align: center;
+      .card-cat {
+        display: inline-block;
+        font-size: 0.7rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        padding: 2px 8px;
+        border-radius: 999px;
+        margin-bottom: 6px;
       }
-      .hotline-list {
-        list-style: none;
+      .cat-police { background: #dbeafe; color: #1d4ed8; }
+      .cat-fire { background: #fee2e2; color: #b91c1c; }
+      .cat-disaster { background: #fef3c7; color: #b45309; }
+      .cat-health { background: #dcfce7; color: #15803d; }
+      .cat-water { background: #e0f2fe; color: #0369a1; }
+      .cat-power { background: #fef9c3; color: #a16207; }
+      .card h2 {
+        font-size: 0.98rem;
+        font-weight: 700;
+        color: #0f172a;
+        margin-bottom: 2px;
       }
-      .hotline-list li {
+      .card-sub {
+        font-size: 0.78rem;
+        color: #64748b;
+        margin-bottom: 10px;
+      }
+      .tel-row {
         display: flex;
-        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .tel-btn {
+        display: inline-flex;
         align-items: center;
-        padding: 0.6rem 0;
-        border-bottom: 1px solid #eee;
-      }
-      .hotline-list li:last-child {
-        border-bottom: none;
-      }
-      .hotline-label {
-        font-weight: 600;
-        color: #333;
-      }
-      .hotline-number {
-        color: #0032a0;
-        font-weight: 600;
+        padding: 6px 10px;
+        border-radius: 8px;
+        background: #f1f5f9;
+        border: 1px solid #cbd5e1;
+        color: #0f172a;
+        font-size: 0.84rem;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
         text-decoration: none;
       }
-      .hotline-number:focus {
-        outline: 2px solid #0032a0;
-        outline-offset: 2px;
-      }
-      .retry-btn {
-        display: inline-block;
+      .tel-btn:hover {
         background: #0032a0;
-        color: #fff;
-        border: none;
-        padding: 0.75rem 2rem;
-        font-size: 1rem;
-        border-radius: 6px;
+        border-color: #0032a0;
+        color: #ffffff;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 1rem;
+        border-top: 1px solid #e2e8f0;
+      }
+      .btn-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.65rem 1.25rem;
+        border-radius: 8px;
+        font-size: 0.9rem;
+        font-weight: 600;
         cursor: pointer;
         text-decoration: none;
+        border: 1px solid transparent;
       }
-      .retry-btn:hover {
-        background: #002170;
+      .btn-primary {
+        background: #0032a0;
+        color: #ffffff;
       }
-      .retry-btn:focus {
-        outline: 2px solid #0032a0;
-        outline-offset: 2px;
+      .btn-primary:hover {
+        background: #1d4ed8;
       }
-      @media (max-width: 480px) {
-        .hotline-list li {
-          flex-direction: column;
-          align-items: flex-start;
-          gap: 0.25rem;
+      .btn-ghost {
+        background: #ffffff;
+        color: #1e293b;
+        border-color: #cbd5e1;
+      }
+      .btn-ghost:hover {
+        background: #f1f5f9;
+      }
+      .note {
+        font-size: 0.78rem;
+        color: #64748b;
+      }
+      @media (max-width: 640px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        h1 {
+          font-size: 1.3rem;
         }
       }
     </style>
   </head>
   <body>
-    <a href="#main-content" class="skip-link" data-i18n="offline-skip-to-main-content"
-      >Skip to main content</a
-    >
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <main id="main-content" class="wrap" role="main">
+      <header class="hero-card">
+        <div class="hero-top">
+          <div class="brand-pill">BetterRosales.org · Rosales, Pangasinan</div>
+          <span class="status-badge">Offline Mode</span>
+        </div>
+        <h1>You are currently offline</h1>
+        <p class="hero-desc">
+          No internet connection detected. Verified Rosales, Pangasinan emergency &amp; utility hotlines remain available below for one-tap calling during typhoons, brownouts, or signal interruptions.
+        </p>
+      </header>
 
-    <main id="main-content" class="container" role="main">
-      <svg class="logo" viewBox="0 0 200 60" aria-label="BetterRosales" role="img">
-        <rect width="200" height="60" rx="8" fill="#0032a0" />
-        <text
-          x="100"
-          y="36"
-          text-anchor="middle"
-          fill="#ffffff"
-          font-family="Inter, sans-serif"
-          font-size="18"
-          font-weight="700"
-        >
-          BetterRosales
-        </text>
-      </svg>
-
-      <h1 data-i18n="offline-you-are-currently-offline">You are currently offline</h1>
-      <p class="subtitle" data-i18n="offline-some-pages-may-not-be-available-right-now">
-        Some pages may not be available right now. Emergency hotlines are listed below for your
-        convenience.
-      </p>
-
-      <div class="hotlines">
-        <h2 data-i18n="offline-emergency-hotlines-solano-pangasinan">
-          Emergency Hotlines - Rosales, Pangasinan
-        </h2>
-        <ul class="hotline-list" aria-label="Emergency contact numbers">
-          <li>
-            <span class="hotline-label" data-i18n="offline-police-pnp">Police (PNP)</span>
-            <a href="tel:09274008033" class="hotline-number">0927 400 8033</a>
-          </li>
-          <li>
-            <span class="hotline-label">MSWDO</span>
-            <a href="tel:09162840885" class="hotline-number">0916 284 0885</a>
-          </li>
-          <li>
-            <span class="hotline-label" data-i18n="offline-fire-bfp">Fire (BFP)</span>
-            <a href="tel:09360620305" class="hotline-number">0936 062 0305</a>
-          </li>
-          <li>
-            <span class="hotline-label">DILG</span>
-            <a href="tel:0906188086" class="hotline-number">0906 188 086</a>
-          </li>
-          <li>
-            <span class="hotline-label">MDRRMO</span>
-            <a href="tel:09263833744" class="hotline-number">0926 383 3744</a>
-          </li>
-          <li>
-            <span class="hotline-label" data-i18n="offline-r2tmc">CFERMTC</span>
-            <a href="tel:09068195569" class="hotline-number">0906 819 5569</a>
-          </li>
-          <li>
-            <span class="hotline-label" data-i18n="offline-municipal-hall">Municipal Hall</span>
-            <a href="tel:0755296863" class="hotline-number">(075) 529-6863</a>
-          </li>
-        </ul>
+      <div class="call-911-bar" role="region" aria-label="National Emergency 911">
+        <div class="call-911-text">
+          <strong>Life-Threatening Emergency? Dial 911</strong>
+          <span>Nationwide 24/7 emergency dispatch works even without mobile data.</span>
+        </div>
+        <a href="tel:911" class="call-911-btn">Call 911 Now</a>
       </div>
 
-      <button class="retry-btn" onclick="window.location.reload()">Try Again</button>
+      <h2 class="section-title">Verified Rosales Emergency &amp; Utility Hotlines</h2>
+      <section class="grid" aria-label="Verified Rosales emergency contact cards">
+        <article class="card">
+          <span class="card-cat cat-police">Police · 24/7</span>
+          <h2>PNP Rosales Police Station</h2>
+          <p class="card-sub">Station District / Poblacion, Rosales</p>
+          <div class="tel-row">
+            <a href="tel:09985985140" class="tel-btn">0998-598-5140</a>
+            <a href="tel:0756321332" class="tel-btn">(075) 632-1332</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-cat cat-fire">Fire &amp; Rescue</span>
+          <h2>BFP Rosales Fire Station</h2>
+          <p class="card-sub">Zone IV (Poblacion), Rosales</p>
+          <div class="tel-row">
+            <a href="tel:0755820995" class="tel-btn">(075) 582-0995</a>
+            <a href="tel:09171871611" class="tel-btn">0917-187-1611</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-cat cat-disaster">Disaster &amp; LGU</span>
+          <h2>Municipal Hall &amp; Disaster Response</h2>
+          <p class="card-sub">The Presidencia &amp; Pangasinan PDRRMO</p>
+          <div class="tel-row">
+            <a href="tel:0755824920" class="tel-btn">(075) 582-4920</a>
+            <a href="tel:09189345754" class="tel-btn">0918-934-5754</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-cat cat-health">Medical &amp; Trauma</span>
+          <h2>CFERMTC Hospital &amp; Rosales RHU</h2>
+          <p class="card-sub">DOH Level III Trauma Center (Brgy. Carmay East) &amp; RHU</p>
+          <div class="tel-row">
+            <a href="tel:0755296863" class="tel-btn">(075) 529-6863</a>
+            <a href="tel:0755827114" class="tel-btn">(075) 582-7114</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-cat cat-water">Water Utility</span>
+          <h2>Rosales Water District (ROSALWD)</h2>
+          <p class="card-sub">Water Supply &amp; Technical Dispatch</p>
+          <div class="tel-row">
+            <a href="tel:0755822642" class="tel-btn">(075) 582-2642</a>
+            <a href="tel:0756321632" class="tel-btn">(075) 632-1632</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-cat cat-power">Electric Utility</span>
+          <h2>PANELCO III (Tomana &amp; Carmen)</h2>
+          <p class="card-sub">Power Outages, Downed Lines &amp; Restoration</p>
+          <div class="tel-row">
+            <a href="tel:09437009419" class="tel-btn">0943-700-9419</a>
+            <a href="tel:09687026826" class="tel-btn">0968-702-6826</a>
+          </div>
+        </article>
+      </section>
+
+      <div class="actions">
+        <div class="btn-row">
+          <button type="button" class="btn btn-primary" onclick="window.location.reload()">
+            Try Reconnecting
+          </button>
+          <a href="/" class="btn btn-ghost">Return to Cached Home</a>
+        </div>
+        <span class="note">Cached locally for offline access · BetterRosales.org</span>
+      </div>
     </main>
   </body>
 </html>

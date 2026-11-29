@@ -5528,3 +5528,82 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================================
+   PWA Install Prompt Banner (#pwa-install-banner)
+   ========================================================================== */
+.pwa-install-banner {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  max-width: 520px;
+  margin: 0 auto;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: #061844;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 14px 34px rgba(6, 24, 68, 0.32);
+}
+
+.pwa-install-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1 1 240px;
+}
+
+.pwa-install-text strong {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.92rem;
+  color: #f2c91d;
+}
+
+.pwa-install-text span {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.86);
+  line-height: 1.4;
+}
+
+.pwa-install-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pwa-btn {
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+
+.pwa-btn--install {
+  background: #f2c91d;
+  color: #061844;
+}
+
+.pwa-btn--install:hover {
+  background: #fde047;
+}
+
+.pwa-btn--dismiss {
+  background: transparent;
+  color: rgba(255, 255, 255, 0.85);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.pwa-btn--dismiss:hover {
+  background: rgba(255, 255, 255, 0.1);
+}

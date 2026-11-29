@@ -865,3 +865,81 @@ document.addEventListener('DOMContentLoaded', () => {
     s.defer = true;
     document.head.appendChild(s);
 })();
+
+// ============================================================================
+// PWA Install Prompt Banner (suppresses for 14 days if dismissed)
+// ============================================================================
+(function () {
+    const DISMISS_KEY = 'betterrosales_pwa_dismissed_at';
+    const FOURTEEN_DAYS = 14 * 24 * 60 * 60 * 1000;
+    let deferredPrompt = null;
+
+    function isRecentlyDismissed() {
+        try {
+            const ts = Number(localStorage.getItem(DISMISS_KEY) || 0);
+            return ts > 0 && Date.now() - ts < FOURTEEN_DAYS;
+        } catch {
+            return false;
+        }
+    }
+
+    function markDismissed() {
+        try {
+            localStorage.setItem(DISMISS_KEY, String(Date.now()));
+        } catch {
+            // ignore storage errors
+        }
+    }
+
+    function showBanner() {
+        if (document.getElementById('pwa-install-banner') || isRecentlyDismissed()) return;
+        const banner = document.createElement('div');
+        banner.id = 'pwa-install-banner';
+        banner.className = 'pwa-install-banner';
+        banner.setAttribute('role', 'region');
+        banner.setAttribute('aria-label', 'Install BetterRosales App');
+        banner.innerHTML =
+            '<div class="pwa-install-text">' +
+            '<strong><i class="bi bi-phone-fill" aria-hidden="true"></i> Install BetterRosales</strong>' +
+            '<span>Save offline emergency hotlines &amp; LGU checklists on your home screen.</span>' +
+            '</div>' +
+            '<div class="pwa-install-actions">' +
+            '<button type="button" class="pwa-btn pwa-btn--install">Install</button>' +
+            '<button type="button" class="pwa-btn pwa-btn--dismiss" aria-label="Dismiss install banner">Not now</button>' +
+            '</div>';
+
+        const installBtn = banner.querySelector('.pwa-btn--install');
+        const dismissBtn = banner.querySelector('.pwa-btn--dismiss');
+
+        installBtn.addEventListener('click', async () => {
+            if (!deferredPrompt) return;
+            deferredPrompt.prompt();
+            try {
+                await deferredPrompt.userChoice;
+            } catch {
+                // ignore
+            }
+            deferredPrompt = null;
+            banner.remove();
+        });
+
+        dismissBtn.addEventListener('click', () => {
+            markDismissed();
+            banner.remove();
+        });
+
+        document.body.appendChild(banner);
+    }
+
+    window.addEventListener('beforeinstallprompt', (e) => {
+        e.preventDefault();
+        deferredPrompt = e;
+        showBanner();
+    });
+
+    window.addEventListener('appinstalled', () => {
+        deferredPrompt = null;
+        const banner = document.getElementById('pwa-install-banner');
+        if (banner) banner.remove();
+    });
+})();

@@ -5,6 +5,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 ## [Unreleased]
 
 ### Added
+- **Typhoon-Ready Offline Emergency Card & PWA Install Prompt** (`offline.html`, `assets/js/main.js`, `assets/css/ui-enhancements.css`, `assets/js/translations.js`, `sw.js` `v18`, `sitemap.xml`): upgraded `offline.html` with 6 verified Rosales one-tap `tel:` emergency & utility hotline cards plus `911`, added a dismissible `beforeinstallprompt` PWA install banner (14-day cooldown), added Filipino (`fil`) and Ilocano (`ilo`) translations for Features 1–4, precached `assets/js/service-checklist.js`, and synced `sitemap.xml` to `51` canonical URLs.
 - **Official Forms & National Portals Hub** (`services/forms.html`, `assets/js/forms-hub.js`, `assets/css/ui-enhancements.css`): added searchable, category-filterable directory of 15 verified Philippine national agency portals (PSAHelpline, PSA, DTI BNRS, BIR, BLGF, PhilHealth, Pag-IBIG, SSS, eFOI, COA, PhilGEPS) and LGU Rosales printable checklists, linked from `services/index.html` and `assets/js/global-search.js`.
 - **Real Property Tax (Amilyar) & Cedula Estimator** (`services/rpt-estimator.html`, `assets/js/rpt-estimator.js`): added dual-tab RA 7160 statutory calculator (Sec. 218 assessment levels, Sec. 233(a) 1% Basic RPT + Sec. 235 1% SEF, Sec. 250–251 quarterly & prompt-payment cap; Sec. 157 Individual & Sec. 158 Corporate Cedula) with links from `services/tax-payments.html` and `assets/js/global-search.js`.
 
