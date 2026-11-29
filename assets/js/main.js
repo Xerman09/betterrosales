@@ -943,3 +943,18 @@ document.addEventListener('DOMContentLoaded', () => {
         if (banner) banner.remove();
     });
 })();
+
+// ============================================================================
+// Auto-load Site-Wide Accessibility Bar (A- / A / A+ & High Contrast)
+// ============================================================================
+(function () {
+    if (document.querySelector('script[src*="assets/js/accessibility-bar.js"]')) return;
+    const mainScript = document.querySelector('script[src*="assets/js/main.js"]');
+    const src = mainScript ? mainScript.getAttribute('src') : '';
+    const match = src ? src.match(/^((?:\.\.\/)+)/) : null;
+    const prefix = match ? match[1] : '';
+    const s = document.createElement('script');
+    s.src = `${prefix}assets/js/accessibility-bar.js`;
+    s.defer = true;
+    document.head.appendChild(s);
+})();
