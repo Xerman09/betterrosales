@@ -4,6 +4,9 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 
 ## [Unreleased]
 
+### Added
+- **Real Property Tax (Amilyar) & Cedula Estimator** (`services/rpt-estimator.html`, `assets/js/rpt-estimator.js`): added dual-tab RA 7160 statutory calculator (Sec. 218 assessment levels, Sec. 233(a) 1% Basic RPT + Sec. 235 1% SEF, Sec. 250–251 quarterly & prompt-payment cap; Sec. 157 Individual & Sec. 158 Corporate Cedula) with links from `services/tax-payments.html` and `assets/js/global-search.js`.
+
 ### Fixed
 - Replaced leftover `Solaneños` demonym with `Rosalians` in the volunteer popup (`#vol-popup-overlay`) in `index.html`.
 - Fixed Vercel `MODULE_NOT_FOUND` (`/vercel/path0/react-app/scripts/vercel-build.js`) when Vercel's Root Directory is set to `react-app`: updated `scripts/vercel-build.js` to resolve `repoRoot` via `__dirname` and write to `process.cwd()/dist`, and updated `vercel.json` `buildCommand` to work from either `.` or `react-app`.
