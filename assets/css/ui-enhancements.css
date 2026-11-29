@@ -6005,3 +6005,133 @@ html.a11y-high-contrast *:focus-visible {
     display: none !important;
   }
 }
+
+/* ==========================================================================
+   Rosales "What Do I Need?" Service Finder Wizard (services/index.html)
+   ========================================================================== */
+.wiz-box {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 22px;
+  margin-bottom: 28px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+}
+
+.wiz-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 14px;
+}
+
+.wiz-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #0032a0;
+  margin-bottom: 4px;
+}
+
+.wiz-head h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.wiz-sub {
+  font-size: 0.84rem;
+  color: #64748b;
+}
+
+.wiz-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.wiz-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 13px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #1e293b;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.wiz-pill:hover {
+  border-color: #0032a0;
+  color: #0032a0;
+  background: #eff6ff;
+}
+
+.wiz-pill.is-active {
+  background: #0032a0;
+  border-color: #0032a0;
+  color: #ffffff;
+}
+
+.wiz-result {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1px solid #dbeafe;
+  border-left: 4px solid #0032a0;
+}
+
+.wiz-res-meta {
+  flex: 1 1 360px;
+}
+
+.wiz-res-office {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.96rem;
+  color: #0f172a;
+  margin-bottom: 3px;
+}
+
+.wiz-res-office i {
+  color: #0032a0;
+}
+
+.wiz-res-where {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #475569;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 6px;
+}
+
+.wiz-res-desc {
+  font-size: 0.85rem;
+  color: #334155;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.wiz-res-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
