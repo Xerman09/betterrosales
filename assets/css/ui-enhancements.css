@@ -5047,3 +5047,32 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* --------------------------------------------------------------------------
+   QA Fix #2: Prevent .info-bar left-edge clipping on mobile (<= 768px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  .info-bar .container {
+    padding-inline: 12px;
+  }
+
+  .info-bar-inner {
+    justify-content: flex-start !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    scrollbar-width: none;
+    scroll-snap-type: x proximity;
+    gap: 8px !important;
+    padding-bottom: 2px;
+  }
+
+  .info-bar-inner::-webkit-scrollbar {
+    display: none;
+  }
+
+  .info-bar-item {
+    flex-shrink: 0;
+    scroll-snap-align: start;
+  }
+}
