@@ -14,6 +14,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - **Real Property Tax (Amilyar) & Cedula Estimator** (`services/rpt-estimator.html`, `assets/js/rpt-estimator.js`): added dual-tab RA 7160 statutory calculator (Sec. 218 assessment levels, Sec. 233(a) 1% Basic RPT + Sec. 235 1% SEF, Sec. 250–251 quarterly & prompt-payment cap; Sec. 157 Individual & Sec. 158 Corporate Cedula) with links from `services/tax-payments.html` and `assets/js/global-search.js`.
 
 ### Fixed
+- Fixed missing Bootstrap Icons (`bi-*`) and stale CSS/JS on first normal load in `sw.js` (`v20`): skipped all cross-origin requests (`url.origin !== self.location.origin`) so `cdn.jsdelivr.net` icon fonts and Google Fonts are handled directly by the browser without Service Worker opaque-cache failures, and switched same-origin `.css`/`.js` assets from stale-while-revalidate to network-first with cache fallback.
 - Replaced leftover `Solaneños` demonym with `Rosalians` in the volunteer popup (`#vol-popup-overlay`) in `index.html`.
 - Fixed Vercel `MODULE_NOT_FOUND` (`/vercel/path0/react-app/scripts/vercel-build.js`) when Vercel's Root Directory is set to `react-app`: updated `scripts/vercel-build.js` to resolve `repoRoot` via `__dirname` and write to `process.cwd()/dist`, and updated `vercel.json` `buildCommand` to work from either `.` or `react-app`.
 - Added `"installCommand": "echo skip"` to `vercel.json` so Vercel skips installing heavy devDependencies (`playwright`, `@lhci/cli`) before running `node scripts/vercel-build.js`.
