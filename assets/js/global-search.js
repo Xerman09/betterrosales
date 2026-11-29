@@ -27,6 +27,7 @@
     { cat: 'pages', title: 'Business Tax Estimator (RA 7160)', sub: 'Estimate annual & quarterly Local Business Tax brackets', url: 'services/business-tax-estimator.html' },
     { cat: 'pages', title: 'Real Property Tax (Amilyar) & Cedula Estimator', sub: 'Estimate annual/quarterly RPT & Community Tax Certificate fees', url: 'services/rpt-estimator.html' },
     { cat: 'pages', title: 'Official Forms & National Portals Hub', sub: 'Verified PSA, DTI BNRS, BIR, PhilHealth, Pag-IBIG, SSS & FOI links', url: 'services/forms.html' },
+    { cat: 'pages', title: 'Rosales Typhoon, Flood & Emergency Hub', sub: 'Agno River flood alerts, PAGASA signals, Go-Bag checklist & 24/7 hotlines', url: 'services/emergency-guide.html' },
     { cat: 'pages', title: 'Government Structure & Officials', sub: 'Executive Branch, Sangguniang Bayan, 17 Offices & 37 Barangays', url: 'government/' },
     { cat: 'pages', title: 'Budget & Financial Transparency', sub: 'FY 2026 appropriations (₱394.28M), COA & DPWH records', url: 'budget/' },
     { cat: 'pages', title: 'Municipal Ordinances & Resolutions', sub: 'Verified 2023–2026 Sangguniang Bayan legislation', url: 'legislative/' },
