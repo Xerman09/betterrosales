@@ -28,6 +28,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - Fixed extensionless `service-details/*.html` and navbar links in `services/business.html` for Rosales BPLO and Public Market.
 - Fixed extensionless `service-details/*.html` and navbar links in `services/certificates.html` for Rosales Local Civil Registry Office.
 ### Fixed
+- Synced `vercel.json` into `react-app/vercel.json` (matching the Vercel project's `react-app` Root Directory) and switched `*.html` rules to permanent `redirects` (`/:path*.html` → `/:path*`) so all `.html` links resolve to their canonical clean URLs (`200 OK`) and security/cache headers apply live on Vercel.
 - Added `{ "source": "/(.*)\\.html", "destination": "/$1" }` rewrite in `vercel.json` so all `.html` internal links (e.g., `/legislative/ordinance-framework.html`, `/services/business.html`, `/service-details/*.html`) resolve cleanly with HTTP `200` alongside `"cleanUrls": true` on Vercel.
 - **QA Fix #8**: Made `.breadcrumbs` single-line scrollable on mobile (`<=640px`) in `assets/css/ui-enhancements.css`, shortened `#bte-category` `<option>` labels in `services/business-tax-estimator.html` to prevent mid-word truncation, and bumped `sw.js` to `v17`.
 - **QA Fix #7**: Right-aligned `.mobile-menu-toggle` next to `.header-actions` on mobile/tablet (`<=1024px`) and hid `.gs-trigger-kbd` (`Ctrl K`) on touch/tablet viewports in `assets/css/ui-enhancements.css`.
