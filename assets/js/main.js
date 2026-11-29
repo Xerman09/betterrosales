@@ -834,3 +834,19 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 });
+
+
+// ============================================================================
+// Auto-load Site-Wide Global Search Modal (Ctrl+K) across all portal pages
+// ============================================================================
+(function () {
+    if (document.querySelector('script[src*="assets/js/global-search.js"]')) return;
+    const mainScript = document.querySelector('script[src*="assets/js/main.js"]');
+    const src = mainScript ? mainScript.getAttribute('src') : '';
+    const match = src ? src.match(/^((?:\.\.\/)+)/) : null;
+    const prefix = match ? match[1] : '';
+    const s = document.createElement('script');
+    s.src = `${prefix}assets/js/global-search.js`;
+    s.defer = true;
+    document.head.appendChild(s);
+})();
