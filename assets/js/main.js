@@ -850,3 +850,18 @@ document.addEventListener('DOMContentLoaded', () => {
     s.defer = true;
     document.head.appendChild(s);
 })();
+
+
+// Auto-load Interactive Service Checklist on /service-details/* pages
+(function () {
+    if (!window.location.pathname.includes('/service-details/')) return;
+    if (document.querySelector('script[src*="assets/js/service-checklist.js"]')) return;
+    const mainScript = document.querySelector('script[src*="assets/js/main.js"]');
+    const src = mainScript ? mainScript.getAttribute('src') : '';
+    const match = src ? src.match(/^((?:\.\.\/)+)/) : null;
+    const prefix = match ? match[1] : '';
+    const s = document.createElement('script');
+    s.src = `${prefix}assets/js/service-checklist.js`;
+    s.defer = true;
+    document.head.appendChild(s);
+})();

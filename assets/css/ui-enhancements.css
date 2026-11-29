@@ -5197,3 +5197,144 @@
     display: none;
   }
 }
+
+
+/* --------------------------------------------------------------------------
+   Feature 1: Interactive Service Requirements Checklist & Print Visit Guide
+   -------------------------------------------------------------------------- */
+.scl-toolbar {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+
+.scl-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.scl-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #0f172a;
+  font-variant-numeric: tabular-nums;
+}
+
+.scl-status i {
+  color: #0032a0;
+  font-size: 1rem;
+}
+
+.scl-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.scl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.scl-btn--reset {
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #475569;
+}
+
+.scl-btn--reset:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.scl-btn--print {
+  border: 1px solid #0032a0;
+  background: #0032a0;
+  color: #ffffff;
+}
+
+.scl-btn--print:hover {
+  background: #1d4ed8;
+}
+
+.scl-progress-track {
+  height: 7px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+
+.scl-progress-fill {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, #0032a0 0%, #059669 100%);
+  border-radius: 999px;
+  transition: width 0.2s ease;
+}
+
+.scl-item {
+  cursor: pointer;
+  display: flex !important;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  transition: background-color 0.14s ease, opacity 0.14s ease;
+}
+
+.scl-item:hover {
+  background: #f1f5f9;
+}
+
+.scl-checkbox {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  accent-color: #0032a0;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.scl-hidden-icon {
+  display: none !important;
+}
+
+.scl-item--done > span {
+  text-decoration: line-through;
+  color: #64748b;
+}
+
+@media print {
+  .hotline-bar,
+  .site-header,
+  .info-bar,
+  .site-footer,
+  .scl-actions,
+  .selection-report-popover,
+  #global-search-modal,
+  #pwa-install-banner {
+    display: none !important;
+  }
+
+  .scl-toolbar {
+    border: 1px solid #94a3b8;
+    background: #ffffff;
+  }
+}
