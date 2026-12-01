@@ -267,7 +267,15 @@
                 </li>
               </ul>
             </li>
-            <li><a href="../budget/" data-i18n="leg-transparency">Transparency</a></li>
+            <li><a href="../budget/" data-i18n="leg-transparency">Transparency</a>
+            <a href="#executive-orders" class="leg-category-card">
+              <div class="leg-category-icon"><i class="bi bi-award-fill"></i></div>
+              <div class="leg-category-content">
+                <h2>Executive Orders</h2>
+                <p>Official directives and administrative orders issued by the Office of the Municipal Mayor of Rosales.</p>
+                <span class="leg-category-link">View Executive Orders <i class="bi bi-arrow-down"></i></span>
+              </div>
+            </a></li>
             <li><a href="../contact/" data-i18n="leg-contact">Contact</a></li>
           </ul>
         </nav>
@@ -371,6 +379,23 @@
                 ></span>
               </div>
             </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section bg-alt" id="executive-orders">
+        <div class="container">
+          <div style="margin-bottom: 18px;">
+            <span class="leg-info-tag"><i class="bi bi-pen-fill" aria-hidden="true"></i> Office of the Municipal Mayor</span>
+            <h2 style="margin: 8px 0 6px;">Verified Mayor&rsquo;s Executive Orders</h2>
+            <p style="margin: 0; color: #475569;">Publicly verified Executive Orders issued by Hon. William S. Cezar, Municipal Mayor of Rosales, Pangasinan.</p>
+          </div>
+          <div id="eo-list" class="forms-grid" style="grid-template-columns: 1fr; margin-bottom: 16px;"></div>
+          <div class="emg-corridor-banner" style="margin-bottom: 0;">
+            <i class="bi bi-info-circle-fill" aria-hidden="true"></i>
+            <div>
+              <strong>Public Records Access:</strong> Certified copies of additional local Executive Orders and Sangguniang Bayan issuances archived offline may be requested directly at the <strong>Office of the Municipal Mayor</strong> or the <strong>Sangguniang Bayan Secretariat</strong>, The Presidencia, Poblacion, Rosales · Mon–Fri 8:00 AM – 5:00 PM · Trunkline: <a href="tel:0755824920">(075) 582-4920</a>.
+            </div>
           </div>
         </div>
       </section>
@@ -854,5 +879,6 @@
         });
       });
     </script>
+      <script defer src="../assets/js/executive-orders.js"></script>
   </body>
 </html>

@@ -136,9 +136,11 @@
     if (dynamicLoaded) return;
     dynamicLoaded = true;
     try {
-      const [svcRes, ordRes] = await Promise.allSettled([
+      const [svcRes, ordRes, resRes, eoRes] = await Promise.allSettled([
         fetch(resolveUrl('data/services.json')),
         fetch(resolveUrl('data/ordinances.json')),
+        fetch(resolveUrl('data/resolutions.json')),
+        fetch(resolveUrl('data/executive-orders.json')),
       ]);
       if (svcRes.status === 'fulfilled' && svcRes.value.ok) {
         const data = await svcRes.value.json();
@@ -167,6 +169,38 @@
             sub: title.slice(0, 110),
             keywords: `${o.category || ''} ${o.year || ''}`,
             url: 'legislative/ordinance-framework.html',
+          });
+        });
+      }
+      if (resRes.status === 'fulfilled' && resRes.value.ok) {
+        const data = await resRes.value.json();
+        const list = Array.isArray(data) ? data : data.resolutions || [];
+        list.forEach((r) => {
+          const num = r.resolutionNo || '';
+          const title = r.title || '';
+          if (!num && !title) return;
+          allItems.push({
+            cat: 'ordinances',
+            title: num ? `Resolution ${num}` : title,
+            sub: title.slice(0, 110),
+            keywords: `resolution ${r.sessionDate || ''}`,
+            url: 'legislative/resolution-framework.html',
+          });
+        });
+      }
+      if (eoRes.status === 'fulfilled' && eoRes.value.ok) {
+        const data = await eoRes.value.json();
+        const list = Array.isArray(data) ? data : data.executiveOrders || [];
+        list.forEach((eo) => {
+          const num = eo.eoNo || '';
+          const title = eo.title || '';
+          if (!num && !title) return;
+          allItems.push({
+            cat: 'ordinances',
+            title: num || title,
+            sub: title.slice(0, 110),
+            keywords: `executive order mayor cezar ${eo.issuedDate || ''}`,
+            url: 'legislative/#executive-orders',
           });
         });
       }
