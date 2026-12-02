@@ -9792,31 +9792,22 @@ a.a11y-contact-item:hover i {
 
 .vol-popup {
   position: relative;
+  display: flex;
+  flex-direction: column;
   width: 100%;
-  max-width: 460px;
+  max-width: 448px;
   background: var(--color-bg);
-  border-radius: 20px;
-  /* Cap the card to the viewport at EVERY size and let it scroll internally.
-     Previously this only applied under 500px wide, so landscape phones and
-     short desktop windows (e.g. 667x375, 1280x420) rendered a card taller than
-     the screen with no scroll container — the CTA and the close button were
-     pushed off-screen and could not be reached at all.
-     The vh line is a deliberate fallback: browsers without dvh support drop the
-     line after it, and would otherwise be left with no cap whatsoever. */
-  max-height: calc(100vh - 2 * var(--spacing-sm));
-  max-height: calc(100dvh - 2 * var(--spacing-sm));
-  overflow-x: hidden;
-  overflow-y: auto;
-  overscroll-behavior: contain;
+  border-radius: 22px;
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  /* Keep outer shell overflow:hidden so rounded corners are never sliced by a scrollbar */
+  overflow: hidden;
   box-shadow:
-    0 0 0 1px rgba(0, 50, 160, 0.12),
-    0 8px 32px rgba(0, 0, 0, 0.24),
-    0 28px 72px rgba(0, 0, 0, 0.2);
-  /* Pre-set to match animation from-state — prevents 1-frame render at
-     natural opacity before the animation's fill mode can apply. */
+    0 0 0 1px rgba(255, 255, 255, 0.14),
+    0 12px 36px rgba(6, 24, 68, 0.28),
+    0 32px 72px rgba(6, 24, 68, 0.24);
   opacity: 0;
   transform: scale(0.93) translateY(24px);
-  /* Pre-promote to GPU layer so no mid-animation layer promotion causes a flash. */
   will-change: transform, opacity;
 }
 
@@ -9834,19 +9825,21 @@ a.a11y-contact-item:hover i {
   position: absolute;
   top: 14px;
   right: 14px;
-  width: 36px;
-  height: 36px;
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
-  border: none;
-  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
   color: #fff;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1rem;
-  z-index: 2;
-  transition: background 0.18s ease, transform 0.18s ease;
+  font-size: 0.9375rem;
+  z-index: 3;
+  transition: background 0.18s ease, transform 0.18s ease, border-color 0.18s ease;
 }
 
 /* Expand the pointer target to ~46px without growing the 36px visual circle,
@@ -9874,8 +9867,10 @@ a.a11y-contact-item:hover i {
 
 .vol-popup-header {
   position: relative;
-  padding: 38px 32px 30px;
-  background: linear-gradient(140deg, #0032a0 0%, #003d82 55%, #001f6b 100%);
+  flex-shrink: 0;
+  padding: 28px 28px 22px;
+  background: linear-gradient(140deg, #0032a0 0%, #002b88 55%, #061844 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   text-align: center;
   overflow: hidden;
 }
@@ -9895,29 +9890,28 @@ a.a11y-contact-item:hover i {
 }
 
 .vol-popup-header-bg::before {
-  width: 260px;
-  height: 260px;
+  width: 240px;
+  height: 240px;
   top: -90px;
   right: -70px;
 }
 
 .vol-popup-header-bg::after {
-  width: 180px;
-  height: 180px;
+  width: 170px;
+  height: 170px;
   bottom: -70px;
   left: -50px;
-  background: rgba(247, 127, 0, 0.1);
+  background: rgba(242, 201, 29, 0.1);
 }
 
 .vol-popup-logo {
   position: relative;
   z-index: 1;
   display: block;
-  width: 210px;
+  width: 176px;
   height: auto;
-  max-width: 72%;
-  margin: 0 auto 18px;
-  /* Subtle drop-shadow so the white mark reads against any bg bleed */
+  max-width: 68%;
+  margin: 0 auto 12px;
   filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.22));
   -webkit-user-select: none;
   user-select: none;
@@ -9927,31 +9921,69 @@ a.a11y-contact-item:hover i {
 .vol-popup-title {
   position: relative;
   z-index: 1;
-  font-size: 1.5rem;
+  font-size: 1.375rem;
   font-weight: 800;
+  letter-spacing: -0.02em;
   color: #fff;
-  line-height: 1.15;
-  margin: 0 0 10px;
+  line-height: 1.2;
+  margin: 0 0 8px;
 }
 
 .vol-popup-header-sub {
   position: relative;
   z-index: 1;
-  font-size: 0.875rem;
-  color: rgba(255, 255, 255, 0.75);
-  margin: 0;
-  line-height: 1.55;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.82);
+  margin: 0 auto;
+  max-width: 340px;
+  line-height: 1.5;
 }
 
 .vol-popup-body {
-  padding: 26px 28px 30px;
+  padding: 20px 26px 22px;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .vol-popup-body {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(15, 23, 42, 0.22) transparent;
+  }
+}
+
+.vol-popup-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.vol-popup-body::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.vol-popup-body::-webkit-scrollbar-track {
+  background: transparent;
+  margin: 8px 0;
+}
+
+.vol-popup-body::-webkit-scrollbar-thumb {
+  background-color: rgba(15, 23, 42, 0.2);
+  border-radius: 999px;
+}
+
+.vol-popup-body::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(0, 50, 160, 0.45);
 }
 
 .vol-popup-lead {
-  font-size: 0.9375rem;
+  font-size: 0.9rem;
   color: var(--color-text);
-  line-height: 1.6;
-  margin: 0 0 20px;
+  line-height: 1.55;
+  margin: 0 0 16px;
   text-align: center;
 }
 
@@ -9964,20 +9996,21 @@ a.a11y-contact-item:hover i {
   flex-wrap: wrap;
   gap: 8px;
   justify-content: center;
-  margin-bottom: 26px;
+  margin-bottom: 20px;
 }
 
 .vol-popup-role {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 7px 14px;
-  background: rgba(0, 50, 160, 0.06);
-  border: 1.5px solid rgba(0, 50, 160, 0.14);
-  border-radius: 100px;
-  font-size: 0.8125rem;
+  padding: 6px 13px;
+  background: #f8fafc;
+  border: 1px solid #dbeafe;
+  border-radius: 999px;
+  font-size: 0.8rem;
   font-weight: 600;
   color: var(--color-primary);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
 }
 
 .vol-popup-role i {
@@ -10034,18 +10067,20 @@ a.a11y-contact-item:hover i {
 .vol-popup-skip {
   background: none;
   border: none;
-  color: var(--color-text-light);
+  color: #64748b;
   font-size: 0.8125rem;
+  font-weight: 600;
   font-family: var(--font-main);
   cursor: pointer;
-  padding: 4px 8px;
-  border-radius: 4px;
-  transition: color 0.18s ease;
+  padding: 6px 14px;
+  border-radius: 8px;
+  transition: color 0.18s ease, background-color 0.18s ease;
 }
 
 .vol-popup-skip:hover {
   color: var(--color-text);
-  text-decoration: underline;
+  background: #f1f5f9;
+  text-decoration: none;
 }
 
 /* Keeps a real focus ring — the previous `outline: none` here left keyboard
@@ -10083,30 +10118,31 @@ a.a11y-contact-item:hover i {
 /* Short viewports — landscape phones and shallow desktop windows. The card
    already scrolls, but trimming the generous vertical rhythm keeps the CTA
    above the fold instead of behind a scroll. */
-@media (max-height: 560px) {
+@media (max-height: 660px) {
   .vol-popup-header {
-    padding: 20px 24px 16px;
+    padding: 18px 22px 14px;
   }
 
   .vol-popup-logo {
-    width: 150px;
-    margin-bottom: 10px;
+    width: 140px;
+    margin-bottom: 8px;
   }
 
   .vol-popup-title {
-    font-size: 1.25rem;
+    font-size: 1.2rem;
+    margin-bottom: 4px;
   }
 
   .vol-popup-body {
-    padding: 16px 22px 20px;
+    padding: 14px 22px 16px;
   }
 
   .vol-popup-lead {
-    margin-bottom: 14px;
+    margin-bottom: 12px;
   }
 
   .vol-popup-roles {
-    margin-bottom: 16px;
+    margin-bottom: 14px;
   }
 }
 
