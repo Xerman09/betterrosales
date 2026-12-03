@@ -2,6 +2,19 @@
 
 Use this log as a step-by-step replication guide when adapting the BetterGov municipal portal template to other municipalities. Every commit in this repository is documented below with what was added/changed and what to customize per municipality.
 
+> [!IMPORTANT]
+> **Mandatory Repository Security & Collaborator PR Governance (Do This First on Every New Municipality Repo)**
+>
+> Before inviting collaborators or accepting contributions, lock down `main` so no unverified or unapproved changes can be merged directly:
+> 1. **Code Ownership (`.github/CODEOWNERS`):** Set the repository owner (`@<your-github-handle>`) as the mandatory reviewer across `*`, `/.github/`, `/CNAME`, `/sw.js`, `/vercel.json`, `/data/`, and `/scripts/`.
+> 2. **Automated PR Quality & Security Gate (`.github/workflows/pr-quality-gate.yml` + `scripts/verify-pr-gate.js`):** Runs on every PR to validate JSON/JS syntax, block leaked credentials, enforce `rel="noopener noreferrer"` on `target="_blank"` anchors, verify `CNAME` domain integrity, and test `scripts/vercel-build.js`.
+> 3. **Least-Privilege CI & Dependabot (`.github/workflows/lighthouse.yml`, `.github/dependabot.yml`, `.github/pull_request_template.md`):** Keep `permissions: contents: read` on PR workflows and enable weekly dependency/Actions security updates.
+> 4. **GitHub Branch Ruleset (`Settings → Rules → Rulesets → New branch ruleset` on `main`):**
+>    - Enable **Restrict deletions** and **Block force pushes**.
+>    - Enable **Require a pull request before merging** (`Required approvals: 1`), **Dismiss stale pull request approvals when new commits are pushed**, **Require review from Code Owners**, and **Require approval of the most recent reviewable push**.
+>    - Enable **Require status checks to pass** and add **`Verify Syntax, Security & Static Build`**.
+>    - Invite collaborators with **`Write`** access (not `Admin`).
+
 ---
 
 ## 1. Branding, Favicons & Agent Rules
