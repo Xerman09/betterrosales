@@ -1054,6 +1054,153 @@
         </div>
       </section>
 
+      <!-- Municipal Geospatial Directory (Explore Rosales, Pangasinan) -->
+      <section class="gis-section" id="gis-directory" aria-label="Municipal Geospatial Directory">
+        <div class="container">
+          <div class="gis-header">
+            <div>
+              <span class="gis-eyebrow">
+                <i class="bi bi-compass-fill" aria-hidden="true"></i>
+                Municipal Geospatial Directory
+              </span>
+              <h2>Explore Rosales, Pangasinan</h2>
+              <p>
+                Navigate through Rosales&rsquo;s barangays, municipal facilities, schools, clinics, and public landmarks. Click any pin to view details and get live turn-by-turn directions.
+              </p>
+            </div>
+            <button type="button" class="gis-full-btn" data-gis-fullscreen="true">
+              <span>Full Map View</span>
+              <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <div class="gis-stage" id="gis-stage">
+            <div id="gis-map" class="gis-map" aria-label="Interactive GIS map of Rosales, Pangasinan"></div>
+
+            <aside class="gis-panel" id="gis-panel" aria-label="GIS Explorer Panel">
+              <div class="gis-panel-head">
+                <div>
+                  <div class="gis-panel-title">
+                    <span class="gis-status-dot" aria-hidden="true"></span>
+                    <span>GIS explorer</span>
+                  </div>
+                  <p class="gis-panel-sub">Reference only. Not live safety guidance.</p>
+                </div>
+                <button
+                  type="button"
+                  id="gis-collapse-btn"
+                  class="gis-collapse-btn"
+                  aria-label="Toggle GIS explorer panel"
+                  aria-expanded="true"
+                >
+                  <i class="bi bi-chevron-up" aria-hidden="true"></i>
+                </button>
+              </div>
+
+              <div class="gis-panel-tabs" role="tablist" aria-label="GIS explorer tabs">
+                <button type="button" role="tab" aria-selected="true" class="gis-tab-btn is-active" data-gis-tab="explore">
+                  Explore
+                </button>
+                <button type="button" role="tab" aria-selected="false" class="gis-tab-btn" data-gis-tab="layers">
+                  Map layers
+                </button>
+              </div>
+
+              <div class="gis-pane" id="gis-pane-explore">
+                <div class="gis-search-wrap">
+                  <i class="bi bi-search" aria-hidden="true"></i>
+                  <input
+                    type="search"
+                    id="gis-search"
+                    class="gis-search-input"
+                    placeholder="Search records..."
+                    aria-label="Search Rosales map records"
+                    autocomplete="off"
+                  />
+                </div>
+                <div class="gis-pills" id="gis-pills" role="group" aria-label="Filter map categories"></div>
+                <p class="gis-count" id="gis-count" aria-live="polite">Loading records...</p>
+                <div class="gis-list" id="gis-list"></div>
+              </div>
+
+              <div class="gis-pane" id="gis-pane-layers" hidden>
+                <div class="gis-layers-list">
+                  <label class="gis-layer-row">
+                    <input type="checkbox" data-gis-layer="boundary" checked />
+                    <span>Rosales Municipal Boundary</span>
+                  </label>
+                  <label class="gis-layer-row">
+                    <input type="checkbox" data-gis-layer="municipal_gov" checked />
+                    <span>Municipal Gov &amp; Emergency</span>
+                  </label>
+                  <label class="gis-layer-row">
+                    <input type="checkbox" data-gis-layer="barangay" checked />
+                    <span>Barangays &amp; Halls</span>
+                  </label>
+                  <label class="gis-layer-row">
+                    <input type="checkbox" data-gis-layer="health" checked />
+                    <span>Health &amp; Clinics</span>
+                  </label>
+                  <label class="gis-layer-row">
+                    <input type="checkbox" data-gis-layer="school" checked />
+                    <span>Schools &amp; Colleges</span>
+                  </label>
+                  <label class="gis-layer-row">
+                    <input type="checkbox" data-gis-layer="landmark" checked />
+                    <span>Landmarks &amp; Transport</span>
+                  </label>
+                  <div style="margin-top: 6px; font-size: 0.74rem; font-weight: 700; color: #64748b; text-transform: uppercase;">
+                    Base Map
+                  </div>
+                  <label class="gis-layer-row">
+                    <input type="radio" name="gis-basemap" value="street" checked />
+                    <span>Street Map (OpenStreetMap)</span>
+                  </label>
+                  <label class="gis-layer-row">
+                    <input type="radio" name="gis-basemap" value="light" />
+                    <span>Clean Light (CARTO)</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="gis-panel-footer">
+                <span>OpenStreetMap · R16054118</span>
+                <button type="button" class="gis-footer-full" data-gis-fullscreen="true">FULL MAP</button>
+              </div>
+            </aside>
+
+            <div class="gis-controls" aria-label="Map zoom and view controls">
+              <button type="button" class="gis-ctrl-btn" data-gis-fullscreen="true" aria-label="Toggle fullscreen map" title="Fullscreen">
+                <i class="bi bi-arrows-fullscreen" aria-hidden="true"></i>
+              </button>
+              <button type="button" id="gis-reset-btn" class="gis-ctrl-btn" aria-label="Reset map view" title="Reset view">
+                <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i>
+              </button>
+              <button type="button" id="gis-zoom-in" class="gis-ctrl-btn" aria-label="Zoom in" title="Zoom in">
+                <i class="bi bi-plus-lg" aria-hidden="true"></i>
+              </button>
+              <button type="button" id="gis-zoom-out" class="gis-ctrl-btn" aria-label="Zoom out" title="Zoom out">
+                <i class="bi bi-dash-lg" aria-hidden="true"></i>
+              </button>
+            </div>
+
+            <div class="gis-legend-wrap">
+              <div class="gis-legend-card" id="gis-legend-card" hidden>
+                <div><span class="gis-legend-dot" style="background:#0032a0;"></span> Municipal Gov &amp; Safety</div>
+                <div><span class="gis-legend-dot" style="background:#1d4ed8;"></span> Barangays &amp; Halls</div>
+                <div><span class="gis-legend-dot" style="background:#059669;"></span> Health &amp; Clinics</div>
+                <div><span class="gis-legend-dot" style="background:#d97706;"></span> Schools &amp; Colleges</div>
+                <div><span class="gis-legend-dot" style="background:#dc2626;"></span> Landmarks &amp; Transport</div>
+              </div>
+              <button type="button" id="gis-legend-btn" class="gis-legend-btn" aria-expanded="false">
+                <i class="bi bi-caret-right-fill" aria-hidden="true"></i>
+                <span>Map legend</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- Weather & Location Section -->
       <section class="section weather-map-section">
         <div class="container">
@@ -2441,6 +2588,7 @@
     <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script defer src="assets/js/transparency-dashboard.js"></script>
     <script defer src="assets/js/weather-map.js?v=1.6.5"></script>
+    <script defer src="assets/js/gis-explorer.js"></script>
 
     <!-- Failsafe: Ensure weather section renders even if scripts hang -->
     <!-- Note: map failsafe removed — OSM iframe is now inlined in the HTML and always visible. -->

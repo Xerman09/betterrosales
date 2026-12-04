@@ -19459,6 +19459,12 @@ const TranslationEngine = {
 
   phraseTranslations: {
     fil: {
+      "Municipal Geospatial Directory": "Direktoryo ng Mapa ng Munisipyo",
+      "Explore Rosales, Pangasinan": "Galugarin ang Rosales, Pangasinan",
+      "Full Map View": "Buong Mapa",
+      "GIS explorer": "GIS Explorer",
+      "Map layers": "Mga Layer ng Mapa",
+      "Map legend": "Pananda ng Mapa",
       "Rosales Typhoon, Flood & Emergency Hub": "Hub ng Bagyo, Baha at Emerhensiya ng Rosales",
       "24/7 Emergency & Utility Dispatch": "24/7 Emerhensiya at Utility Dispatch",
       "Official PAGASA Alert Reference": "Opisyal na Gabay ng Alerto ng PAGASA",
@@ -19897,6 +19903,12 @@ const TranslationEngine = {
       'Open Estimator': 'Buksan ang Calculator',
     },
     ilo: {
+      "Municipal Geospatial Directory": "Direktorio ti Mapa ti Munisipio",
+      "Explore Rosales, Pangasinan": "Sukisoken ti Rosales, Pangasinan",
+      "Full Map View": "Pakabuklan a Mapa",
+      "GIS explorer": "GIS Explorer",
+      "Map layers": "Dagiti Layer ti Mapa",
+      "Map legend": "Pagilasinan ti Mapa",
       "Rosales Typhoon, Flood & Emergency Hub": "Hub ti Bagyo, Layus ken Emerhensia ti Rosales",
       "24/7 Emergency & Utility Dispatch": "24/7 Emerhensia ken Utility Dispatch",
       "Official PAGASA Alert Reference": "Opisial a Tarabay ti Alerto ti PAGASA",
