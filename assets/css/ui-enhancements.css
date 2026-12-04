@@ -7203,6 +7203,192 @@ body.gis-fs-lock {
 }
 
 /* ==========================================================================
+   First-Visit Human Verification Gate (#hc-gate-overlay)
+   ========================================================================== */
+.hc-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(6, 24, 68, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.hc-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  color: #0f172a;
+  border-radius: 18px;
+  padding: 24px;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 24px 60px rgba(6, 24, 68, 0.35);
+}
+
+.hc-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.hc-shield {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #eff6ff;
+  color: #0032a0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  flex-shrink: 0;
+}
+
+.hc-kicker {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #0032a0;
+}
+
+.hc-head h2 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin: 0;
+  color: #0f172a;
+}
+
+.hc-desc {
+  font-size: 0.86rem;
+  color: #475569;
+  line-height: 1.5;
+  margin: 0 0 16px;
+}
+
+.hc-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.hc-robot-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  background: #f8fafc;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.hc-checkbox {
+  width: 20px;
+  height: 20px;
+  accent-color: #0032a0;
+  cursor: pointer;
+}
+
+.hc-robot-text {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.hc-robot-badge {
+  margin-left: auto;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #059669;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.hc-math-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.hc-math-lbl {
+  font-size: 0.86rem;
+  color: #1e293b;
+}
+
+.hc-math-input {
+  width: 76px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.hc-math-input:focus {
+  outline: none;
+  border-color: #0032a0;
+  box-shadow: 0 0 0 3px rgba(0, 50, 160, 0.12);
+}
+
+.hc-error {
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.hc-submit {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border-radius: 10px;
+  border: none;
+  background: #0032a0;
+  color: #ffffff;
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.hc-submit:hover {
+  background: #1d4ed8;
+}
+
+.hc-foot {
+  margin: 12px 0 0;
+  text-align: center;
+  font-size: 0.74rem;
+  color: #64748b;
+}
+
+/* ==========================================================================
    Explore by Barangay Interactive Map (index.html #explore-by-barangay)
    ========================================================================== */
 .bexp-section {

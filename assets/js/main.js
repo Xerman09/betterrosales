@@ -958,3 +958,18 @@ document.addEventListener('DOMContentLoaded', () => {
     s.defer = true;
     document.head.appendChild(s);
 })();
+
+// ============================================================================
+// Auto-load First-Visit Human Verification Gate ("I am not a robot")
+// ============================================================================
+(function () {
+    if (document.querySelector('script[src*="assets/js/human-check.js"]')) return;
+    const mainScript = document.querySelector('script[src*="assets/js/main.js"]');
+    const src = mainScript ? mainScript.getAttribute('src') : '';
+    const match = src ? src.match(/^((?:\.\.\/)+)/) : null;
+    const prefix = match ? match[1] : '';
+    const s = document.createElement('script');
+    s.src = `${prefix}assets/js/human-check.js`;
+    s.defer = true;
+    document.head.appendChild(s);
+})();

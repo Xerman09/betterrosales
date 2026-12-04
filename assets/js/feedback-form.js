@@ -66,6 +66,19 @@
         return;
       }
 
+      const honeyEl = form.querySelector('[name="_honey"]');
+      const robotCb = form.querySelector('#fb-robot-check');
+      if (honeyEl && honeyEl.value) {
+        return;
+      }
+      if (robotCb && !robotCb.checked) {
+        statusEl.className = 'fb-form-status is-error';
+        statusEl.innerHTML =
+          '<i class="bi bi-shield-exclamation" aria-hidden="true"></i> Please confirm "I am not a robot" before submitting.';
+        robotCb.focus();
+        return;
+      }
+
       if (submitBtn) {
         submitBtn.disabled = true;
         submitBtn.innerHTML =
