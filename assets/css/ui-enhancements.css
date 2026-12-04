@@ -7640,6 +7640,153 @@ body.gis-fs-lock {
   }
 }
 
+/* Literal Alternating Vertical Timeline (about/index.html) */
+.about-timeline {
+  position: relative;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 12px 0;
+}
+
+.about-timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 3px;
+  transform: translateX(-50%);
+  background: linear-gradient(180deg, #0032a0 0%, #3b82f6 55%, #f2c91d 100%);
+  border-radius: 999px;
+}
+
+.about-tl-item {
+  position: relative;
+  width: 50%;
+  padding: 0 36px 28px 0;
+  box-sizing: border-box;
+}
+
+.about-tl-item:nth-child(even) {
+  margin-left: 50%;
+  padding: 0 0 28px 36px;
+}
+
+.about-tl-item:last-child {
+  padding-bottom: 0;
+}
+
+.about-tl-node {
+  position: absolute;
+  top: 18px;
+  right: -10px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 4px solid #0032a0;
+  box-shadow: 0 0 0 4px rgba(0, 50, 160, 0.14);
+  z-index: 2;
+}
+
+.about-tl-item:nth-child(even) .about-tl-node {
+  right: auto;
+  left: -10px;
+  border-color: #0284c7;
+  box-shadow: 0 0 0 4px rgba(2, 132, 199, 0.14);
+}
+
+.about-tl-item:last-child .about-tl-node {
+  border-color: #eab308;
+  box-shadow: 0 0 0 4px rgba(234, 179, 8, 0.22);
+}
+
+.about-tl-card {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 20px 22px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.about-tl-card:hover {
+  transform: translateY(-2px);
+  border-color: #bfdbfe;
+  box-shadow: 0 10px 24px rgba(0, 50, 160, 0.08);
+}
+
+.about-tl-card::after {
+  content: '';
+  position: absolute;
+  top: 26px;
+  right: -26px;
+  width: 26px;
+  height: 2px;
+  background: #cbd5e1;
+}
+
+.about-tl-item:nth-child(even) .about-tl-card::after {
+  right: auto;
+  left: -26px;
+}
+
+.about-tl-year {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #0032a0;
+  font-size: 0.78rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  margin-bottom: 8px;
+}
+
+.about-tl-card h3 {
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 6px;
+}
+
+.about-tl-card p {
+  font-size: 0.86rem;
+  color: #475569;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .about-timeline::before {
+    left: 14px;
+    transform: none;
+  }
+
+  .about-tl-item,
+  .about-tl-item:nth-child(even) {
+    width: 100%;
+    margin-left: 0;
+    padding: 0 0 22px 42px;
+  }
+
+  .about-tl-node,
+  .about-tl-item:nth-child(even) .about-tl-node {
+    left: 4px;
+    right: auto;
+  }
+
+  .about-tl-card::after,
+  .about-tl-item:nth-child(even) .about-tl-card::after {
+    left: -18px;
+    right: auto;
+    width: 18px;
+  }
+}
+
 /* ==========================================================================
    Explore by Barangay Interactive Map (index.html #explore-by-barangay)
    ========================================================================== */
