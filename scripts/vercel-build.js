@@ -22,6 +22,7 @@ const files = [
 ];
 
 const dirs = [
+  'about',
   'accessibility',
   'assets',
   'budget',
