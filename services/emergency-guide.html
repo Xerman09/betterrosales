@@ -318,6 +318,40 @@
               <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
             </a>
           </div>
+
+          <!-- Live Typhoon & Weather Radar (Windy) -->
+          <div class="windy-card" id="windy-radar-section">
+            <div class="windy-card-head">
+              <div class="windy-card-title">
+                <i class="bi bi-wind" aria-hidden="true"></i>
+                <span>Live Typhoon &amp; Weather Radar (Windy · Rosales, Pangasinan)</span>
+              </div>
+              <div class="windy-ov-row" role="group" aria-label="Windy radar overlay layers">
+                <button type="button" class="windy-ov-btn is-active" data-windy-overlay="wind" aria-pressed="true">Wind &amp; Typhoon</button>
+                <button type="button" class="windy-ov-btn" data-windy-overlay="rain" aria-pressed="false">Rain &amp; Thunder</button>
+                <button type="button" class="windy-ov-btn" data-windy-overlay="clouds" aria-pressed="false">Clouds</button>
+                <button type="button" class="windy-ov-btn" data-windy-overlay="pressure" aria-pressed="false">Pressure</button>
+                <button type="button" class="windy-ov-btn" data-windy-overlay="temp" aria-pressed="false">Temp</button>
+              </div>
+              <a
+                id="windy-open-full"
+                href="https://www.windy.com/15.8942/120.6334?wind,15.8942,120.6334,8"
+                target="_blank"
+                rel="noopener noreferrer"
+                style="font-size:0.78rem;font-weight:700;color:#f2c91d;text-decoration:none;white-space:nowrap;"
+              >
+                Open Full Windy <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+            <div class="windy-frame-wrap windy-frame-wrap--lg">
+              <iframe
+                id="windy-radar-iframe"
+                class="windy-iframe"
+                title="Live Windy Typhoon and Weather Radar centered on Rosales, Pangasinan"
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -660,5 +694,6 @@
     <script defer src="../assets/js/main.js"></script>
     <script defer src="../assets/js/version.js"></script>
     <script defer src="../assets/js/emergency-guide.js"></script>
+    <script defer src="../assets/js/windy-radar.js"></script>
   </body>
 </html>

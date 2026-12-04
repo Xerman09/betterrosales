@@ -1228,6 +1228,19 @@
             </div>
             <div class="map-column">
               <div class="map-card">
+                <div class="wx-map-toolbar" id="wx-map-switcher">
+                  <div class="wx-map-tabs" role="tablist" aria-label="Map view mode">
+                    <button type="button" role="tab" aria-selected="true" class="wx-mode-btn is-active" data-wx-mode="street">
+                      <i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Street Map
+                    </button>
+                    <button type="button" role="tab" aria-selected="false" class="wx-mode-btn" data-wx-mode="windy">
+                      <i class="bi bi-wind" aria-hidden="true"></i> Live Typhoon Radar (Windy)
+                    </button>
+                  </div>
+                  <a href="services/emergency-guide.html#windy-radar-section" style="font-size:0.76rem;font-weight:700;color:#0032a0;text-decoration:none;">
+                    Emergency Hub <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                  </a>
+                </div>
                 <div
                   id="map-container"
                   role="application"
@@ -1243,9 +1256,24 @@
                     aria-label="OpenStreetMap showing Rosales Municipal Hall, Pangasinan"
                   ></iframe>
                 </div>
+                <div id="windy-home-box" hidden>
+                  <div class="windy-home-bar">
+                    <div class="windy-ov-row" role="group" aria-label="Windy radar layers">
+                      <button type="button" class="windy-ov-btn is-active" data-windy-home-ov="wind">Wind &amp; Typhoon</button>
+                      <button type="button" class="windy-ov-btn" data-windy-home-ov="rain">Rain &amp; Thunder</button>
+                      <button type="button" class="windy-ov-btn" data-windy-home-ov="clouds">Clouds</button>
+                    </div>
+                    <a href="https://www.windy.com/15.8942/120.6334?wind,15.8942,120.6334,8" target="_blank" rel="noopener noreferrer" style="font-size:0.74rem;color:#f2c91d;font-weight:700;text-decoration:none;">
+                      Windy.com <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                  <div class="windy-frame-wrap">
+                    <iframe id="windy-home-iframe" class="windy-iframe" title="Live Windy Weather and Typhoon Radar for Rosales, Pangasinan" loading="lazy"></iframe>
+                  </div>
+                </div>
                 <p class="map-attribution">
                   <i class="bi bi-geo-alt" aria-hidden="true"></i>
-                  <span>Rosales Municipal Hall, Pangasinan 2441</span>
+                  <span id="wx-map-attr-text">Rosales Municipal Hall, Pangasinan 2441</span>
                 </p>
                 <p class="sr-only">
                   Interactive map showing the location of Rosales Municipal Hall in Pangasinan,
@@ -2589,6 +2617,7 @@
     <script defer src="assets/js/transparency-dashboard.js"></script>
     <script defer src="assets/js/weather-map.js?v=1.6.5"></script>
     <script defer src="assets/js/gis-explorer.js"></script>
+    <script defer src="assets/js/windy-radar.js"></script>
 
     <!-- Failsafe: Ensure weather section renders even if scripts hang -->
     <!-- Note: map failsafe removed — OSM iframe is now inlined in the HTML and always visible. -->
