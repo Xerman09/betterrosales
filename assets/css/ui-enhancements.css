@@ -8761,6 +8761,10 @@ body.gis-fs-lock {
   gap: 6px;
   padding: 4px 11px;
   border-radius: 999px;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
   background: #eff6ff;
   border: 1px solid #bfdbfe;
   color: #1e40af;
@@ -8972,6 +8976,10 @@ body.gis-fs-lock {
   gap: 8px;
   padding: 6px 14px;
   border-radius: 999px;
+  white-space: nowrap;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
   font-size: 0.85rem;
   font-weight: 700;
   margin-bottom: 14px;

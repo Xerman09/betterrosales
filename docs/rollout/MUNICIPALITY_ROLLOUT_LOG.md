@@ -180,6 +180,7 @@ Use this log as a step-by-step replication guide when adapting the BetterGov mun
 | `fix(ui): tighten desktop navbar spacing for 9 top-level links` | Adjusted `.main-nav ul` (`gap: 2px`) and `.main-nav a` (`font-size: 0.875rem; padding: 8px 9px;`) in `assets/css/ui-enhancements.css` to avoid header crowding at `1280px`. | Applies automatically across all BetterGov portals. |
 | `fix(nav): standardize main navigation order across all HTML pages` | Unified `<nav class="main-nav">` across `58` HTML pages (`Home`, `About`, `Services`, `Government`, `Tourism`, `Statistics`, `Legislative`, `Transparency`, `Contact`) with consistent active-state highlighting. | Keep a single canonical nav order when adding new top-level sections. |
 | `fix(ui): differentiate interactive tourism pills from static badges` | Updated `.tour-hero-pill` and `.tour-filter-pill` from `border-radius: 999px` to `8px` in `assets/css/ui-enhancements.css`. | Applies automatically across all BetterGov portals. |
+| `fix(ui): prevent multi-line wrapping on quiz pill badges` | Added `white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis;` to `.quiz-category-pill` and `.quiz-rank-badge` in `assets/css/ui-enhancements.css`. | Applies automatically across all BetterGov portals. |
 
 
 CUTOFF ======================== Better Tarlac ===================
