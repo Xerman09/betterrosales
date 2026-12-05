@@ -85,7 +85,9 @@
                       `</div>`;
                   return (
                     `<article class="tour-place-card" style="--tour-accent:${escapeHtml(catInfo.color)};">` +
-                      `<a href="place.html?id=${encodeURIComponent(r.id)}" class="tour-place-media-link">${rMedia}</a>` +
+                      `<a href="place.html?id=${encodeURIComponent(r.id)}" class="tour-place-media-link" aria-label="View details for ${escapeHtml(r.name)}">` +
+                        `<div class="tour-place-media">${rMedia}</div>` +
+                      `</a>` +
                       `<div class="tour-place-body">` +
                         `<h3 class="tour-place-title"><a href="place.html?id=${encodeURIComponent(r.id)}" class="tour-place-title-link">${escapeHtml(r.name)}</a></h3>` +
                         `<p class="tour-place-desc">${escapeHtml(r.description)}</p>` +
