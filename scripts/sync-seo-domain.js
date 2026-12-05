@@ -5,7 +5,7 @@
  * and sitemap.xml across all HTML pages.
  *
  * Usage:
- *   node scripts/sync-seo-domain.js [https://betterrosales.vercel.app]
+ *   node scripts/sync-seo-domain.js [https://betterrosales.org]
  */
 
 const fs = require('fs');
@@ -13,7 +13,7 @@ const path = require('path');
 const { execSync } = require('child_process');
 
 const ROOT = path.resolve(__dirname, '..');
-const TARGET_ORIGIN = (process.argv[2] || 'https://betterrosales.vercel.app').replace(/\/+$/, '');
+const TARGET_ORIGIN = (process.argv[2] || 'https://betterrosales.org').replace(/\/+$/, '');
 const OG_IMAGE = `${TARGET_ORIGIN}/assets/images/banners/opengraph.png`;
 
 const NON_INDEXABLE = new Set([
