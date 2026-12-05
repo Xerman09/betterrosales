@@ -639,11 +639,11 @@
               </div>
 
               <div class="fb-field">
-                <label class="fb-robot-label" style="display:flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid #cbd5e1;border-radius:10px;background:#f8fafc;cursor:pointer;">
-                  <input type="checkbox" id="fb-robot-check" name="robot_check" style="width:18px;height:18px;accent-color:#0032a0;" required />
-                  <span style="font-size:0.88rem;font-weight:600;color:#0f172a;">I am not a robot <span style="font-weight:400;color:#64748b;">(spam protection)</span></span>
+                <label class="fb-robot-label">
+                  <input type="checkbox" id="fb-robot-check" name="robot_check" class="fb-robot-checkbox" required />
+                  <span class="fb-robot-text">I am not a robot <span class="fb-robot-hint">(spam protection)</span></span>
                 </label>
-                <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;opacity:0;height:0;width:0;" aria-hidden="true" />
+                <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="fb-honeypot" aria-hidden="true" />
               </div>
 
               <div class="fb-form-status" role="status" aria-live="polite"></div>
