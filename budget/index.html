@@ -272,7 +272,17 @@
                 </li>
               </ul>
             </li>
-            <li><a href="./" class="active" data-i18n="budget-transparency">Transparency</a></li>
+            <li class="has-dropdown">
+              <a href="./" class="active" data-i18n="budget-transparency" aria-haspopup="true" aria-expanded="false">Transparency</a>
+              <ul class="dropdown-menu">
+                <li><a href="./#ari-dependencies">ARI and Dependencies</a></li>
+                <li><a href="./#receipts-expenditures">Receipts and Expenditures</a></li>
+                <li><a href="./#drrm-funds">DRRM Funds</a></li>
+                <li><a href="./#sef-funds">Special Education Funds</a></li>
+                <li><a href="./#procurement">Procurement</a></li>
+                <li><a href="./#dpwh-projects">DPWH Projects</a></li>
+              </ul>
+            </li>
             <li><a href="../contact/" data-i18n="budget-contact">Contact</a></li>
           </ul>
         </nav>
@@ -436,7 +446,7 @@
           </div>
 
           <div class="budget-split-grid">
-            <div class="budget-panel">
+            <div class="budget-panel" id="ari-dependencies">
               <div class="budget-panel-head">
                 <i class="bi bi-file-earmark-text" aria-hidden="true"></i>
                 <h3>Legislative Budget Approvals</h3>
@@ -463,7 +473,7 @@
                   </div>
                   <span class="budget-kv-pill">DBM Share</span>
                 </li>
-                <li>
+                <li id="receipts-expenditures">
                   <div>
                     <strong>Locally Sourced Revenues (LSR)</strong>
                     <span>Real Property Tax, Business Tax &amp; Local Fees</span>
@@ -486,14 +496,14 @@
                   </div>
                   <span class="budget-kv-pill">20% of NTA</span>
                 </li>
-                <li>
+                <li id="drrm-funds">
                   <div>
                     <strong>Local DRRM Fund (RA 10121)</strong>
                     <span>Disaster preparedness, mitigation &amp; quick response</span>
                   </div>
                   <span class="budget-kv-pill">5% Reserve</span>
                 </li>
-                <li>
+                <li id="sef-funds">
                   <div>
                     <strong>Special Education Fund (SEF)</strong>
                     <span>Public school facilities &amp; DepEd Rosales support</span>
@@ -514,7 +524,7 @@
       </section>
 
       <!-- Official Transparency & Audit Portals -->
-      <section class="budget-section-modern budget-section-alt">
+      <section class="budget-section-modern budget-section-alt" id="procurement">
         <div class="container">
           <div class="budget-head-row">
             <div>
@@ -576,7 +586,7 @@
       </section>
 
       <!-- Real Rosales 6th District DPWH Infrastructure Areas -->
-      <section class="budget-section-modern">
+      <section class="budget-section-modern" id="dpwh-projects">
         <div class="container">
           <div class="budget-head-row">
             <div>
