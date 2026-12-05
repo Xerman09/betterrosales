@@ -8232,6 +8232,109 @@ body.gis-fs-lock {
 }
 
 /* ==========================================================================
+   Built by Volunteers Banner ("Cost to the people of Rosales: ₱0")
+   ========================================================================== */
+.vol-zero-section {
+  background: #ffffff;
+  padding: 28px 0 48px;
+}
+
+.vol-zero-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 34px 38px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #0032a0 0%, #0952cc 100%);
+  color: #ffffff;
+  box-shadow: 0 14px 34px rgba(0, 50, 160, 0.2);
+}
+
+.vol-zero-copy {
+  max-width: 620px;
+}
+
+.vol-zero-eyebrow {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #f2c91d;
+  margin-bottom: 8px;
+}
+
+.vol-zero-copy h2 {
+  font-size: clamp(1.5rem, 2.7vw, 2rem);
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 8px;
+  line-height: 1.2;
+}
+
+.vol-zero-copy p {
+  font-size: 0.94rem;
+  color: rgba(255, 255, 255, 0.86);
+  margin: 0;
+  line-height: 1.55;
+}
+
+.vol-zero-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 210px;
+}
+
+.vol-zero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.vol-zero-btn--discord {
+  background: #f2c91d;
+  color: #061844;
+}
+
+.vol-zero-btn--discord:hover {
+  background: #fde047;
+  color: #061844;
+  transform: translateY(-1px);
+}
+
+.vol-zero-btn--github {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  color: #ffffff;
+}
+
+.vol-zero-btn--github:hover {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 720px) {
+  .vol-zero-banner {
+    padding: 26px 22px;
+  }
+
+  .vol-zero-actions {
+    width: 100%;
+  }
+}
+
+/* ==========================================================================
    Explore by Barangay Interactive Map (index.html #explore-by-barangay)
    ========================================================================== */
 .bexp-section {
