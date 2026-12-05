@@ -9549,3 +9549,257 @@ body.gis-fs-lock {
 #dpwh-projects {
   scroll-margin-top: 96px;
 }
+
+/* ============================================================================
+   TOURISM PLACE DETAIL PAGE (/tourism/place.html)
+   ============================================================================ */
+.tour-place-media-link {
+  display: block;
+  text-decoration: none;
+}
+
+.tour-place-title-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.tour-place-title-link:hover {
+  color: #0032a0;
+}
+
+.tour-place-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.tour-detail-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #0032a0;
+  text-decoration: none;
+}
+
+.tour-detail-link:hover {
+  text-decoration: underline;
+}
+
+.tour-detail-main {
+  background: #f8fafc;
+  padding-bottom: 56px;
+}
+
+.tour-detail-topbar {
+  margin: 8px 0 18px;
+}
+
+.tour-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #334155;
+  text-decoration: none;
+}
+
+.tour-back-link:hover {
+  color: #0032a0;
+}
+
+.tour-detail-header {
+  margin-bottom: 24px;
+}
+
+.tour-detail-title {
+  margin: 8px 0 10px;
+  font-size: clamp(1.8rem, 3.2vw, 2.45rem);
+  color: #0f172a;
+  line-height: 1.15;
+}
+
+.tour-detail-lead {
+  margin: 0;
+  font-size: 1.04rem;
+  line-height: 1.55;
+  color: #475569;
+  max-width: 780px;
+}
+
+.tour-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.tour-detail-primary {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tour-detail-media {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  aspect-ratio: 16 / 9;
+}
+
+.tour-detail-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.tour-detail-fallback {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--tour-bg, #eff6ff) 0%, #f8fafc 100%);
+  color: var(--tour-accent, #0032a0);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px;
+  text-align: center;
+}
+
+.tour-detail-fallback i {
+  font-size: 2.8rem;
+}
+
+.tour-detail-fallback span {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.tour-detail-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 22px 24px;
+}
+
+.tour-detail-card h2 {
+  margin: 0 0 12px;
+  font-size: 1.18rem;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tour-detail-card h2 i {
+  color: #0032a0;
+}
+
+.tour-detail-card p {
+  margin: 0;
+  color: #334155;
+  line-height: 1.65;
+  font-size: 0.96rem;
+}
+
+.tour-highlights-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tour-highlights-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.94rem;
+  line-height: 1.5;
+  color: #1e293b;
+}
+
+.tour-highlights-list i {
+  color: #10b981;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.tour-visitor-dl {
+  margin: 0 0 18px;
+}
+
+.tour-visitor-dl dt {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #64748b;
+  margin-top: 12px;
+}
+
+.tour-visitor-dl dt:first-child {
+  margin-top: 0;
+}
+
+.tour-visitor-dl dd {
+  margin: 4px 0 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #0f172a;
+}
+
+.tour-detail-maps-btn {
+  width: 100%;
+}
+
+.tour-detail-related {
+  margin-top: 40px;
+  padding-top: 32px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.tour-detail-related h2 {
+  margin: 0 0 18px;
+  font-size: 1.45rem;
+  color: #0f172a;
+}
+
+.tour-detail-notfound {
+  text-align: center;
+  padding: 56px 24px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  margin: 24px 0;
+}
+
+.tour-detail-notfound i {
+  font-size: 2.5rem;
+  color: #0032a0;
+}
+
+.tour-detail-notfound h1 {
+  margin: 10px 0 8px;
+  font-size: 1.6rem;
+}
+
+.tour-detail-notfound p {
+  margin: 0 0 20px;
+  color: #475569;
+}
+
+@media (max-width: 900px) {
+  .tour-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}

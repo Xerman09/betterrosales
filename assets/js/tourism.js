@@ -119,17 +119,24 @@
               `<span>${escapeHtml(p.barangay)}</span>` +
             `</div>`;
 
+        const detailHref = `place.html?id=${encodeURIComponent(p.id)}`;
+
         return (
           `<article class="tour-place-card" style="--tour-accent:${escapeHtml(catInfo.color)};">` +
-            `<div class="tour-place-media">${mediaHtml}</div>` +
+            `<a href="${detailHref}" class="tour-place-media-link" aria-label="View details for ${escapeHtml(p.name)}">` +
+              `<div class="tour-place-media">${mediaHtml}</div>` +
+            `</a>` +
             `<div class="tour-place-body">` +
-              `<h3 class="tour-place-title">${escapeHtml(p.name)}</h3>` +
+              `<h3 class="tour-place-title"><a href="${detailHref}" class="tour-place-title-link">${escapeHtml(p.name)}</a></h3>` +
               `<p class="tour-place-desc">${escapeHtml(p.description)}</p>` +
               `<div class="tour-place-badges">` +
                 `<span class="tour-badge-cat" style="--tour-accent:${escapeHtml(catInfo.color)};--tour-bg:${escapeHtml(catInfo.bg)};">${escapeHtml(p.categoryLabel)}</span>` +
                 `<span class="tour-badge-brgy"><i class="bi bi-geo-alt" aria-hidden="true"></i> ${escapeHtml(p.barangay)}</span>` +
               `</div>` +
               `<div class="tour-place-links">` +
+                `<a href="${detailHref}" class="tour-detail-link">` +
+                  `<span>View Details</span> <i class="bi bi-arrow-right" aria-hidden="true"></i>` +
+                `</a>` +
                 `<a href="${escapeHtml(p.mapsUrl)}" target="_blank" rel="noopener noreferrer" class="tour-maps-link">` +
                   `<span>View on Maps</span> <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>` +
                 `</a>` +
