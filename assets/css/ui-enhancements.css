@@ -9129,3 +9129,414 @@ body.gis-fs-lock {
     width: 100%;
   }
 }
+
+/* ============================================================================
+   TOURISM HERO, CATEGORY CARDS & PLACES DIRECTORY
+   ============================================================================ */
+.tour-hero {
+  position: relative;
+  padding: 58px 0 48px;
+  color: #ffffff;
+  background:
+    linear-gradient(105deg, rgba(11, 31, 58, 0.94) 0%, rgba(15, 42, 74, 0.85) 55%, rgba(11, 31, 58, 0.72) 100%),
+    url('../images/landmarks/carmen-bridge-tupig.jpg') center/cover no-repeat;
+}
+
+.tour-hero-inner {
+  max-width: 720px;
+  margin-left: 0;
+}
+
+.tour-hero-loc {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #7dd3fc;
+  margin-bottom: 10px;
+}
+
+.tour-hero-title {
+  margin: 0 0 10px;
+  font-size: clamp(2.1rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.1;
+  color: #ffffff;
+}
+
+.tour-hero-tagline {
+  margin: 0 0 12px;
+  font-size: clamp(1.1rem, 2vw, 1.38rem);
+  font-weight: 700;
+  color: #93c5fd;
+}
+
+.tour-hero-desc {
+  margin: 0 0 22px;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #e2e8f0;
+  max-width: 600px;
+}
+
+.tour-hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tour-hero-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(14, 165, 233, 0.22);
+  border: 1px solid rgba(125, 211, 252, 0.45);
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.tour-hero-pill:hover {
+  background: rgba(14, 165, 233, 0.38);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.tour-cat-section {
+  background: #ffffff;
+  padding: 48px 0 32px;
+}
+
+.tour-section-head {
+  margin-bottom: 24px;
+}
+
+.tour-section-head h2 {
+  margin: 0 0 6px;
+  font-size: 1.75rem;
+  color: #0f172a;
+}
+
+.tour-section-head p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.96rem;
+}
+
+.tour-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.tour-cat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  padding: 24px 22px;
+  background: #ffffff;
+  border: 1.5px solid var(--tour-accent, #cbd5e1);
+  border-radius: 14px;
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+}
+
+.tour-cat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.tour-cat-card.is-active {
+  background: #f8fafc;
+  box-shadow: 0 0 0 2px var(--tour-accent, #0032a0);
+}
+
+.tour-cat-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--tour-bg, #eff6ff);
+  color: var(--tour-accent, #0032a0);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  margin-bottom: 16px;
+}
+
+.tour-cat-title {
+  margin: 0 0 8px;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.tour-cat-desc {
+  margin: 0 0 14px;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: #64748b;
+  flex: 1;
+}
+
+.tour-cat-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--tour-accent, #0032a0);
+  font-variant-numeric: tabular-nums;
+}
+
+.tour-places-section {
+  background: #f8fafc;
+  padding: 40px 0 60px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.tour-places-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.tour-places-header h2 {
+  margin: 0 0 4px;
+  font-size: 1.6rem;
+  color: #0f172a;
+}
+
+.tour-places-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.94rem;
+}
+
+.tour-search-wrap {
+  position: relative;
+  min-width: 260px;
+}
+
+.tour-search-wrap i {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #64748b;
+  pointer-events: none;
+}
+
+.tour-search-input {
+  width: 100%;
+  padding: 10px 14px 10px 36px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  font-size: 0.9rem;
+  color: #0f172a;
+}
+
+.tour-search-input:focus {
+  outline: none;
+  border-color: #0032a0;
+  box-shadow: 0 0 0 3px rgba(0, 50, 160, 0.12);
+}
+
+.tour-filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.tour-filter-pill {
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 0.83rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.tour-filter-pill.is-active {
+  background: #0032a0;
+  border-color: #0032a0;
+  color: #ffffff;
+}
+
+.tour-places-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.tour-place-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.tour-place-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--tour-accent, #93c5fd);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.tour-place-media {
+  aspect-ratio: 16 / 10;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+
+.tour-place-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.tour-place-fallback {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--tour-bg, #eff6ff) 0%, #f8fafc 100%);
+  color: var(--tour-accent, #0032a0);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px;
+  text-align: center;
+}
+
+.tour-place-fallback i {
+  font-size: 2rem;
+}
+
+.tour-place-fallback span {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #334155;
+}
+
+.tour-place-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 18px 20px 20px;
+}
+
+.tour-place-title {
+  margin: 0 0 8px;
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.tour-place-desc {
+  margin: 0 0 14px;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #475569;
+  flex: 1;
+}
+
+.tour-place-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.tour-badge-cat {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: var(--tour-bg, #eff6ff);
+  color: var(--tour-accent, #0032a0);
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.tour-badge-brgy {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+.tour-place-links {
+  border-top: 1px solid #f1f5f9;
+  padding-top: 10px;
+}
+
+.tour-maps-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #0032a0;
+  text-decoration: none;
+}
+
+.tour-maps-link:hover {
+  text-decoration: underline;
+}
+
+.tour-empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 40px 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  color: #64748b;
+}
+
+.tour-empty-state i {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 960px) {
+  .tour-cat-grid,
+  .tour-places-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .tour-cat-grid,
+  .tour-places-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tour-search-wrap {
+    width: 100%;
+  }
+}

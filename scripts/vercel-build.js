@@ -39,6 +39,7 @@ const dirs = [
   'sitemap',
   'statistics',
   'terms',
+  'tourism',
 ];
 
 for (const f of files) {
