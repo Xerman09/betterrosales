@@ -612,8 +612,10 @@
     // Render results
     html += results
       .map((result, index) => {
-        let url = result.url;
-        if (!url.startsWith('http') && !url.startsWith('/')) {
+        let url = String(result.url || '');
+        if (/^\s*(?:javascript|data|vbscript):/i.test(url)) {
+          url = '#';
+        } else if (!url.startsWith('http') && !url.startsWith('/')) {
           if (window.location.pathname.includes('/services/')) {
             // Already in services folder
           } else if (!url.startsWith('../') && !url.startsWith('services/')) {
@@ -622,7 +624,7 @@
         }
 
         return `
-                <a href="${url}" class="search-result-item" role="option" data-index="${index}">
+                <a href="${escapeHtml(url)}" class="search-result-item" role="option" data-index="${index}">
                     <div class="search-result-title">
                         ${highlightMatch(result.title, result._query || '')}
                         ${result.processingTime && result.processingTime.toLowerCase().includes('same day') ? '<span class="search-result-badge">Fast</span>' : ''}

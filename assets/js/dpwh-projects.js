@@ -150,6 +150,15 @@
     attachEventListeners();
   }
 
+  function escapeHtml(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
   function renderRows(projects, startIndex, count) {
     const endIndex = Math.min(startIndex + count, projects.length);
     let html = '';
@@ -160,19 +169,19 @@
                 <tr class="dpwh-row" tabindex="0">
                     <td class="col-desc">
                         <div class="dpwh-desc-wrap">
-                            <span class="dpwh-proj-id">${p.id}</span>
-                            <span class="dpwh-cat-badge ${getCategoryClass(p.category)}">${getCategoryLabel(p.category)}</span>
+                            <span class="dpwh-proj-id">${escapeHtml(p.id)}</span>
+                            <span class="dpwh-cat-badge ${getCategoryClass(p.category)}">${escapeHtml(getCategoryLabel(p.category))}</span>
                         </div>
-                        <span class="dpwh-proj-title" title="${p.name}">${truncateText(p.name, CONFIG.truncateLength)}</span>
-                        <span class="dpwh-proj-location"><i class="bi bi-geo-alt"></i>${p.location}</span>
+                        <span class="dpwh-proj-title" title="${escapeHtml(p.name)}">${escapeHtml(truncateText(p.name, CONFIG.truncateLength))}</span>
+                        <span class="dpwh-proj-location"><i class="bi bi-geo-alt"></i>${escapeHtml(p.location)}</span>
                     </td>
                     <td class="col-contractor">
-                        <span class="dpwh-contractor">${p.contractor}</span>
-                        <span class="dpwh-contractor-id">#${p.contractorId}</span>
+                        <span class="dpwh-contractor">${escapeHtml(p.contractor)}</span>
+                        <span class="dpwh-contractor-id">#${escapeHtml(p.contractorId)}</span>
                     </td>
-                    <td class="col-cost">${formatCurrency(p.cost)}</td>
+                    <td class="col-cost">${escapeHtml(formatCurrency(p.cost))}</td>
                     <td class="col-status">${getStatusBadge(p.status)}</td>
-                    <td class="col-date">${formatDate(p.completionDate)}</td>
+                    <td class="col-date">${escapeHtml(formatDate(p.completionDate))}</td>
                 </tr>
             `;
     }

@@ -171,6 +171,7 @@ Use this log as a step-by-step replication guide when adapting the BetterGov mun
 | `feat(tourism): add separate detail pages for all Rosales tourist spots` | Added `tourism/place.html`, `assets/js/tourism-place.js`, enriched `data/tourism.json` (`details`, `highlights`, `gettingThere`, `source` for all `20` spots), linked directory cards in `assets/js/tourism.js` (`View Details →`), added `.tour-detail-*` styles in `assets/css/ui-enhancements.css`, bumped `sw.js` to `v32`, and synced `sitemap.xml`. | Populate `details`, `highlights`, `gettingThere`, and `source` fields for each destination in `data/tourism.json`. |
 | `fix(perf): remove duplicate script includes in index.html` | Removed duplicate `barangay-explorer.js` and `news-headlines.js` `<script>` tags at the bottom of `index.html`. | No per-municipality changes needed. |
 | `fix(security): add HSTS, COOP, and CSP frame-ancestors headers` | Added `Strict-Transport-Security`, `Cross-Origin-Opener-Policy: same-origin`, and `frame-ancestors 'self'` to `vercel.json` and `react-app/vercel.json`. | Applies identically across all Vercel-hosted BetterGov portals. |
+| `fix(security): escape DPWH table fields and sanitize search result URLs` | Added `escapeHtml()` across `renderRows()` in `assets/js/dpwh-projects.js` and blocked `javascript:`/`data:`/`vbscript:` schemes + escaped `href` in `assets/js/search.js`. | Applies identically across all BetterGov portals. |
 
 
 CUTOFF ======================== Better Tarlac ===================
