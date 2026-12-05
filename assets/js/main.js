@@ -973,3 +973,18 @@ document.addEventListener('DOMContentLoaded', () => {
     s.defer = true;
     document.head.appendChild(s);
 })();
+
+// ============================================================================
+// Auto-load Top-of-Site Collapsible Rosales Civic Advisory Banner
+// ============================================================================
+(function () {
+    if (document.querySelector('script[src*="assets/js/advisory-banner.js"]')) return;
+    const mainScript = document.querySelector('script[src*="assets/js/main.js"]');
+    const src = mainScript ? mainScript.getAttribute('src') : '';
+    const match = src ? src.match(/^((?:\.\.\/)+)/) : null;
+    const prefix = match ? match[1] : '';
+    const s = document.createElement('script');
+    s.src = `${prefix}assets/js/advisory-banner.js`;
+    s.defer = true;
+    document.head.appendChild(s);
+})();

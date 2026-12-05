@@ -162,6 +162,7 @@ Use this log as a step-by-step replication guide when adapting the BetterGov mun
 | `feat(ui): polish About Rosales page with KPI strip, Quick Facts split & landmark cards` | Added `.about-kpi-grid`, `.about-facts-split`, `.about-kv-card`, and `.about-landmarks-grid` in `assets/css/ui-enhancements.css` and upgraded `about/index.html` layout & responsiveness. | Reusable across any municipality `/about/` page. |
 | `feat(ui): redesign About Rosales history as alternating vertical timeline` | Added `.about-timeline`, `.about-tl-item`, `.about-tl-node`, and `.about-tl-card` in `assets/css/ui-enhancements.css` and updated `about/index.html` with titled historical milestones. | Reusable across any municipality `/about/` page. |
 | `feat(ui): add era-tinted gradient backgrounds to About Rosales timeline cards` | Styled each `.about-tl-item:nth-child(1..6) .about-tl-card` in `assets/css/ui-enhancements.css` with subtle era-tinted gradient backgrounds and matching year-pill accents. | Reusable across any municipality `/about/` page. |
+| `feat(advisory): add top-of-site collapsible Rosales civic & weather advisory banner` | Added `data/advisories.json` (DOST-PAGASA Agno River Basin & PDRRMO Pangasinan status), `assets/js/advisory-banner.js`, auto-loader in `assets/js/main.js`, `.adv-*` styles in `assets/css/ui-enhancements.css`, and `sw.js` `v26`. | Update `data/advisories.json` with verified local/provincial advisories for the target municipality. |
 
 
 CUTOFF ======================== Better Tarlac ===================
