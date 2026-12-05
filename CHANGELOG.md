@@ -29,6 +29,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - **Real Property Tax (Amilyar) & Cedula Estimator** (`services/rpt-estimator.html`, `assets/js/rpt-estimator.js`): added dual-tab RA 7160 statutory calculator (Sec. 218 assessment levels, Sec. 233(a) 1% Basic RPT + Sec. 235 1% SEF, Sec. 250–251 quarterly & prompt-payment cap; Sec. 157 Individual & Sec. 158 Corporate Cedula) with links from `services/tax-payments.html` and `assets/js/global-search.js`.
 
 ### Fixed
+- Tightened desktop `.main-nav` link spacing (`font-size: 0.875rem; padding: 8px 9px; gap: 2px`) in `assets/css/ui-enhancements.css` to prevent crowding across 9 top-level items.
 - Increased `.tour-filter-pill` tap height to `min-height: 44px` on `tourism/index.html`.
 - Increased mobile/tablet header tap targets (`.lang-btn`, `.gs-trigger-btn`, `.mobile-menu-toggle`) to `44×44px` minimum at `<=1024px` in `assets/css/ui-enhancements.css`.
 - Added SHA-384 Subresource Integrity (`integrity` + `crossorigin="anonymous"`) attributes to `chart.js@4.4.1` in `budget/index.html` and `statistics/index.html`.

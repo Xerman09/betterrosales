@@ -215,7 +215,7 @@
 }
 
 .main-nav ul {
-  gap: 4px;
+  gap: 2px;
   align-items: center;
 }
 
@@ -224,8 +224,8 @@
   align-items: center;
   white-space: nowrap;
   font-weight: 600;
-  font-size: 0.9375rem;
-  padding: 8px 11px;
+  font-size: 0.875rem;
+  padding: 8px 9px;
   border-radius: 8px;
   color: #1e293b !important;
   transition: var(--transition-smooth);
