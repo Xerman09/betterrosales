@@ -176,6 +176,7 @@ Use this log as a step-by-step replication guide when adapting the BetterGov mun
 | `fix(security): externalize gtag init and restrict CSP img-src origins` | Extracted inline Google Analytics snippet to `assets/js/gtag-init.js`, tightened CSP `img-src` in `vercel.json` and `react-app/vercel.json` to explicit OSM/Windy/Leaflet/GA origins, and bumped `sw.js` to `v33`. | Update GA measurement ID in `assets/js/gtag-init.js` if changed for the target municipality. |
 | `fix(security): add SHA-384 SRI hash to chart.js on budget and statistics` | Added `integrity="sha384-..." crossorigin="anonymous"` for `chart.js@4.4.1` in `budget/index.html` and `statistics/index.html`. | Recompute SRI hash if Chart.js version is upgraded. |
 | `fix(a11y): enforce 44x44px minimum header tap targets on mobile and tablet` | Increased `.gs-trigger-btn`, `.header-actions .lang-btn`, and `.mobile-menu-toggle` to `min-width: 44px; min-height: 44px;` at `<=1024px` in `assets/css/ui-enhancements.css`. | Applies automatically across all BetterGov portals. |
+| `fix(a11y): increase tourism filter pill height to 44px minimum` | Added `min-height: 44px; padding: 10px 16px;` to `.tour-filter-pill` in `assets/css/ui-enhancements.css`. | Applies automatically across all BetterGov portals. |
 
 
 CUTOFF ======================== Better Tarlac ===================
