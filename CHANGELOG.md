@@ -29,6 +29,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - **Real Property Tax (Amilyar) & Cedula Estimator** (`services/rpt-estimator.html`, `assets/js/rpt-estimator.js`): added dual-tab RA 7160 statutory calculator (Sec. 218 assessment levels, Sec. 233(a) 1% Basic RPT + Sec. 235 1% SEF, Sec. 250–251 quarterly & prompt-payment cap; Sec. 157 Individual & Sec. 158 Corporate Cedula) with links from `services/tax-payments.html` and `assets/js/global-search.js`.
 
 ### Fixed
+- Removed duplicate `barangay-explorer.js` and `news-headlines.js` `<script>` includes in `index.html`.
 - Added era-themed gradient backgrounds and matching year-pill accents to each `.about-tl-card` milestone on `about/index.html` (with a featured navy civic card for `Present`) in `assets/css/ui-enhancements.css`.
 - Redesigned `History of Rosales (1852 – Present)` in `about/index.html` into a true alternating vertical timeline (`.about-timeline` / `.about-tl-item` in `assets/css/ui-enhancements.css`) with a central gradient spine, circular milestone nodes, connector stems, and mobile left-rail stacking.
 - Upgraded `about/index.html` UI with a 5-card verified Municipal Profile KPI strip (`.about-kpi-grid`), an asymmetric Heritage & Municipal Quick Facts split panel (`.about-facts-split`), and 4-column `16:10` landmark photo cards with location tags (`.about-landmarks-grid`) in `assets/css/ui-enhancements.css`.
