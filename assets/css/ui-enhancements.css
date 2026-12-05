@@ -5150,15 +5150,15 @@
   }
 
   .gs-trigger-btn {
-    min-height: 36px;
-    min-width: 36px;
+    min-height: 44px;
+    min-width: 44px;
     justify-content: center;
   }
 
   .header-actions .lang-btn {
-    min-height: 34px;
-    min-width: 34px;
-    padding: 5px 9px !important;
+    min-height: 44px;
+    min-width: 44px;
+    padding: 6px 10px !important;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -5233,8 +5233,8 @@
   .site-header .mobile-menu-toggle {
     order: 3;
     margin-left: 2px;
-    min-width: 38px;
-    min-height: 38px;
+    min-width: 44px;
+    min-height: 44px;
   }
 }
 
