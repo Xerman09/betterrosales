@@ -33,6 +33,7 @@ const dirs = [
   'legislative',
   'news',
   'privacy',
+  'quiz',
   'service-details',
   'services',
   'sitemap',

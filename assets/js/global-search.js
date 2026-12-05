@@ -24,6 +24,7 @@
     // Core Pages
     { cat: 'pages', title: 'Home — LGU Rosales Civic Portal', sub: 'Services, transparency, weather, landmarks & hotlines', url: '' },
     { cat: 'pages', title: 'About Rosales, Pangasinan', sub: 'History (1852), geography, F. Sionil José, 37 barangays & landmarks', url: 'about/' },
+    { cat: 'pages', title: 'Rosales Heritage Quiz', sub: 'Interactive 10-question quiz on Rosales history, F. Sionil José & landmarks', url: 'quiz/' },
     { cat: 'pages', title: 'Services Directory (50+ Municipal Services)', sub: 'Search certificates, permits, tax, MSWDO & health guides', url: 'services/' },
     { cat: 'pages', title: 'Business Tax Estimator (RA 7160)', sub: 'Estimate annual & quarterly Local Business Tax brackets', url: 'services/business-tax-estimator.html' },
     { cat: 'pages', title: 'Real Property Tax (Amilyar) & Cedula Estimator', sub: 'Estimate annual/quarterly RPT & Community Tax Certificate fees', url: 'services/rpt-estimator.html' },
