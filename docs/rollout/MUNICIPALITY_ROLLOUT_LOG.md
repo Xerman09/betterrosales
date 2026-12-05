@@ -183,6 +183,7 @@ Use this log as a step-by-step replication guide when adapting the BetterGov mun
 | `fix(ui): prevent multi-line wrapping on quiz pill badges` | Added `white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis;` to `.quiz-category-pill` and `.quiz-rank-badge` in `assets/css/ui-enhancements.css`. | Applies automatically across all BetterGov portals. |
 | `fix(ui): clamp news headlines and tourism card descriptions to 3 lines` | Added `-webkit-line-clamp: 3` on `.gnews-title` and `.tour-place-desc` plus `margin-top: auto` on `.tour-place-badges` in `assets/css/ui-enhancements.css`. | Applies automatically across all BetterGov portals. |
 | `fix(a11y): extract contact anti-bot inline styles and upgrade muted contrast` | Moved inline styles on `.fb-robot-label`, `#fb-robot-check`, and `_honey` in `contact/index.html` into `.fb-robot-*` / `.fb-honeypot` CSS classes and darkened `.gnews-date` & `.fb-robot-hint` to `#475569`. | Applies automatically across all BetterGov portals. |
+| `fix(responsive): unify tablet grid breakpoints at 960px` | Aligned `.bexp-grid` and `.tour-detail-grid` collapse breakpoints from `900px` to `960px` in `assets/css/ui-enhancements.css` and bumped `sw.js` to `v34`. | Applies automatically across all BetterGov portals. |
 
 
 CUTOFF ======================== Better Tarlac ===================
