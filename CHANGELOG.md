@@ -29,6 +29,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - **Real Property Tax (Amilyar) & Cedula Estimator** (`services/rpt-estimator.html`, `assets/js/rpt-estimator.js`): added dual-tab RA 7160 statutory calculator (Sec. 218 assessment levels, Sec. 233(a) 1% Basic RPT + Sec. 235 1% SEF, Sec. 250–251 quarterly & prompt-payment cap; Sec. 157 Individual & Sec. 158 Corporate Cedula) with links from `services/tax-payments.html` and `assets/js/global-search.js`.
 
 ### Fixed
+- Fixed desktop/laptop header horizontal overflow and logo/language-button clipping (`1025px–1360px`) by shrinking `.logo-img` to `40px`, compacting `.main-nav` links (`0.83rem`, `7px`), hiding `.gs-trigger-kbd` below `1360px`, and collapsing `.main-nav` into the drawer menu at `<=1180px` (`sw.js` `v35`).
 - Unified tablet grid collapse breakpoints (`.bexp-grid` and `.tour-detail-grid` aligned to `max-width: 960px`) in `assets/css/ui-enhancements.css` and bumped `sw.js` to `v34`.
 - Extracted inline styles on `#fb-robot-check` / `_honey` in `contact/index.html` into `.fb-robot-*` classes and darkened `.gnews-date` and `.fb-robot-hint` to `#475569` in `assets/css/ui-enhancements.css` for WCAG AA contrast.
 - Added 3-line truncation (`-webkit-line-clamp: 3`) on `.gnews-title` and `.tour-place-desc` with `margin-top: auto` on `.tour-place-badges` in `assets/css/ui-enhancements.css` for balanced card heights.

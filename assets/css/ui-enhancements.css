@@ -206,12 +206,43 @@
   transition: var(--transition-smooth);
 }
 
+.site-header .header-inner {
+  gap: 10px;
+}
+
+.site-header .logo-container {
+  flex-shrink: 0;
+}
+
 .site-header .logo-img {
+  height: 40px;
+  width: auto;
   transition: transform 0.2s ease;
 }
 
 .site-header .logo-container:hover .logo-img {
   transform: scale(1.02);
+}
+
+.site-header .header-actions {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.site-header .lang-selector {
+  display: flex;
+  gap: 4px;
+}
+
+.site-header .lang-btn {
+  padding: 5px 8px;
+  font-size: 0.78rem;
+}
+
+.main-nav {
+  min-width: 0;
 }
 
 .main-nav ul {
@@ -224,12 +255,78 @@
   align-items: center;
   white-space: nowrap;
   font-weight: 600;
-  font-size: 0.875rem;
-  padding: 8px 9px;
+  font-size: 0.83rem;
+  padding: 7px 7px;
   border-radius: 8px;
   color: #1e293b !important;
   transition: var(--transition-smooth);
   position: relative;
+}
+
+@media (max-width: 1360px) {
+  .gs-trigger-kbd {
+    display: none !important;
+  }
+
+  .gs-trigger-btn {
+    padding: 5px 10px;
+  }
+}
+
+@media (max-width: 1180px) {
+  .site-header {
+    padding: 10px 0;
+  }
+
+  .site-header .header-inner {
+    flex-wrap: wrap;
+    justify-content: flex-start !important;
+    gap: 8px;
+    min-height: 44px;
+  }
+
+  .site-header .header-actions {
+    margin-left: auto;
+    order: 2;
+    gap: 6px;
+  }
+
+  .site-header .mobile-menu-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    order: 3;
+    margin-left: 2px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .main-nav {
+    order: 4;
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, opacity 0.25s ease;
+    opacity: 0;
+  }
+
+  .main-nav.active {
+    max-height: 75vh;
+    overflow-y: auto;
+    opacity: 1;
+    padding-top: 8px;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+  }
+
+  .main-nav a {
+    width: 100%;
+    justify-content: space-between;
+  }
 }
 
 .main-nav .dropdown-menu {
