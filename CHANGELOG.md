@@ -29,6 +29,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - **Real Property Tax (Amilyar) & Cedula Estimator** (`services/rpt-estimator.html`, `assets/js/rpt-estimator.js`): added dual-tab RA 7160 statutory calculator (Sec. 218 assessment levels, Sec. 233(a) 1% Basic RPT + Sec. 235 1% SEF, Sec. 250–251 quarterly & prompt-payment cap; Sec. 157 Individual & Sec. 158 Corporate Cedula) with links from `services/tax-payments.html` and `assets/js/global-search.js`.
 
 ### Fixed
+- Added SHA-384 Subresource Integrity (`integrity` + `crossorigin="anonymous"`) attributes to `chart.js@4.4.1` in `budget/index.html` and `statistics/index.html`.
 - Externalized inline Google Analytics (`gtag`) initialization into `assets/js/gtag-init.js` across HTML pages and tightened CSP `img-src` from wildcard `https:` to explicit map/weather/analytics origins in `vercel.json` and `react-app/vercel.json` (`sw.js` `v33`).
 - Added SHA-384 Subresource Integrity (`integrity` + `crossorigin="anonymous"`) attributes to all external CDN scripts and stylesheets (`bootstrap-icons@1.11.1`, `leaflet@1.9.4`, `@dotlottie/player-component@2.7.12`) across `60` HTML pages.
 - Escaped all dynamic JSON fields in `dpwh-projects.js` and added URL-scheme sanitization + escaping in `search.js` before `innerHTML` insertion.

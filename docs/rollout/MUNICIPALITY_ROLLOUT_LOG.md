@@ -174,6 +174,7 @@ Use this log as a step-by-step replication guide when adapting the BetterGov mun
 | `fix(security): escape DPWH table fields and sanitize search result URLs` | Added `escapeHtml()` across `renderRows()` in `assets/js/dpwh-projects.js` and blocked `javascript:`/`data:`/`vbscript:` schemes + escaped `href` in `assets/js/search.js`. | Applies identically across all BetterGov portals. |
 | `fix(security): add SHA-384 SRI integrity hashes to external CDN assets` | Added `integrity="sha384-..." crossorigin="anonymous"` for `bootstrap-icons@1.11.1`, `leaflet@1.9.4`, and `@dotlottie/player-component@2.7.12` across `60` HTML pages. | Recompute SRI hashes if CDN package versions are upgraded. |
 | `fix(security): externalize gtag init and restrict CSP img-src origins` | Extracted inline Google Analytics snippet to `assets/js/gtag-init.js`, tightened CSP `img-src` in `vercel.json` and `react-app/vercel.json` to explicit OSM/Windy/Leaflet/GA origins, and bumped `sw.js` to `v33`. | Update GA measurement ID in `assets/js/gtag-init.js` if changed for the target municipality. |
+| `fix(security): add SHA-384 SRI hash to chart.js on budget and statistics` | Added `integrity="sha384-..." crossorigin="anonymous"` for `chart.js@4.4.1` in `budget/index.html` and `statistics/index.html`. | Recompute SRI hash if Chart.js version is upgraded. |
 
 
 CUTOFF ======================== Better Tarlac ===================
