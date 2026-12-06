@@ -45,8 +45,15 @@
       const res = await fetch(resolveUrl('data/advisories.json'));
       if (!res.ok) return;
       const data = await res.json();
+      const WARNING_LEVELS = new Set(['warning', 'danger', 'alert', 'critical']);
       const list = Array.isArray(data.advisories) ? data.advisories : [];
-      item = list.find((a) => a && a.active && !isDismissed(a.id));
+      item = list.find(
+        (a) =>
+          a &&
+          a.active === true &&
+          WARNING_LEVELS.has(String(a.level || '').toLowerCase()) &&
+          !isDismissed(a.id)
+      );
     } catch {
       return;
     }

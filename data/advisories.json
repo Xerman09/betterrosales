@@ -2,8 +2,8 @@
   "advisories": [
     {
       "id": "rosales-agno-weather-2026-12",
-      "active": true,
-      "level": "warning",
+      "active": false,
+      "level": "info",
       "badge": "ADVISORY",
       "title": "Agno River Basin & Weather Monitoring: Non-Flood Watch (Rosales, Pangasinan)",
       "summary": "DOST-PAGASA currently lists the Agno River Basin—which borders Rosales along Carmen Bridge and the Lagasit River plains—under Non-Flood Watch status, with routine monitoring for localized thunderstorms and San Roque Dam releases.",
