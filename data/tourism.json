@@ -49,6 +49,14 @@
       "icon": "bi-bicycle",
       "color": "#ea580c",
       "bg": "#ffedd5"
+    },
+    {
+      "id": "products",
+      "title": "Delicacies & Local Products",
+      "subtitle": "Discover Rosales's OTOP smoked tinapa, grilled tupig, patupat, palay rice, and Acop woodcraft.",
+      "icon": "bi-basket2-fill",
+      "color": "#be123c",
+      "bg": "#ffe4e6"
     }
   ],
   "places": [
@@ -410,6 +418,114 @@
       "gettingThere": "Begin from Poblacion Rosales heading east toward Barangay Acop.",
       "source": "Eastern Pangasinan Cycling & Outdoor Routes",
       "image": "../assets/images/landmarks/acop-lake.jpg",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Acop+Rosales+Pangasinan"
+    },
+    {
+      "id": "carmen-tinapa-otop",
+      "name": "Carmen Tinapa (Smoked Fish — OTOP)",
+      "category": "products",
+      "categoryLabel": "Delicacies & Local Products",
+      "barangay": "Brgy. Carmen West",
+      "description": "Rosales's official One Town, One Product (OTOP) with over 50 years of fish-smoking tradition and its own June Tinapa Festival.",
+      "details": "Smoked fish (tinapa) centered in Barangay Carmen West is Rosales's official One Town, One Product (OTOP) and a cornerstone livelihood for over 50 years. Celebrated every June during the annual Tinapa Festival, Carmen's export-quality smoked fish draws early-morning buyers and pasalubong travelers from across Luzon.",
+      "highlights": [
+        "Official One Town, One Product (OTOP) of Rosales, Pangasinan",
+        "Over 50 years of traditional fish-smoking heritage in Brgy. Carmen West",
+        "Celebrated annually every June during the Rosales Tinapa Festival"
+      ],
+      "gettingThere": "Located in Barangay Carmen West near Carmen Bridge and MacArthur Highway.",
+      "source": "Province of Pangasinan / Manila Bulletin",
+      "image": "../assets/images/landmarks/carmen-bridge-tupig.jpg",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Carmen+West+Rosales+Pangasinan"
+    },
+    {
+      "id": "rosales-tupig-delicacy",
+      "name": "Charcoal-Grilled Tupig",
+      "category": "products",
+      "categoryLabel": "Delicacies & Local Products",
+      "barangay": "Brgy. Carmen West",
+      "description": "Signature Pangasinan delicacy of ground glutinous rice, coconut strips, and sugar wrapped in banana leaves and grilled over hot charcoal.",
+      "details": "Along MacArthur Highway approaching Carmen Bridge, roadside stalls grill fresh tupig throughout the day. Made from ground glutinous rice, coconut milk, coconut strips, and muscovado sugar wrapped in wilted banana leaves, it is Rosales's most sought-after warm pasalubong snack.",
+      "highlights": [
+        "Prepared fresh over charcoal along the Carmen Bridge corridor",
+        "Traditional blend of glutinous rice, coconut strips, and muscovado",
+        "Wrapped in banana leaves for smoky aroma and easy travel"
+      ],
+      "gettingThere": "Sold along MacArthur Highway in Barangay Carmen West on the approach to Carmen Bridge.",
+      "source": "Province of Pangasinan Cultural Profile",
+      "image": "../assets/images/landmarks/carmen-bridge-tupig.jpg",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Carmen+Bridge+Rosales+Pangasinan"
+    },
+    {
+      "id": "rosales-patupat",
+      "name": "Patupat (Woven-Leaf Rice Delicacy)",
+      "category": "products",
+      "categoryLabel": "Delicacies & Local Products",
+      "barangay": "Rosales Markets",
+      "description": "Traditional Pangasinan sticky rice delicacy wrapped in woven coconut leaves and sold in local markets.",
+      "details": "Patupat is a classic Pangasinan kakanin prepared by packing glutinous rice into small hand-woven coconut-leaf pouches and simmering them in sweet syrup. Sold fresh in local Rosales public markets and nearby kakanin stalls, it pairs naturally with morning coffee.",
+      "highlights": [
+        "Hand-woven coconut-leaf pouches filled with sweet glutinous rice",
+        "Traditional Pangasinan kakanin staple in local public markets",
+        "Popular morning treat and hometown pasalubong"
+      ],
+      "gettingThere": "Available at Rosales Public Market in Poblacion and Carmen market stalls.",
+      "source": "Rosales Local Culinary & Market Records",
+      "image": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rosales+Public+Market+Pangasinan"
+    },
+    {
+      "id": "rosales-palay-rice",
+      "name": "Rosales Palay & Local Rice Produce",
+      "category": "products",
+      "categoryLabel": "Delicacies & Local Products",
+      "barangay": "Acop / Cabugawan / Guiling",
+      "description": "Core agricultural rice harvest across Rosales's fertile plains supporting Eastern Pangasinan's grain trade.",
+      "details": "As an agricultural junction in Pangasinan's breadbasket, Rosales produces substantial harvests of palay (rice) across rural barangays such as Acop, Cabugawan, Guiling, and Tumana. Local rice mills and market traders supply households and regional buyers across Pangasinan and Tarlac.",
+      "highlights": [
+        "Primary agricultural driver across Rosales's 37 barangays",
+        "Freshly milled Pangasinan rice sold in Poblacion and Carmen markets",
+        "Supported by local irrigation networks and farming cooperatives"
+      ],
+      "gettingThere": "Purchased in bulk or retail at Carmen Talipapa and Rosales Public Market.",
+      "source": "Municipality of Rosales Agricultural Profile",
+      "image": "../assets/images/landmarks/acop-lake.jpg",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rosales+Public+Market+Pangasinan"
+    },
+    {
+      "id": "acop-chopping-boards",
+      "name": "Acop Hardwood Chopping Boards & Woodcraft",
+      "category": "products",
+      "categoryLabel": "Delicacies & Local Products",
+      "barangay": "Brgy. Acop",
+      "description": "Long-standing Barangay Acop cottage industry crafting durable wooden chopping boards and kitchen woodcraft.",
+      "details": "Barangay Acop is locally recognized for its traditional woodworking cottage industry, where skilled artisans craft sturdy hardwood chopping boards and utilitarian woodcraft sold to households and market vendors across Eastern Pangasinan.",
+      "highlights": [
+        "Handcrafted wooden chopping boards and kitchen woodcraft",
+        "Vital rural livelihood in Barangay Acop",
+        "Durable local craftsmanship built from seasoned wood"
+      ],
+      "gettingThere": "Travel east from Poblacion Rosales along the Barangay Acop road.",
+      "source": "Municipality of Rosales Barangay Profile",
+      "image": "",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Acop+Rosales+Pangasinan"
+    },
+    {
+      "id": "acop-charcoal-craft",
+      "name": "Acop Traditional Charcoal Production",
+      "category": "products",
+      "categoryLabel": "Delicacies & Local Products",
+      "barangay": "Brgy. Acop",
+      "description": "Rural Barangay Acop livelihood producing cooking charcoal that fuels local households, tupig grills, and tinapa smokers.",
+      "details": "Alongside its woodcraft and chopping board industry, Barangay Acop sustains traditional charcoal production — supplying clean-burning cooking fuel used across Rosales households as well as Carmen's roadside tupig grills and fish-smoking kilns.",
+      "highlights": [
+        "Secondary cottage industry in Barangay Acop",
+        "Supports local food vendors including tupig and tinapa producers",
+        "Distributed through local Rosales markets and barangay traders"
+      ],
+      "gettingThere": "Situated in Barangay Acop east of Poblacion Rosales.",
+      "source": "Municipality of Rosales Economic & Barangay Profile",
+      "image": "",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Acop+Rosales+Pangasinan"
     }
   ]
