@@ -6469,12 +6469,12 @@ const translations = {
 
   fil: {
     'nav-home': 'Tahanan',
-    'nav-services': 'Mga Serbisyo',
+    'nav-services': 'Serbisyo',
     'nav-government': 'Pamahalaan',
     'nav-statistics': 'Estadistika',
     'nav-legislative': 'Lehislatura',
-    'nav-transparency': 'Transparensiya',
-    'nav-contact': 'Makipag-ugnayan',
+    'nav-transparency': 'Badyet',
+    'nav-contact': 'Kontak',
     'nav-budget': 'Badyet',
     'nav-news': 'Balita',
     'nav-faq': 'Mga Tanong',
@@ -12944,12 +12944,12 @@ const translations = {
 
   ilo: {
     'nav-home': 'Pagtaengan',
-    'nav-services': 'Dagiti Serbisio',
+    'nav-services': 'Serbisio',
     'nav-government': 'Gobierno',
     'nav-statistics': 'Estadistika',
     'nav-legislative': 'Lehislatura',
     'nav-transparency': 'Kinasiluag',
-    'nav-contact': 'Kontaken',
+    'nav-contact': 'Kontak',
     'nav-budget': 'Badyet',
     'nav-news': 'Damag',
     'nav-faq': 'Saludsod',
