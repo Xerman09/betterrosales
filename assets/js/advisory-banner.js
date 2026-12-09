@@ -42,16 +42,16 @@
 
     let item = null;
     try {
-      const res = await fetch(resolveUrl('data/advisories.json'));
+      const res = await fetch(resolveUrl('data/advisories.json'), { cache: 'no-store' });
       if (!res.ok) return;
       const data = await res.json();
-      const WARNING_LEVELS = new Set(['warning', 'danger', 'alert', 'critical']);
+      const CRITICAL_LEVELS = new Set(['critical', 'danger', 'alert']);
       const list = Array.isArray(data.advisories) ? data.advisories : [];
       item = list.find(
         (a) =>
           a &&
           a.active === true &&
-          WARNING_LEVELS.has(String(a.level || '').toLowerCase()) &&
+          (a.critical === true || CRITICAL_LEVELS.has(String(a.level || '').toLowerCase())) &&
           !isDismissed(a.id)
       );
     } catch {

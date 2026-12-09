@@ -36,6 +36,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - Refreshed `data/news-headlines.json` via `scripts/sync-rosales-news.js` (`12` verified Google News Rosales, Pangasinan headlines).
 
 ### Fixed
+- Tightened `assets/js/advisory-banner.js` (`cache: 'no-store'`) so the top-of-site banner only displays for critical emergencies (`critical: true` or `level` in `critical`/`danger`/`alert`), hiding non-critical routine monitoring (`sw.js` `v42`).
 - Shortened verbose Filipino/Ilocano nav labels (`Serbisyo`, `Badyet`, `Kontak`) in `assets/js/translations.js`, hid `.gs-trigger-kbd` below `1440px`, and raised the navbar drawer collapse to `<=1240px` in `assets/css/ui-enhancements.css` (`sw.js` `v39`) so `FIL`/`ILO` labels never collide with the Search button.
 - Restricted the top-of-site advisory banner (`assets/js/advisory-banner.js`) to render only when an item in `data/advisories.json` has `active: true` and a warning/alert level (`warning`, `danger`, `alert`, `critical`), and deactivated the routine `Non-Flood Watch` entry (`sw.js` `v38`).
 - Wrapped related-destination card media in `<div class="tour-place-media">` (`16:10` aspect ratio) inside `assets/js/tourism-place.js` so tall portrait photos (`Carmen Bridge`) no longer stretch card heights (`sw.js` `v36`).
