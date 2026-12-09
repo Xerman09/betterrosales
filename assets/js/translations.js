@@ -13281,7 +13281,7 @@ const translations = {
     'tax-online-title': 'Online a Transaksiyon ti Buwis',
     'tax-online-subtitle': 'Agbayad ti buwis ken bayad online babaen ti opisial a Filipizen portal',
     'tax-rpt-billing': 'Buwis iti Tunay na Kukua Billing & Payment',
-    'tax-rpt-billing-desc': 'View iti pay iyong buwis iti tunay na kukua (amilyar) online',
+    'tax-rpt-billing-desc': 'View iti pay ti buwis iti tunay na kukua (amilyar) online',
     'tax-payment-order': 'Online a Payment Order',
     'tax-payment-order-desc':
       'Iproseso dagiti payment order para kadagiti nagduduma a bayad ti munisipalidad',
@@ -13535,9 +13535,9 @@ const translations = {
     'a11y-all-images-have-descriptive-alt-text':
       'Amin a ladawan ket addaan ti deskripsion nga alt text.',
     'a11y-better-solano-is-committed-to-ensuring-digital':
-      'Ti Better Rosales ay nakatuon iti pagtiyak ti digital na accessibility para iti dagiti taong maaari kapansanan. Patuloy naming pinapabuti ti karanasan ti gumagamit para iti lahat iti inilalapat ti dagiti kaugnay na pamantayan ti accessibility.',
+      'Ti Better Rosales ay nakatuon iti pagtiyak ti digital na accessibility para iti dagiti taong maaari kapansanan. Patuloy naming pinapabuti ti karanasan ti gumagamit para iti amin iti inilalapat ti dagiti kaugnay na pamantayan ti accessibility.',
     'a11y-better-solano-is-committed-to-ensuring-that-our':
-      'Ti Better Rosales ay nakatuon iti pagtiyak na ti aming dagiti digital na serbisio ay naa-access ti lahat ti umili, anuman ti kakayahan. Kami view accessibility saan as isang feature, ngunit as isang fundamental right.',
+      'Ti Better Rosales ay nakatuon iti pagtiyak na ti aming dagiti digital na serbisio ay naa-access ti amin a umili, anuman ti kakayahan. Kami view accessibility saan as isang feature, ngunit as isang fundamental right.',
     'a11y-blgf-portal': 'BLGF Portal',
     'a11y-business': 'Negosio',
     'a11y-certificates': 'Dagiti Sertipiko',
@@ -13662,7 +13662,7 @@ const translations = {
       'Forward to Tesorero ti Munisipalidad for pirma and iruar',
     'acct-freedom-of-information': 'Wayawaya ti Impormasion',
     'acct-gather-and-consolidate-financial-data-from-all':
-      'Tipunin ken pagsama-samahin ti datos pinansyal manipud iti lahat ti pondo',
+      'Tipunin ken pagsama-samahin ti datos pinansyal manipud iti amin a pondo',
     'acct-gather-source-documents-dvs-ors-jvs-etc':
       'Tipunin ti dagiti pinagmulang dokumento (DVs, ORs, JVs, atbp.)',
     'acct-government': 'Gobierno',
@@ -13887,7 +13887,7 @@ const translations = {
     'assessor-lgu-solano-facebook': 'LGU Rosales Facebook',
     'assessor-lis-pendens': 'Lis Pendens',
     'assessor-list-of-all-properties-declared-under-a-persons':
-      'Listahan ti lahat ti ari-ariang idineklara iti pangalan ti isang tao.',
+      'Listahan ti amin a ari-ariang idineklara iti pangalan ti isang tao.',
     'assessor-location': 'Lokasion',
     'assessor-mortgage-annotation': 'Anotasyon ti Mortgage',
     'assessor-municipal-assessors-office': 'Opisina ti Assessor ti Munisipalidad',
@@ -14114,7 +14114,7 @@ const translations = {
     'biz-public-safety': 'Kaligtasan Pampubliko',
     'biz-quick-links': 'Dagiti Napartak a Silpo',
     'biz-renew-your-existing-business-permit-online':
-      'I-renew ti iyong umiiral na permiso iti negosio online',
+      'I-renew ti umiiral na permiso iti negosio online',
     'biz-resolution-framework': 'Balangkas ti Resolusion',
     'biz-resources': 'Dagiti Rekurso',
     'biz-sangguniang-bayan': 'Sangguniang Bayan',
@@ -14128,7 +14128,7 @@ const translations = {
     'biz-terms-of-use': 'Dagiti Kondision ti Panagusar',
     'biz-tricycle-franchising-records': 'Prangkisa ti Traysikel ken dagiti Rekord',
     'biz-view-and-pay-your-business-tax-bills-online':
-      'Kitaen ken bayaran ti iyong dagiti bill ti buwis iti negosio online',
+      'Kitaen ken bayaran ti dagiti bill ti buwis iti negosio online',
     'biz-volunteer-with-us': 'Ag-volunteer kadakami',
     'bpl-10-minutes': '10 minuto',
     'bpl-12-days': '1-2 aldaw',
@@ -14146,7 +14146,7 @@ const translations = {
     'bpl-affidavit-of-closure': 'Sinumpaang Salaysay ti Pagsasara',
     'bpl-agriculture': 'Agrikultura',
     'bpl-all-clearances-must-be-current-year':
-      'Lahat ti dagiti clearance dapat be kasalukuyang tawen',
+      'amin a dagiti clearance dapat be kasalukuyang tawen',
     'bpl-annual-renewal-of-existing-business-permit':
       'Taunang panagpabaro ti umiiral na permiso iti negosio (Enero 1-20 nang walang karagdagang singil)',
     'bpl-application-for-new-business-permit-for':
@@ -14664,7 +14664,7 @@ const translations = {
     'cr-tax-payments': 'Panagbayad ti Buwis',
     'cr-terms-of-use': 'Dagiti Kondision ti Panagusar',
     'cr-the-certificate-of-no-marriage-record-cenomar-is':
-      'Ti Certificate ti No Marriage Record (CENOMAR) ay isang sertipikasion issued iti pamamagitan ti PSA stating na isang person ay maaari walang record ti marriage. Itong ay commonly kasapulan para iti lisensia iti kasal dagiti aplikasyon, visa dagiti aplikasyon, iti iba pang legal dagiti layunin.',
+      'Ti Certificate ti No Marriage Record (CENOMAR) ay isang sertipikasion issued babaen ti PSA stating na isang person ay maaari walang record ti marriage. Itong ay commonly kasapulan para iti lisensia iti kasal dagiti aplikasyon, visa dagiti aplikasyon, iti iba pang legal dagiti layunin.',
     'cr-the-local-civil-registrar-handles-the':
       'Ti Local Civil Registrar handles ti panagparehistro ti deaths iti panagipaay ti dagiti sertipikadong tunay na kopya ti sertipiko ti pagkamatays para iti deaths na occurred iti Rosales.',
     'cr-the-local-civil-registrar-issues-certified-true':
@@ -14799,7 +14799,7 @@ const translations = {
     'dc-resources': 'Dagiti Rekurso',
     'dc-sangguniang-bayan': 'Sangguniang Bayan',
     'dc-select-the-scenario-that-applies-to-your-situation':
-      'Pilien ti senaryo na naaangkop iti iyong sitwasyon',
+      'Pilien ti senaryo na naaangkop iti sitwasyon',
     'dc-services': 'Dagiti Serbisio',
     'dc-sitemap': 'Mapa ti Site',
     'dc-skip-to-main-content': 'Lumaktaw iti kangrunaan a linaon',
@@ -14915,7 +14915,7 @@ const translations = {
     'eng-5-sets-specifications': '5 set - Specifications',
     'eng-57-days': '5-7 Aldaw',
     'eng-a-building-permit-is-required-prior-to':
-      'A pasdek permit ay kasapulan baro ti konstruksyon, pagbabago, malaking pagkukumpuni, wenno renobasyon ti anumang pasdek/istruktura',
+      'A pasdek permit ay kasapulan baro ti konstruksyon, pagbabago, malaking pagkukumpuni, wenno renobasyon ti aniaman a pasdek/istruktura',
     'eng-accessibility': 'Aksesibilidad',
     'eng-agriculture': 'Agrikultura',
     'eng-architectural-permit': 'Permit ti Arkitektura',
@@ -15158,7 +15158,7 @@ const translations = {
     'err404-tax-payments': 'Panagbayad ti Buwis',
     'err404-terms-of-use': 'Dagiti Kondision ti Panagusar',
     'err404-the-requested-page-is-not-accessible-at-this-time':
-      'Ti requested page ay saan accessible iti itong time. It maaari be undergoing panagrang-ay, subject iti pag-apruba, wenno reserved para iti research dagiti layunin. Kami appreciate iyong understanding iti encourage ikaw iti revisit soon.',
+      'Ti requested page ay saan accessible iti itong time. It maaari be undergoing panagrang-ay, subject iti pag-apruba, wenno reserved para iti research dagiti layunin. Kami appreciate ti understanding iti encourage ikaw iti revisit soon.',
     'err404-volunteer-with-us': 'Ag-volunteer kadakami',
     'err500-accessibility': 'Aksesibilidad',
     'err500-agriculture': 'Agrikultura',
@@ -15206,7 +15206,7 @@ const translations = {
     'faq-barangay-residence-certificate': 'Barangay Residence Sertipiko',
     'faq-bettergovph': 'BetterGov.ph',
     'faq-birth-certificate-or-any-valid-id-showing-your':
-      'Sertipiko ti Kapanganakan wenno anumang balidong ID na nagpapakita ti iyong edad (60 pataas)',
+      'Sertipiko ti Kapanganakan wenno aniaman a balidong ID na nagpapakita ti edad (60 pataas)',
     'faq-blgf-portal': 'BLGF Portal',
     'faq-both-are-certified-true-copies-psa-certificates':
       'Both are nasertipikaran pudno dagiti kopia. PSA dagiti sertipiko are the nationally-recognized version kasapulan for passport and visa dagiti aplikasion. Lokal civil registrar dagiti sertipiko are accepted for most lokal dagiti transaksion and are often processed faster.',
@@ -15256,7 +15256,7 @@ const translations = {
     'faq-open-data-philippines': 'Open Data Philippines',
     'faq-openjs-foundation': 'OpenJS Foundation',
     'faq-ordinance-framework': 'Balangkas ti Ordinansa',
-    'faq-photocopy-of-your-valid-id': 'Photocopy ti iyong balidong ID',
+    'faq-photocopy-of-your-valid-id': 'Photocopy ti balidong ID',
     'faq-privacy-policy': 'Pagannurotan ti Pagkapribado',
     'faq-public-safety': 'Kaligtasan Pampubliko',
     'faq-quick-links': 'Dagiti Napartak a Silpo',
@@ -16059,7 +16059,7 @@ const translations = {
     'leg-accessibility': 'Aksesibilidad',
     'leg-agriculture': 'Agrikultura',
     'leg-all-enacted-ordinances-and-resolutions-are-made':
-      'Lahat ti enacted ordinances iti resolutions ay ginagawang magagamit iti publiko bilang bahagi ti aming commitment iti bukas na panagtaripato.',
+      'amin a enacted ordinances iti resolutions ay ginagawang magagamit iti publiko bilang bahagi ti aming commitment iti bukas na panagtaripato.',
     'leg-browse-ordinances': 'Mag-browse ti dagiti Ordinansa',
     'leg-business': 'Negosio',
     'leg-certificates': 'Dagiti Sertipiko',
@@ -16190,7 +16190,7 @@ const translations = {
     'magri-benefits': 'Dagiti Benepisyo',
     'magri-blgf-portal': 'BLGF Portal',
     'magri-business': 'Negosio',
-    'magri-by-application': 'Sa pamamagitan ti Aplikasyon',
+    'magri-by-application': 'babaen ti Aplikasyon',
     'magri-by-schedule': 'Ayon iti Iskedyul',
     'magri-calamity-certification': 'Sertipikasion ti Kalamidad',
     'magri-certificates': 'Dagiti Sertipiko',
@@ -16253,7 +16253,7 @@ const translations = {
     'magri-free': 'Libre',
     'magri-free-certified-inbred-rice-seeds-for-registered':
       'Libreng sertipikadong inbred na binhi ti bigas para iti dagiti rehistradong mannalon',
-    'magri-free-of-charge-for-all-farmers': 'Libre para iti lahat ti mannalon',
+    'magri-free-of-charge-for-all-farmers': 'Libre para iti amin a mannalon',
     'magri-freedom-of-information': 'Wayawaya ti Impormasion',
     'magri-freesubsidized': 'Libre/Subsidyado',
     'magri-general-requirements-for-certifications': 'Sapasap Dagiti kasapulan for Certifications',
@@ -16278,7 +16278,7 @@ const translations = {
     'magri-livestock-registration': 'Panagparehistro ti Livestock',
     'magri-livestock-training': 'Panagsanay iti Livestock',
     'magri-loan-facilitation-for-rice-production-through':
-      'Panagpasimple ti pautang para iti produksyon ti bigas iti pamamagitan ti dagiti kasosyong institusyon',
+      'Panagpasimple ti pautang para iti produksyon ti bigas babaen ti dagiti kasosyong institusyon',
     'magri-location': 'Lokasion',
     'magri-low-interest': 'Mababang Interes',
     'magri-market-access': 'Access iti Tiendaan',
@@ -16387,7 +16387,7 @@ const translations = {
     'magri-vaccination-deworming-and-veterinary-consultations':
       'Bakuna, pagpapapurga, ken konsultasyon iti beterinaryo',
     'magri-valid-id': 'Balido nga ID',
-    'magri-valid-id-any-governmentissued-id': 'Balidong ID (anumang government-issued ID)',
+    'magri-valid-id-any-governmentissued-id': 'Balidong ID (aniaman a government-issued ID)',
     'magri-volunteer-with-us': 'Ag-volunteer kadakami',
     'market-10-minutes': '10 minuto',
     'market-100-per-1000-income': '+ ₱1.00 tunggal ₱1,000 income',
@@ -16400,7 +16400,7 @@ const translations = {
     'market-additional-based-on-gross-receipts': '+ karagdagan based on gross dagiti resibo',
     'market-agriculture': 'Agrikultura',
     'market-all-vendors-must-have-valid-stall-rental-receipts':
-      'Ti lahat ti vendor ay dapat may dagiti balidong resibo ti panagabang ti stall',
+      'Ti amin a vendor ay dapat may dagiti balidong resibo ti panagabang ti stall',
     'market-any-individual-or-entity-selling-goods-in-the':
       'Ti sinumang indibidwal wenno entidad na nagbebenta ti dagiti kalakal iti pamilihang bayan ay dapat agbayad ti bayad iti pagpasok',
     'market-any-individual-or-stallholder-may-file-a-formal':
@@ -16604,7 +16604,7 @@ const translations = {
     'mbudget-empowering-the-people-of-solano-with-transparent':
       'Panangted ti bileg kadagiti umili ti Rosales nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Rosales.',
     'mbudget-ensure-all-documents-are-complete-before':
-      'Ensure lahat ti dagiti dokumento ay kumpletong baro panagisumite',
+      'Ensure amin a dagiti dokumento ay kumpletong baro panagisumite',
     'mbudget-environment': 'Aglawlaw',
     'mbudget-freedom-of-information': 'Wayawaya ti Impormasion',
     'mbudget-government': 'Gobierno',
@@ -16633,7 +16633,7 @@ const translations = {
     'mbudget-obligation-request-processing-barangay-budget':
       'Panagproseso ti obligation request, panagrepaso ti badyet ti barangay, ken panagisagana ti badyet ti SEF',
     'mbudget-obr-duly-signed-by-the-municipal-budget-officer':
-      'ObR duly signed iti pamamagitan ti Opisina ti Badyet ti Munisipalidad',
+      'ObR duly signed babaen ti Opisina ti Badyet ti Munisipalidad',
     'mbudget-obr-with-assigned-account-code': 'ObR na may nakatalagang account code',
     'mbudget-office': 'Opisina',
     'mbudget-office-information': 'Impormasion ti Opisina',
@@ -16785,7 +16785,7 @@ const translations = {
     'mc-freedom-of-information': 'Wayawaya ti Impormasion',
     'mc-frequently-asked-questions': 'Dagiti Masansan a Maisaludsod',
     'mc-get-your-copy-of-com-duly-registered-and-signed':
-      'Alaen ti iyong kopya ti COM na wastong nairehistro ken nilagdaan ti Receiving Officer ken MCR wenno sinumang awtorisadong lumagda. Punuan ti Client Feedback Form ken ihulog iti itinalagang suggestion box.',
+      'Alaen ti kopya ti COM na wastong nairehistro ken nilagdaan ti Receiving Officer ken MCR wenno sinumang awtorisadong lumagda. Punuan ti Client Feedback Form ken ihulog iti itinalagang suggestion box.',
     'mc-government': 'Gobierno',
     'mc-health': 'Salun-at',
     'mc-home': 'Pagtaengan',
@@ -17088,7 +17088,7 @@ const translations = {
     'mgs-agency-actionactivity': 'Ahensia Action/Activity',
     'mgs-agriculture': 'Agrikultura',
     'mgs-all-requests-must-have-approved-supporting':
-      'Lahat ti dagiti kiddaw ay dapat maaari naaprubahang dagiti suportang dokumento',
+      'amin a dagiti kiddaw ay dapat maaari naaprubahang dagiti suportang dokumento',
     'mgs-approved-purchase-requests-pr': 'Naaprubaran Purchase Dagiti kiddaw (PR)',
     'mgs-approved-trip-ticket': 'Naaprubaran Trip Ticket',
     'mgs-apr-supporting-documents': 'APR, Supporting dagiti dokumento',
@@ -17630,9 +17630,9 @@ const translations = {
     'mswdosvc-activity': 'Aktibidad',
     'mswdosvc-agriculture': 'Agrikultura',
     'mswdosvc-all-information-is-treated-with-confidentiality':
-      'Ti lahat ti impormasion ay tinatrato nang may pagiging kumpidensyal',
+      'Ti amin a impormasion ay tinatrato nang may pagiging kumpidensyal',
     'mswdosvc-all-information-is-treated-with-strict':
-      'Ti lahat ti impormasion ay tinatrato nang may mahigpit na pagiging kumpidensyal',
+      'Ti amin a impormasion ay tinatrato nang may mahigpit na pagiging kumpidensyal',
     'mswdosvc-all-services-are-free-of-charge': 'All dagiti serbisio are LIBRE of singir',
     'mswdosvc-approval-and-signing': 'Panag-apruba ken panagpirma',
     'mswdosvc-approval-and-signing-by-mswdo-head': 'Panag-apruba ken pagpirma ti Pinuno ti MSWDO',
@@ -17991,7 +17991,7 @@ const translations = {
     'ord-social-services': 'Serbisio Sosyal',
     'ord-tax-payments': 'Panagbayad ti Buwis',
     'ord-terms-of-use': 'Dagiti Kondision ti Panagusar',
-    'ord-view-all-ordinances-on-sb-website': 'Kitaen ti Lahat ti Ordinansa iti Website ti SB',
+    'ord-view-all-ordinances-on-sb-website': 'Kitaen ti amin a Ordinansa iti Website ti SB',
     'ord-volunteer-with-us': 'Ag-volunteer kadakami',
     'privacy-access-controls-and-authentication':
       'Dagiti kontrol iti panag-access ken panagpaneknek',
@@ -18037,7 +18037,7 @@ const translations = {
       'Panangted ti bileg kadagiti umili ti Rosales nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Rosales.',
     'privacy-environment': 'Aglawlaw',
     'privacy-essential-cookies': 'Dagiti Mahahalagang Cookie:',
-    'privacy-exercising-your-rights': 'Paggamit ti Iyong dagiti Karapatan',
+    'privacy-exercising-your-rights': 'Paggamit ti dagiti Karapatan',
     'privacy-freedom-of-information': 'Wayawaya ti Impormasion',
     'privacy-general-geographic-location-countryregion-level':
       'Sapasap geographic location (country/region level)',
@@ -18128,7 +18128,7 @@ const translations = {
     'privacy-to-maintain-and-improve-civic-services-information':
       'To taginayonen and improve civic dagiti serbisio impormasion',
     'privacy-to-respond-to-your-inquiries-and-feedback':
-      'To respond iti iyong dagiti pagtatanong iti dagiti puna',
+      'To respond iti dagiti pagtatanong iti dagiti puna',
     'privacy-traffic-sources-and-user-flow': 'Dagiti pinagmulan ti trapiko ken daloy ti gumagamit',
     'privacy-transparency': 'transparency',
     'privacy-transparency-2': 'Transparensiya',
@@ -18136,7 +18136,7 @@ const translations = {
     'privacy-under-the-data-privacy-act-of-2012-we-process':
       'Under the Datos Privacy Act of 2012, we iproseso personal impormasion based on the following lawful criteria:',
     'privacy-under-the-data-privacy-act-of-2012-you-have-the':
-      'Under ti Data Privacy Act ti 2012, ikaw ay maaari ti following dagiti karapatan regarding iyong personal na impormasion:',
+      'Under ti Data Privacy Act ti 2012, ikaw ay maaari ti following dagiti karapatan regarding ti personal na impormasion:',
     'privacy-volunteer-with-us': 'Ag-volunteer kadakami',
     'privacy-volunteerbetterrosalesorg': 'volunteer@betterrosales.org',
     'privacy-we-collect-minimal-information-necessary-to':
@@ -18146,7 +18146,7 @@ const translations = {
     'privacy-we-encourage-you-to-review-the-privacy-policies':
       'We encourage you to repasuen the privacy policies of any external websites you bisitaen through links on our platform.',
     'privacy-we-implement-appropriate-technical-and':
-      'Kami implement naaangkop na technical iti organizational dagiti hakbang iti protect iyong personal na impormasion, kabilang ti:',
+      'Kami implement naaangkop na technical iti organizational dagiti hakbang iti protect ti personal na impormasion, kabilang ti:',
     'privacy-we-may-update-this-privacy-policy-from-time-to':
       'Kami maaari update itong Privacy Policy manipud iti time iti time iti reflect dagiti pagbabago iti aming dagiti kasanayan, legal dagiti kasapulan, wenno para iti iba pang operational reasons. Kapag kami make dagiti pagbabago:',
     'privacy-we-retain-personal-information-only-for-as-long':
@@ -18160,12 +18160,12 @@ const translations = {
     'privacy-while-we-strive-to-protect-your-information-no':
       'While we strive to salakniban your impormasion, no method of transmission over the Internet or elektroniko storage is 100% natalged. We cannot guarantee absolute security but are committed to maintaining industry-standard protections.',
     'privacy-you-can-disable-cookies-through-your-browser':
-      'Maaari mong i-disable ti dagiti cookie iti pamamagitan ti dagiti setting ti iyong browser',
+      'Maaari mong i-disable ti dagiti cookie babaen ti dagiti setting ti browser',
     'privacy-you-may-also-file-a-complaint-with-the-national':
-      'Ikaw maaari din file isang reklamo na maaari ti National Privacy Commission no ikaw believe iyong data privacy dagiti karapatan ay maaari been violated:',
+      'Ikaw maaari din file isang reklamo na maaari ti National Privacy Commission no ikaw believe ti data privacy dagiti karapatan ay maaari been violated:',
     'privacy-your-continued-use-of-the-website-after-changes':
       'Your continued usaren of the website after changes constitutes acceptance of the na-update patakaran',
-    'privacy-your-rights': 'Ti Iyong dagiti Karapatan',
+    'privacy-your-rights': 'Ti ti dagiti Karapatan',
     'privacy-your-rights-under-the-data-privacy-act':
       'Dagiti Karbenganmo iti sidong ti Data Privacy Act',
     'propdec-35-working-days': '3-5 Aldaw ti Trabaho',
@@ -18334,7 +18334,7 @@ const translations = {
     'reso-social-services': 'Serbisio Sosyal',
     'reso-tax-payments': 'Panagbayad ti Buwis',
     'reso-terms-of-use': 'Dagiti Kondision ti Panagusar',
-    'reso-view-all-resolutions-on-sb-website': 'Kitaen ti Lahat ti Resolusion iti Website ti SB',
+    'reso-view-all-resolutions-on-sb-website': 'Kitaen ti amin a Resolusion iti Website ti SB',
     'reso-volunteer-with-us': 'Ag-volunteer kadakami',
     'safety-accessibility': 'Aksesibilidad',
     'safety-agriculture': 'Agrikultura',
@@ -18497,7 +18497,7 @@ const translations = {
     'sitemap-transparency': 'Transparensiya',
     'sitemap-treasurers-office': 'Opisina ti Tesorero',
     'sitemap-tricycle-franchising': 'Prangkisa ti Traysikel',
-    'sitemap-via-filipizen': 'iti pamamagitan ti Filipizen',
+    'sitemap-via-filipizen': 'babaen ti Filipizen',
     'sitemap-volunteer-with-us': 'Ag-volunteer kadakami',
     'slaughter-1-hour': '1 oras',
     'slaughter-10-minutes': '10 minuto',
@@ -18521,7 +18521,7 @@ const translations = {
     'slaughter-activity': 'Aktibidad',
     'slaughter-agriculture': 'Agrikultura',
     'slaughter-all-animals-must-pass-antemortem-inspection':
-      'Ti lahat ti hayop ay dapat pumasa iti ante-mortem na inspeksyon baro ti panagparti',
+      'Ti amin a hayop ay dapat pumasa iti ante-mortem na inspeksyon baro ti panagparti',
     'slaughter-antemortem-inspection-of-carabao': 'Ante-mortem na inspeksyon ti kalabaw',
     'slaughter-antemortem-inspection-of-cattle': 'Ante-mortem na inspeksyon ti baka',
     'slaughter-antemortem-inspection-of-goat': 'Ante-mortem na inspeksyon ti kambing',
@@ -18892,7 +18892,7 @@ const translations = {
     'tax-tax-payments': 'Panagbayad ti Buwis',
     'tax-terms-of-use': 'Dagiti Kondision ti Panagusar',
     'tax-view-and-pay-your-real-property-tax-amilyar-online':
-      'View iti pay iyong buwis iti tunay na kukua (amilyar) online',
+      'View iti pay ti buwis iti tunay na kukua (amilyar) online',
     'tax-volunteer-with-us': 'Ag-volunteer kadakami',
     'terms-a-clear-description-of-your-concern': 'Nalawag a deskripsion ti pakaseknaam',
     'terms-acceptance-of-terms': 'Panangawat kadagiti Kondision',
@@ -18911,9 +18911,9 @@ const translations = {
     'terms-any-bugs-viruses-or-other-harmful-components':
       'Any bugs, viruses, or sabali harmful components transmitted through the site',
     'terms-any-errors-omissions-or-outdated-information':
-      'Anumang dagiti error, dagiti pagkukulang, wenno outdated impormasion',
+      'aniaman a dagiti error, dagiti pagkukulang, wenno outdated impormasion',
     'terms-any-interruption-suspension-or-cessation-of':
-      'Anumang pagkaantala, pagsuspinde, wenno pagtigil ti availability ti website',
+      'aniaman a pagkaantala, pagsuspinde, wenno pagtigil ti availability ti website',
     'terms-any-loss-corruption-or-disclosure-of-data-or':
       'Any loss, corruption, or disclosure of datos or impormasion',
     'terms-as-a-volunteerrun-initiative-this-website-does':
@@ -18922,7 +18922,7 @@ const translations = {
       '\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"As Is\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\" Disclaimer',
     'terms-available-or-accessible-at-all-times': 'Magun-od or magun-od at all times',
     'terms-betterrosalesorg-is-a-civic-platform-dedicated-to':
-      'Ti BetterRosales.org ay isang civic platform na nakatuon iti panagipaay-kapangyarihan iti dagiti tao ti Rosales iti pamamagitan ti panagipaay ti transparent na access iti dagiti serbisio, dagiti programa, iti pampublikong funds ti LGU Rosales.',
+      'Ti BetterRosales.org ay isang civic platform na nakatuon iti panagipaay-kapangyarihan iti dagiti tao ti Rosales babaen ti panagipaay ti transparent na access iti dagiti serbisio, dagiti programa, iti pampublikong funds ti LGU Rosales.',
     'terms-betterrosalesorg-provides-public-domain':
       'Ti BetterRosales.org ay nagbibigay ti impormasion iti pampublikong domain upang suportahan ti civic engagement, transparency, iti maaari kaalamang pakikilahok iti lokal na governance.',
     'terms-betterrosalesorg-values-accuracy-public-safety-and':
@@ -18941,7 +18941,7 @@ const translations = {
       'Click through and repasuen all source links provided',
     'terms-cmci-dti-portal': 'CMCI DTI Portal',
     'terms-complying-with-all-applicable-laws-regulations':
-      'Complying na maaari lahat ti naaangkop laws, dagiti regulasyon, iti lokal na ordinances',
+      'Complying na maaari amin a naaangkop laws, dagiti regulasyon, iti lokal na ordinances',
     'terms-conduct-additional-research-beyond-what-is':
       'Conduct karagdagan research beyond what is presented on this website',
     'terms-consult-official-government-websites-offices-and':
@@ -18959,7 +18959,7 @@ const translations = {
     'terms-crosschecking-information-with-multiple-reliable':
       'Cross-checking impormasion with multiple mapagtalkan and opisial sources before making decisions',
     'terms-determining-whether-the-information-is-suitable':
-      'Determining no ti impormasion ay suitable para iti iyong intended use',
+      'Determining no ti impormasion ay suitable para iti intended use',
     'terms-editorial-decisions-about-content-rest-with-the':
       'Editorial decisions about content rest with the website team, guided by publiko interes and civic responsibility.',
     'terms-education': 'Edukasion',
@@ -18979,7 +18979,7 @@ const translations = {
       'Freedom from errors, viruses, or sabali harmful components',
     'terms-freedom-of-information': 'Wayawaya ti Impormasion',
     'terms-fully-compatible-with-all-devices-browsers-or':
-      'Ganap na tugma iti lahat ti device, browser, wenno assistive technology',
+      'Ganap na tugma iti amin a device, browser, wenno assistive technology',
     'terms-governing-law': 'Mangituray a Linteg',
     'terms-government': 'Gobierno',
     'terms-guidelines-for-using-betterrosalesorg': 'Dagiti giya for using BetterRosales.org',
@@ -18988,12 +18988,12 @@ const translations = {
     'terms-if-any-provision-of-these-terms-is-found-to-be':
       'If any provision of these terms is found to be saan a balido, unlawful, or unenforceable, that provision shall be applied to the greatest extent permitted by linteg, and the remaining provisions shall remain in naan-anay force and effect.',
     'terms-if-you-believe-that-any-content-on-this-website-is':
-      'No naniniwala ka na ti anumang nilalaman iti website na ito ay:',
+      'No naniniwala ka na ti aniaman a nilalaman iti website na ito ay:',
     'terms-in-violation-of-applicable-laws-or-regulations':
       'Lumalabag iti dagiti naaangkop na batas wenno regulasyon',
     'terms-indemnification': 'Panagbayad-pinsala',
     'terms-independently-verifying-all-information-obtained':
-      'Independently verifying lahat ti impormasion obtained manipud iti itong website',
+      'Independently verifying amin a impormasion obtained manipud iti itong website',
     'terms-infrastructure': 'Imprastraktura',
     'terms-infringing-upon-legitimate-rights-or-interests':
       'Lumalabag iti dagiti lehitimong karapatan wenno interes',
@@ -19070,9 +19070,9 @@ const translations = {
     'terms-users-share-responsibility-for-promoting-informed':
       'Users ibingay responsibility for promoting informed and responsible civic engagement. By using this website, you are solely responsible for:',
     'terms-users-should-consult-qualified-professionals-or':
-      'Users dapat consult qualified professionals wenno naaangkop na government dagiti opisina para iti advice tiyak na iti kanilang circumstances.',
+      'Users dapat consult qualified professionals wenno naaangkop na government dagiti opisina para iti advice tiyak na iti circumstances.',
     'terms-users-should-treat-all-content-as-informational':
-      'Users dapat treat lahat ti content as informational iti saan as isang substitute para iti opisyal na dagiti rekord wenno professional advice.',
+      'Users dapat treat amin a content as informational iti saan as isang substitute para iti opisyal na dagiti rekord wenno professional advice.',
     'terms-verify-dates-figures-and-other-details-through':
       'I-verify dates, figures, and sabali details through multiple reputable sources',
     'terms-verify-information-directly-from-original-and':
@@ -19083,7 +19083,7 @@ const translations = {
     'terms-website-availability': 'Pannakagun-od ti Website',
     'terms-when-reaching-out-kindly-include': 'When reaching out, kindly iraman:',
     'terms-while-volunteers-make-every-effort-to-secure':
-      'Nupay ti dagiti boluntaryo ay nagsusumikap na pangalagaan ti BetterRosales.org manipud iti dagiti online na banta ken panatilihing tumpak ti impormasion, walang sistema ti maaaring garantiyahan na perpektong ligtas, walang error, wenno ganap na napapanahon iti lahat ti oras.',
+      'Nupay ti dagiti boluntaryo ay nagsusumikap na pangalagaan ti BetterRosales.org manipud iti dagiti online na banta ken panatilihing tumpak ti impormasion, walang sistema ti maaaring garantiyahan na perpektong ligtas, walang error, wenno ganap na napapanahon iti amin a oras.',
     'terms-you-are-strongly-encouraged-to': 'Lubos kang hinihikayat na:',
     'terms-your-contact-information-for-followup': 'Your kontaken impormasion for follow-up',
     'terms-your-use-of-or-reliance-on-this-website-or-its':
@@ -19162,7 +19162,7 @@ const translations = {
     'treas-issuance-of-cedula-for-individuals-and':
       'Panagipaay ti cedula para iti dagiti indibidwal ken korporasyon',
     'treas-issuance-of-official-receipts-for-all-payments':
-      'Panagipaay ti dagiti opisyal na resibo para iti lahat ti panagbayad',
+      'Panagipaay ti dagiti opisyal na resibo para iti amin a panagbayad',
     'treas-issuance-of-tax-payment-certifications': 'Issuance of buwis panagbayad certifications',
     'treas-january-31': 'Enero 31',
     'treas-june-30': 'Hunio 30',
