@@ -36,6 +36,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - Refreshed `data/news-headlines.json` via `scripts/sync-rosales-news.js` (`12` verified Google News Rosales, Pangasinan headlines).
 
 ### Fixed
+- Collapsed doubled Ilocano articles (`ti ti`, `iti ti`, `iti iti`) and rewrote 8 broken hybrid Ilocano paragraphs into natural Ilocano in `assets/js/translations.js`.
 - Fixed Ilocano spelling errors (`Kinasiluag` → `Kinalawag`, `Salun-ken` → `Salun-at`, `Munisipyor` → `Munisipalidad`) in `assets/js/translations.js`.
 - Corrected `"centerpience"` typo to `"centerpiece"` in `data/news-headlines.json` and bumped `sw.js` to `v43`.
 - Corrected the 37-barangay roster in `data/demographics.json` to match official PSA Rosales barangays (removed typos/non-Rosales entries `InMando`, `Libas`, `Lobong`, `Luna`, `Rabon`, `Santa Maria`).

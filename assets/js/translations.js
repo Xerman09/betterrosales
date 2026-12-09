@@ -15224,7 +15224,7 @@ const translations = {
     'faq-currently-most-services-require-inperson':
       'Currently, most dagiti serbisio kasapulan in-person dagiti aplikasion. However, we are working on implementing online dagiti serbisio for select dagiti transaksion. Kitaen individual serbisio pages for updates.',
     'faq-currently-we-accept-cash-payments-at-the':
-      'Currently, kami accept cash dagiti panagbayad iti ti Opisina ti Tesorero ti Munisipalidad. Kami ay working iti implementing online panagbayad dagiti opsyon para iti taxes iti dagiti bayad.',
+      'Currently, kami accept cash dagiti panagbayad iti Opisina ti Tesorero ti Munisipalidad. Kami ay working iti implementing online panagbayad dagiti opsyon para iti taxes iti dagiti bayad.',
     'faq-dti-registration-for-sole-proprietorship-or-sec':
       'DTI Registration (para iti sole proprietorship) wenno SEC Registration (para iti korporasyon)',
     'faq-education': 'Edukasion',
@@ -15283,7 +15283,7 @@ const translations = {
     'faq-volunteer-with-us': 'Ag-volunteer kadakami',
     'faq-volunteerbetterrosalesorg': 'volunteer@betterrosales.org',
     'faq-what-are-the-office-hours-of-the-municipal-hall':
-      'What ay ti office hours ti ti Munisipalidad?',
+      'Ania dagiti oras ti opisina ti Munisipalidad?',
     'faq-what-benefits-do-senior-citizens-receive':
       'What benefits do nataengan dagiti umili awaten?',
     'faq-what-do-i-need-to-start-a-new-business-in-solano':
@@ -15637,7 +15637,7 @@ const translations = {
     'gs-tax-payments': 'Panagbayad ti Buwis',
     'gs-terms-of-use': 'Dagiti Kondision ti Panagusar',
     'gs-the-gso-assists-in-the-procurement-process-for':
-      'Ti GSO assists iti ti procurement proseso para iti municipal dagiti suplay, ramit, iti dagiti serbisio alinsunod iti RA 9184 (Government Procurement Reform Act).',
+      'Ti GSO assists iti procurement proseso para iti municipal dagiti suplay, ramit, iti dagiti serbisio alinsunod iti RA 9184 (Government Procurement Reform Act).',
     'gs-the-municipal-general-services-office-manages-and':
       'Ti Opisina ti Sapasap a Serbisio ti Munisipalidad ket mangitaripato ken mangtaginayon kadagiti lugan ti munisipalidad a mabalin nga usaren para iti opisyal a panagusar ti gobierno ken dagiti serbisio ti panagabang para kadagiti umili nga addaan iti balido a panggep.',
     'gs-time': 'Tiempo',
@@ -15660,7 +15660,7 @@ const translations = {
     'health-aggub-bhs': 'Aggub BHS',
     'health-agriculture': 'Agrikultura',
     'health-also-known-as-new-mmg-hospital-providing-quality':
-      'Also known as Baro a MMG Hospital, nagbibigay ti quality dagiti serbisio iti kalusugan iti ti community.',
+      'Also known as Baro a MMG Hospital, nagbibigay ti quality dagiti serbisio iti kalusugan iti community.',
     'health-bagahabag-bhs': 'Bagahabag BHS',
     'health-bangaan-bhs': 'Bangaan BHS',
     'health-bangar-bhs': 'Bangar BHS',
@@ -16083,7 +16083,7 @@ const translations = {
       'Panangted ti bileg kadagiti umili ti Rosales nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Rosales.',
     'leg-environment': 'Aglawlaw',
     'leg-expressions-of-the-legislative-bodys-will-or':
-      "Expressions ti ti legislative body's ay wenno opinion iti tiyak na dagiti usapin, often used para iti commendations, dagiti kiddaw, wenno patakaran positions.",
+      "Expressions ti legislative body's ay wenno opinion iti tiyak na dagiti usapin, often used para iti commendations, dagiti kiddaw, wenno patakaran positions.",
     'leg-file-proposed-ordinance': 'Ipila Proposed Ordinansa',
     'leg-file-proposed-resolution': 'Ipila Proposed Resolusion',
     'leg-final-draft-printing': 'Pag-print ti Huling Draft',
@@ -16108,7 +16108,7 @@ const translations = {
     'leg-legislative-staff-prepares-and-prints-the-final':
       'Ti kawani ti lehislatura ay naghahanda ken nagpi-print ti huling draft ti resolusion',
     'leg-local-laws-with-permanent-and-general-application':
-      'Local laws na maaari permanent iti pangkalahatang application na require pagsunod manipud iti dagiti residente iti businesses iti loob ti ti municipality.',
+      'Dagiti lokal a linteg nga addaan permanente ken sapasap a pannakaipakat a kasapulan a tungpalen dagiti umili ken negosio iti uneg ti munisipalidad.',
     'leg-mayor-reviews-and-approves-the-enacted-ordinance':
       'Sinusuri ken inaprubahan ti Mayor ti naipatupad na ordinansa iti loob ti 10 aldaw',
     'leg-municipal-ordinances-enacted-by-the-sangguniang':
@@ -16633,7 +16633,7 @@ const translations = {
     'mbudget-obligation-request-processing-barangay-budget':
       'Panagproseso ti obligation request, panagrepaso ti badyet ti barangay, ken panagisagana ti badyet ti SEF',
     'mbudget-obr-duly-signed-by-the-municipal-budget-officer':
-      'ObR duly signed iti pamamagitan ti ti Opisina ti Badyet ti Munisipalidad',
+      'ObR duly signed iti pamamagitan ti Opisina ti Badyet ti Munisipalidad',
     'mbudget-obr-with-assigned-account-code': 'ObR na may nakatalagang account code',
     'mbudget-office': 'Opisina',
     'mbudget-office-information': 'Impormasion ti Opisina',
@@ -16685,7 +16685,7 @@ const translations = {
     'mbudget-the-authorized-expenditure-program-for-the-budget':
       'Ti Awtorisadong Programa ti Gastos para iti Tawen ti Badyet wenno Ordinansa ti Appropriasyon',
     'mbudget-the-municipal-budget-office-assists-barangays-in':
-      'Ti Opisina ti Badyet ti Munisipalidad assists barangays iti ti panagisagana ti kanilang Taunang Budget. It conducts panagsanay whenever necessary iti ensures pagsunod na maaari statutory, contractual dagiti obligasyon iti budgetary dagiti kasapulan baro ti ti suriin iti pag-apruba ti ti Sangguniang Bayan.',
+      'Ti Opisina ti Badyet ti Munisipalidad ket tumulong kadagiti barangay iti panagsagana ti Tinawen a Badyetda. Mangisayangkat daytoy iti panagsanay no kasapulan tapno masigurado ti panagtungpal kadagiti linteg, kontrata, ken kasapulan iti badyet sakbay ti panagrepaso ken panangaprobar ti Sangguniang Bayan.',
     'mbudget-the-municipal-budget-office-assists-the-different':
       "Ti Opisina ti Badyet ti Munisipalidad ay tumutulong iti iba't ibang paaralan iti paghahanda ti Taunang Badyet ti SEF. Tinutulungan nito ti Municipal School Board iti pagsasagawa ti dagiti pagdinig iti badyet ken deliberasyon ti dagiti panukala iti badyet. Tinitiyak nito ti pagsunod iti dagiti statutory, kontraktwal na obligasyon ken dagiti kinakailangan iti badyet bago ti pagsusuri ken pag-apruba ti Municipal School Board (MSB).",
     'mbudget-the-municipal-budget-office-processes':
@@ -16697,7 +16697,7 @@ const translations = {
     'mbudget-transparency': 'Transparensiya',
     'mbudget-volunteer-with-us': 'Ag-volunteer kadakami',
     'mbudget-within-ten-days-10-from-the-approval-of-the':
-      'Within ten days (10) manipud iti ti pag-apruba ti ti Barangay Budget, copies ti kanilang Taunang Budget dapat be furnished iti ti Sangguniang Bayan para iti review iti pamamagitan ti ti Opisina ti Badyet ti Munisipalidad.',
+      'Iti uneg ti sangapulo (10) nga aldaw manipud iti pannakaaprobar ti Badyet ti Barangay, rumbeng nga ited dagiti kopia ti Tinawen a Badyetda iti Sangguniang Bayan para iti panagrepaso babaen ti Opisina ti Badyet ti Munisipalidad.',
     'mc-10-days': '10 Aldaw',
     'mc-10-days-5-hours-and-10-minutes': '10 aldaw, 5 oras ken 10 minuto',
     'mc-10-minutes': '10 minuto',
@@ -16868,7 +16868,7 @@ const translations = {
     'mc-valid-coverage': 'Balidong Saklaw',
     'mc-valid-government-id': 'Balido a Government ID',
     'mc-volunteer-with-us': 'Ag-volunteer kadakami',
-    'mc-wait-for-the-printing': 'Wait para iti ti printing',
+    'mc-wait-for-the-printing': 'Wait para iti printing',
     'mc-what-if-i-missed-the-registration-deadline':
       'Paano no napalampas ko ti deadline ti panagparehistro?',
     'mc-what-is-the-deadline-for-registering-a-marriage':
@@ -17222,7 +17222,7 @@ const translations = {
     'mgs-telephone': 'Telepono',
     'mgs-terms-of-use': 'Dagiti Kondision ti Panagusar',
     'mgs-the-municipal-general-services-office-takes':
-      'Ti Opisina ti Pangkalahatang Serbisio ti Munisipalidad takes custody ti lahat ti dagiti kukua, real wenno personal, owned iti pamamagitan ti ti municipality iti dagiti iyon granted iti ito iti ti form ti donation, reparation, tulong iti counterpart ti joint dagiti proyekto.',
+      'Ti Opisina ti Pangkalahatan a Serbisio ti Munisipalidad ti mangaywan iti amin a sanikua, real wenno personal, a kukua ti munisipalidad ken dagiti naited kas donasion, tulong, wenno kapaset dagiti proyekto.',
     'mgs-transparency': 'Transparensiya',
     'mgs-utility-management-functions': 'Dagiti Tungkulin iti Panagtaripato ti Utilidad',
     'mgs-utility-services': 'Dagiti Serbisio iti Utilidad',
@@ -18080,7 +18080,7 @@ const translations = {
     'privacy-open-data-philippines': 'Open Data Philippines',
     'privacy-ordinance-framework': 'Balangkas ti Ordinansa',
     'privacy-our-website-may-contain-links-to-external':
-      'Our website maaari contain links iti external websites, kabilang ti opisyal na government portals iti iba pang dagiti mapagkukunan. Kami ay saan responsible para iti ti privacy dagiti kasanayan wenno content ti dagiti ito third-party sites.',
+      'Our website maaari contain links iti external websites, kabilang ti opisyal na government portals iti iba pang dagiti mapagkukunan. Kami ay saan responsible para iti privacy dagiti kasanayan wenno content ti dagiti ito third-party sites.',
     'privacy-pages-visited-and-time-spent-on-pages':
       'Dagiti pahinang binisita ken oras na ginugol iti dagiti pahina',
     'privacy-privacy': 'Pagkapribado',
@@ -18156,7 +18156,7 @@ const translations = {
     'privacy-we-use-google-analytics-to-collect-anonymized':
       'We usaren Google Analytics to kolektaen anonymized datos about website usage. Google Analytics uses cookies to kolektaen impormasion such as:',
     'privacy-we-use-the-information-we-collect-for-the':
-      'Kami use ti impormasion kami collect para iti ti following dagiti layunin:',
+      'Kami use ti impormasion kami collect para iti following dagiti layunin:',
     'privacy-while-we-strive-to-protect-your-information-no':
       'While we strive to salakniban your impormasion, no method of transmission over the Internet or elektroniko storage is 100% natalged. We cannot guarantee absolute security but are committed to maintaining industry-standard protections.',
     'privacy-you-can-disable-cookies-through-your-browser':
@@ -18897,7 +18897,7 @@ const translations = {
     'terms-a-clear-description-of-your-concern': 'Nalawag a deskripsion ti pakaseknaam',
     'terms-acceptance-of-terms': 'Panangawat kadagiti Kondision',
     'terms-accepting-any-consequences-that-may-arise-from':
-      'Pagtanggap ti anumang dagiti kahihinatnan na maaari arise manipud iti iyong use ti ti website iti nito content',
+      'Panangawat iti aniaman a resulta a mabalin a tumaud manipud iti panagusarmo iti website ken iti linaonna.',
     'terms-access-primary-documents-and-official':
       'Ag-access kadagiti kangrunaan a dokumento ken opisial a publikasion a nadakamat',
     'terms-accessibility': 'Aksesibilidad',
@@ -18917,12 +18917,12 @@ const translations = {
     'terms-any-loss-corruption-or-disclosure-of-data-or':
       'Any loss, corruption, or disclosure of datos or impormasion',
     'terms-as-a-volunteerrun-initiative-this-website-does':
-      'Bilang isang inisyatibang pinapatakbo ti dagiti boluntaryo, ti website na ito ay saan pumapalit iti dagiti opisyal na channel ti pamahalaan. Residents iti stakeholders ay encouraged iti conduct kanilang own independent research iti beripikasyon ti lahat ti impormasion found here iti iti consult opisyal na LGU Rosales dagiti opisina iti government dagiti ahensya kapag making important decisions.',
+      'Kas maysa nga inisiatiba nga imatonan dagiti boluntario, saan a suktan daytoy a website dagiti opisial a kanal ti gobierno. Maibalakad kadagiti umili ken makipaset nga agsukisok ken mangberipikar iti amin nga impormasion ditoy ken agkonsulta kadagiti opisial nga opisina ti LGU Rosales ken ahensia ti gobierno sakbay nga agaramid kadagiti napateg a desision.',
     'terms-as-is-disclaimer':
       '\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"As Is\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\" Disclaimer',
     'terms-available-or-accessible-at-all-times': 'Magun-od or magun-od at all times',
     'terms-betterrosalesorg-is-a-civic-platform-dedicated-to':
-      'Ti BetterRosales.org ay isang civic platform na nakatuon iti panagipaay-kapangyarihan iti dagiti tao ti Rosales iti pamamagitan ti panagipaay ti transparent na access iti ti dagiti serbisio, dagiti programa, iti pampublikong funds ti LGU Rosales.',
+      'Ti BetterRosales.org ay isang civic platform na nakatuon iti panagipaay-kapangyarihan iti dagiti tao ti Rosales iti pamamagitan ti panagipaay ti transparent na access iti dagiti serbisio, dagiti programa, iti pampublikong funds ti LGU Rosales.',
     'terms-betterrosalesorg-provides-public-domain':
       'Ti BetterRosales.org ay nagbibigay ti impormasion iti pampublikong domain upang suportahan ti civic engagement, transparency, iti maaari kaalamang pakikilahok iti lokal na governance.',
     'terms-betterrosalesorg-values-accuracy-public-safety-and':
@@ -18945,7 +18945,7 @@ const translations = {
     'terms-conduct-additional-research-beyond-what-is':
       'Conduct karagdagan research beyond what is presented on this website',
     'terms-consult-official-government-websites-offices-and':
-      'Consult opisyal na government websites, dagiti opisina, iti dagiti ahensya para iti ti most kasalukuyang impormasion',
+      'Consult opisyal na government websites, dagiti opisina, iti dagiti ahensya para iti most kasalukuyang impormasion',
     'terms-contact': 'Kontaken',
     'terms-contact-information': 'Impormasion ti Panagkontak',
     'terms-containing-personal-information-that-should-not':
