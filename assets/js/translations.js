@@ -8739,7 +8739,7 @@ const translations = {
     'faq-currently-most-services-require-inperson':
       'Currently, most mga serbisyo kailangan in-person mga aplikasyon. However, we are working on implementing online mga serbisyo for select mga transaksyon. Suriin individual serbisyo pages for updates.',
     'faq-currently-we-accept-cash-payments-at-the':
-      'Currently, kami accept cash mga pagbabayad sa ang Opisina ng Ingat-Yaman ng Munisipyo. Kami ay working sa implementing online pagbabayad mga opsyon para sa taxes sa mga bayad.',
+      'Currently, kami accept cash mga pagbabayad sa Opisina ng Ingat-Yaman ng Munisipyo. Kami ay working sa implementing online pagbabayad mga opsyon para sa taxes sa mga bayad.',
     'faq-dti-registration-for-sole-proprietorship-or-sec':
       'DTI Registration (para sa sole proprietorship) o SEC Registration (para sa korporasyon)',
     'faq-education': 'Edukasyon',
@@ -8798,7 +8798,7 @@ const translations = {
     'faq-volunteer-with-us': 'Mag-volunteer sa amin',
     'faq-volunteerbetterrosalesorg': 'volunteer@betterrosales.org',
     'faq-what-are-the-office-hours-of-the-municipal-hall':
-      'What ay ang office hours ng ang Munisipyo?',
+      'What ay ang office hours ng Munisipyo?',
     'faq-what-benefits-do-senior-citizens-receive':
       'What benefits do nakatatanda mga mamamayan tanggapin?',
     'faq-what-do-i-need-to-start-a-new-business-in-solano':
@@ -9152,7 +9152,7 @@ const translations = {
     'gs-tax-payments': 'Pagbabayad ng Buwis',
     'gs-terms-of-use': 'Mga Tuntunin ng Paggamit',
     'gs-the-gso-assists-in-the-procurement-process-for':
-      'Ang GSO assists sa ang procurement proseso para sa municipal mga suplay, kagamitan, sa mga serbisyo alinsunod sa RA 9184 (Government Procurement Reform Act).',
+      'Ang GSO assists sa procurement proseso para sa municipal mga suplay, kagamitan, sa mga serbisyo alinsunod sa RA 9184 (Government Procurement Reform Act).',
     'gs-the-municipal-general-services-office-manages-and':
       'Ang Opisina ng Pangkalahatang Serbisyo ng Munisipyo ay namamahala at nagpapanatili ng mga sasakyan ng munisipyo na magagamit para sa opisyal na paggamit ng pamahalaan at mga serbisyo ng pag-upa para sa mga mamamayan na may balidong layunin.',
     'gs-time': 'Oras',
@@ -9175,7 +9175,7 @@ const translations = {
     'health-aggub-bhs': 'Aggub BHS',
     'health-agriculture': 'Agrikultura',
     'health-also-known-as-new-mmg-hospital-providing-quality':
-      'Also known as Bagong MMG Hospital, nagbibigay ng quality mga serbisyo sa kalusugan sa ang community.',
+      'Also known as Bagong MMG Hospital, nagbibigay ng quality mga serbisyo sa kalusugan sa community.',
     'health-bagahabag-bhs': 'Bagahabag BHS',
     'health-bangaan-bhs': 'Bangaan BHS',
     'health-bangar-bhs': 'Bangar BHS',
@@ -9622,7 +9622,7 @@ const translations = {
     'leg-legislative-staff-prepares-and-prints-the-final':
       'Ang kawani ng lehislatura ay naghahanda at nagpi-print ng huling draft ng resolusyon',
     'leg-local-laws-with-permanent-and-general-application':
-      'Local laws na maaari permanent sa pangkalahatang application na require pagsunod mula sa mga residente sa businesses sa loob ng ang municipality.',
+      'Local laws na maaari permanent sa pangkalahatang application na require pagsunod mula sa mga residente sa businesses sa loob ng municipality.',
     'leg-mayor-reviews-and-approves-the-enacted-ordinance':
       'Sinusuri at inaprubahan ng Alkalde ang naipatupad na ordinansa sa loob ng 10 araw',
     'leg-municipal-ordinances-enacted-by-the-sangguniang':
@@ -10150,7 +10150,7 @@ const translations = {
     'mbudget-obligation-request-processing-barangay-budget':
       'Pagproseso ng obligation request, pagsusuri ng badyet ng barangay, at paghahanda ng badyet ng SEF',
     'mbudget-obr-duly-signed-by-the-municipal-budget-officer':
-      'ObR duly signed sa pamamagitan ng ang Opisina ng Badyet ng Munisipalidad',
+      'ObR duly signed sa pamamagitan ng Opisina ng Badyet ng Munisipalidad',
     'mbudget-obr-with-assigned-account-code': 'ObR na may nakatalagang account code',
     'mbudget-office': 'Opisina',
     'mbudget-office-information': 'Impormasyon ng Opisina',
@@ -10202,7 +10202,7 @@ const translations = {
     'mbudget-the-authorized-expenditure-program-for-the-budget':
       'Ang Awtorisadong Programa ng Gastusin para sa Taon ng Badyet o Ordinansa ng Appropriasyon',
     'mbudget-the-municipal-budget-office-assists-barangays-in':
-      'Ang Opisina ng Badyet ng Munisipyo assists barangays sa ang paghahanda ng kanilang Taunang Budget. It conducts pagsasanay whenever necessary sa ensures pagsunod na maaari statutory, contractual mga obligasyon sa budgetary mga kinakailangan bago ang ang suriin sa pag-apruba ng ang Sangguniang Bayan.',
+      'Ang Opisina ng Badyet ng Munisipyo assists barangays sa paghahanda ng kanilang Taunang Budget. It conducts pagsasanay whenever necessary sa ensures pagsunod na maaari statutory, contractual mga obligasyon sa budgetary mga kinakailangan bago ang suriin sa pag-apruba ng Sangguniang Bayan.',
     'mbudget-the-municipal-budget-office-assists-the-different':
       "Ang Opisina ng Badyet ng Munisipyo ay tumutulong sa iba't ibang paaralan sa paghahanda ng Taunang Badyet ng SEF. Tinutulungan nito ang Municipal School Board sa pagsasagawa ng mga pagdinig sa badyet at deliberasyon ng mga panukala sa badyet. Tinitiyak nito ang pagsunod sa mga statutory, kontraktwal na obligasyon at mga kinakailangan sa badyet bago ang pagsusuri at pag-apruba ng Municipal School Board (MSB).",
     'mbudget-the-municipal-budget-office-processes':
@@ -10214,7 +10214,7 @@ const translations = {
     'mbudget-transparency': 'Transparensiya',
     'mbudget-volunteer-with-us': 'Mag-volunteer sa amin',
     'mbudget-within-ten-days-10-from-the-approval-of-the':
-      'Within ten days (10) mula sa ang pag-apruba ng ang Barangay Budget, copies ng kanilang Taunang Budget dapat be furnished sa ang Sangguniang Bayan para sa review sa pamamagitan ng ang Opisina ng Badyet ng Munisipyo.',
+      'Within ten days (10) mula sa pag-apruba ng Barangay Budget, copies ng kanilang Taunang Budget dapat be furnished sa Sangguniang Bayan para sa review sa pamamagitan ng Opisina ng Badyet ng Munisipyo.',
     'mc-10-days': '10 Araw',
     'mc-10-days-5-hours-and-10-minutes': '10 araw, 5 oras at 10 minuto',
     'mc-10-minutes': '10 minuto',
@@ -10383,7 +10383,7 @@ const translations = {
     'mc-valid-coverage': 'Balidong Saklaw',
     'mc-valid-government-id': 'Balidong Government ID',
     'mc-volunteer-with-us': 'Mag-volunteer sa amin',
-    'mc-wait-for-the-printing': 'Wait para sa ang printing',
+    'mc-wait-for-the-printing': 'Wait para sa printing',
     'mc-what-if-i-missed-the-registration-deadline':
       'Paano kung napalampas ko ang deadline ng pagpaparehistro?',
     'mc-what-is-the-deadline-for-registering-a-marriage':
@@ -10738,7 +10738,7 @@ const translations = {
     'mgs-telephone': 'Telepono',
     'mgs-terms-of-use': 'Mga Tuntunin ng Paggamit',
     'mgs-the-municipal-general-services-office-takes':
-      'Ang Opisina ng Pangkalahatang Serbisyo ng Munisipyo takes custody ng lahat ng mga ari-arian, real o personal, owned sa pamamagitan ng ang municipality sa mga iyon granted sa ito sa ang form ng donation, reparation, tulong sa counterpart ng joint mga proyekto.',
+      'Ang Opisina ng Pangkalahatang Serbisyo ng Munisipyo takes custody ng lahat ng mga ari-arian, real o personal, owned sa pamamagitan ng municipality sa mga iyon granted sa ito sa form ng donation, reparation, tulong sa counterpart ng joint mga proyekto.',
     'mgs-transparency': 'Transparensiya',
     'mgs-utility-management-functions': 'Mga Tungkulin sa Pamamahala ng Utilidad',
     'mgs-utility-services': 'Mga Serbisyo sa Utilidad',
@@ -11593,7 +11593,7 @@ const translations = {
     'privacy-open-data-philippines': 'Open Data Philippines',
     'privacy-ordinance-framework': 'Balangkas ng Ordinansa',
     'privacy-our-website-may-contain-links-to-external':
-      'Our website maaari contain links sa external websites, kabilang ang opisyal na government portals sa iba pang mga mapagkukunan. Kami ay hindi responsible para sa ang privacy mga kasanayan o content ng mga ito third-party sites.',
+      'Our website maaari contain links sa external websites, kabilang ang opisyal na government portals sa iba pang mga mapagkukunan. Kami ay hindi responsible para sa privacy mga kasanayan o content ng mga ito third-party sites.',
     'privacy-pages-visited-and-time-spent-on-pages':
       'Mga pahinang binisita at oras na ginugol sa mga pahina',
     'privacy-privacy': 'Pagkapribado',
@@ -11669,7 +11669,7 @@ const translations = {
     'privacy-we-use-google-analytics-to-collect-anonymized':
       'We gamitin Google Analytics to kolektahin anonymized datos about website usage. Google Analytics uses cookies to kolektahin impormasyon such as:',
     'privacy-we-use-the-information-we-collect-for-the':
-      'Kami use ang impormasyon kami collect para sa ang following mga layunin:',
+      'Kami use ang impormasyon kami collect para sa following mga layunin:',
     'privacy-while-we-strive-to-protect-your-information-no':
       'While we strive to protektahan your impormasyon, no method of transmission over the Internet or elektroniko storage is 100% ligtas. We cannot guarantee absolute security but are committed to maintaining industry-standard protections.',
     'privacy-you-can-disable-cookies-through-your-browser':
@@ -12408,7 +12408,7 @@ const translations = {
       'Isang malinaw na paglalarawan ng iyong alalahanin',
     'terms-acceptance-of-terms': 'Pagtanggap ng mga Tuntunin',
     'terms-accepting-any-consequences-that-may-arise-from':
-      'Pagtanggap ng anumang mga kahihinatnan na maaari arise mula sa iyong use ng ang website sa nito content',
+      'Pagtanggap ng anumang mga kahihinatnan na maaari arise mula sa iyong use ng website sa nito content',
     'terms-access-primary-documents-and-official':
       'I-access ang mga pangunahing dokumento at opisyal na publikasyong binanggit',
     'terms-accessibility': 'Aksesibilidad',
@@ -12428,12 +12428,12 @@ const translations = {
     'terms-any-loss-corruption-or-disclosure-of-data-or':
       'Any loss, corruption, or disclosure of datos or impormasyon',
     'terms-as-a-volunteerrun-initiative-this-website-does':
-      'Bilang isang inisyatibang pinapatakbo ng mga boluntaryo, ang website na ito ay hindi pumapalit sa mga opisyal na channel ng pamahalaan. Residents sa stakeholders ay encouraged sa conduct kanilang own independent research sa beripikasyon ng lahat ng impormasyon found here sa sa consult opisyal na LGU Rosales mga opisina sa government mga ahensya kapag making important decisions.',
+      'Bilang isang inisyatibang pinapatakbo ng mga boluntaryo, ang website na ito ay hindi pumapalit sa mga opisyal na channel ng pamahalaan. Residents sa stakeholders ay encouraged sa conduct kanilang own independent research sa beripikasyon ng lahat ng impormasyon found here sa consult opisyal na LGU Rosales mga opisina sa government mga ahensya kapag making important decisions.',
     'terms-as-is-disclaimer':
       '\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"As Is\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\" Disclaimer',
     'terms-available-or-accessible-at-all-times': 'Magagamit or naa-access at all times',
     'terms-betterrosalesorg-is-a-civic-platform-dedicated-to':
-      'Ang BetterRosales.org ay isang civic platform na nakatuon sa pagbibigay-kapangyarihan sa mga tao ng Rosales sa pamamagitan ng pagbibigay ng transparent na access sa ang mga serbisyo, mga programa, sa pampublikong funds ng LGU Rosales.',
+      'Ang BetterRosales.org ay isang civic platform na nakatuon sa pagbibigay-kapangyarihan sa mga tao ng Rosales sa pamamagitan ng pagbibigay ng transparent na access sa mga serbisyo, mga programa, sa pampublikong funds ng LGU Rosales.',
     'terms-betterrosalesorg-provides-public-domain':
       'Ang BetterRosales.org ay nagbibigay ng impormasyon sa pampublikong domain upang suportahan ang civic engagement, transparency, sa maaari kaalamang pakikilahok sa lokal na governance.',
     'terms-betterrosalesorg-values-accuracy-public-safety-and':
@@ -12456,7 +12456,7 @@ const translations = {
     'terms-conduct-additional-research-beyond-what-is':
       'Conduct karagdagang research beyond what is presented on this website',
     'terms-consult-official-government-websites-offices-and':
-      'Consult opisyal na government websites, mga opisina, sa mga ahensya para sa ang most kasalukuyang impormasyon',
+      'Consult opisyal na government websites, mga opisina, sa mga ahensya para sa most kasalukuyang impormasyon',
     'terms-contact': 'Makipag-ugnayan',
     'terms-contact-information': 'Impormasyon sa Pakikipag-ugnayan',
     'terms-containing-personal-information-that-should-not':
