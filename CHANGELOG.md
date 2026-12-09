@@ -36,6 +36,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - Refreshed `data/news-headlines.json` via `scripts/sync-rosales-news.js` (`12` verified Google News Rosales, Pangasinan headlines).
 
 ### Fixed
+- Replaced leftover electric utility `Provider: NUVELCO` with `Provider: PANELCO III` in `service-details/municipal-general-services.html`.
 - Replaced leftover `Nueva Vizcaya` province references with `Pangasinan` in `service-details/business-permits-licensing.html` and `service-details/municipal-civil-registrar.html`.
 - Tightened `assets/js/advisory-banner.js` (`cache: 'no-store'`) so the top-of-site banner only displays for critical emergencies (`critical: true` or `level` in `critical`/`danger`/`alert`), hiding non-critical routine monitoring (`sw.js` `v42`).
 - Shortened verbose Filipino/Ilocano nav labels (`Serbisyo`, `Badyet`, `Kontak`) in `assets/js/translations.js`, hid `.gs-trigger-kbd` below `1440px`, and raised the navbar drawer collapse to `<=1240px` in `assets/css/ui-enhancements.css` (`sw.js` `v39`) so `FIL`/`ILO` labels never collide with the Search button.
