@@ -30,4 +30,4 @@ Fresh rollout & replication list starting **December 9, 2026** (post-`df7cdd7`).
 
 | Commit | Summary | What Was Added / Changed | What to Update for Other Municipalities |
 | :--- | :--- | :--- | :--- |
-| *Pending next commit* | *New features/fixes start here* | *Log every new commit made after V2 creation* | *Apply concurrently across Rosales, Villasis, Sto. Tomas, Tarlac Province & Tarlac LGUs* |
+| *Pending next commit* | `feat(barangay): add PSA 2020 population per barangay to map & directory` | Added verified PSA 2020 Census populations (`37` barangays, sum `66,711`) to `data/rosales-barangays-map.json`, `assets/js/barangay-explorer.js`, `government/index.html` (`.brgy-pop`), `assets/css/ui-enhancements.css`, and bumped `sw.js` to `v41`. | Populate `population2020` in `data/<lgu>-barangays-map.json` and `.brgy-pop` in `government/index.html` using verified PSA 2020 Census counts per barangay. |

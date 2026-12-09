@@ -9959,3 +9959,17 @@ body.gis-fs-lock {
   height: 0;
   width: 0;
 }
+
+.brgy-pop {
+  margin: 6px 0 0;
+  font-size: 0.8rem;
+  color: #334155;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.brgy-pop i {
+  color: #0032a0;
+}

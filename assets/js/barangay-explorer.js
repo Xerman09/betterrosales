@@ -73,7 +73,10 @@
       if (!brgy) return;
       const dests = brgy.destinations || [];
 
-      countKickerEl.textContent = `${dests.length} DESTINATION${dests.length === 1 ? '' : 'S'}`;
+      const popText = brgy.population2020
+        ? ` · POP. ${Number(brgy.population2020).toLocaleString('en-US')} (PSA 2020)`
+        : '';
+      countKickerEl.textContent = `${dests.length} DESTINATION${dests.length === 1 ? '' : 'S'}${popText}`;
       titleEl.textContent = brgy.name.toUpperCase();
 
       if (brgy.image) {
@@ -137,7 +140,10 @@
 
       const showTip = () => {
         if (!tooltipEl) return;
-        tooltipEl.textContent = `${b.name} (${(b.destinations || []).length})`;
+        const tipPop = b.population2020
+          ? ` · Pop. ${Number(b.population2020).toLocaleString('en-US')}`
+          : '';
+        tooltipEl.textContent = `${b.name} (${(b.destinations || []).length}${tipPop})`;
         tooltipEl.hidden = false;
       };
       const hideTip = () => {
