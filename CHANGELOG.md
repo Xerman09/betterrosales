@@ -36,6 +36,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - Refreshed `data/news-headlines.json` via `scripts/sync-rosales-news.js` (`12` verified Google News Rosales, Pangasinan headlines).
 
 ### Fixed
+- Polished the **DPWH · Infrastructure** split panel and **Commission on Audit (COA) Reports** UI in `assets/css/ui-enhancements.css` (`8px` filter chips, left-accented active project cards, boxed category legend, tinted COA accordions, button-styled `.coa-link` CTAs, and top-accented `.coa-cov-item` KPI tiles; `sw.js` `v48`).
 - Removed duplicate orphaned `<section class="bexp-section" id="explore-by-barangay">` block from `index.html` (`sw.js` `v47`) so only the live interactive 37-barangay map (`#brgy-svg-map`) renders.
 - Removed `'unsafe-inline'` from CSP `script-src` in `vercel.json` and `react-app/vercel.json`, extracted remaining `.faq-question` `onclick` handlers into `assets/js/inline/faq-toggle.js`, and bumped `sw.js` to `v46`.
 - Externalized all remaining `19` public inline `<script>` blocks and inline `onclick` attributes across `17` HTML pages into `assets/js/inline/*.js` in preparation for strict CSP `script-src`.
