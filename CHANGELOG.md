@@ -36,6 +36,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - Refreshed `data/news-headlines.json` via `scripts/sync-rosales-news.js` (`12` verified Google News Rosales, Pangasinan headlines).
 
 ### Fixed
+- Corrected the 37-barangay roster in `data/demographics.json` to match official PSA Rosales barangays (removed typos/non-Rosales entries `InMando`, `Libas`, `Lobong`, `Luna`, `Rabon`, `Santa Maria`).
 - Replaced `24` leftover `NUVELCO Rosales` and `PDRRMO N. Vizcaya` translation values across EN/FIL/ILO in `assets/js/translations.js` with `PANELCO III Rosales` and `PDRRMO Pangasinan 0918 934 5754`.
 - Replaced leftover electric utility `Provider: NUVELCO` with `Provider: PANELCO III` in `service-details/municipal-general-services.html`.
 - Replaced leftover `Nueva Vizcaya` province references with `Pangasinan` in `service-details/business-permits-licensing.html` and `service-details/municipal-civil-registrar.html`.
