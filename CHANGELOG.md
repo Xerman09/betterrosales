@@ -29,6 +29,9 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - **Official Forms & National Portals Hub** (`services/forms.html`, `assets/js/forms-hub.js`, `assets/css/ui-enhancements.css`): added searchable, category-filterable directory of 15 verified Philippine national agency portals (PSAHelpline, PSA, DTI BNRS, BIR, BLGF, PhilHealth, Pag-IBIG, SSS, eFOI, COA, PhilGEPS) and LGU Rosales printable checklists, linked from `services/index.html` and `assets/js/global-search.js`.
 - **Real Property Tax (Amilyar) & Cedula Estimator** (`services/rpt-estimator.html`, `assets/js/rpt-estimator.js`): added dual-tab RA 7160 statutory calculator (Sec. 218 assessment levels, Sec. 233(a) 1% Basic RPT + Sec. 235 1% SEF, Sec. 250–251 quarterly & prompt-payment cap; Sec. 157 Individual & Sec. 158 Corporate Cedula) with links from `services/tax-payments.html` and `assets/js/global-search.js`.
 
+### Changed
+- Refreshed `data/news-headlines.json` via `scripts/sync-rosales-news.js` (`12` verified Google News Rosales, Pangasinan headlines).
+
 ### Fixed
 - Shortened verbose Filipino/Ilocano nav labels (`Serbisyo`, `Badyet`, `Kontak`) in `assets/js/translations.js`, hid `.gs-trigger-kbd` below `1440px`, and raised the navbar drawer collapse to `<=1240px` in `assets/css/ui-enhancements.css` (`sw.js` `v39`) so `FIL`/`ILO` labels never collide with the Search button.
 - Restricted the top-of-site advisory banner (`assets/js/advisory-banner.js`) to render only when an item in `data/advisories.json` has `active: true` and a warning/alert level (`warning`, `danger`, `alert`, `critical`), and deactivated the routine `Non-Flood Watch` entry (`sw.js` `v38`).
@@ -77,6 +80,9 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - Fixed extensionless `service-details/*.html` and navbar links in `services/social-services.html` for Rosales MSWDO.
 - Fixed extensionless `service-details/*.html` and navbar links in `services/business.html` for Rosales BPLO and Public Market.
 - Fixed extensionless `service-details/*.html` and navbar links in `services/certificates.html` for Rosales Local Civil Registry Office.
+### Changed
+- Refreshed `data/news-headlines.json` via `scripts/sync-rosales-news.js` (`12` verified Google News Rosales, Pangasinan headlines).
+
 ### Fixed
 - Synced `vercel.json` into `react-app/vercel.json` (matching the Vercel project's `react-app` Root Directory) and switched `*.html` rules to permanent `redirects` (`/:path*.html` → `/:path*`) so all `.html` links resolve to their canonical clean URLs (`200 OK`) and security/cache headers apply live on Vercel.
 - Added `{ "source": "/(.*)\\.html", "destination": "/$1" }` rewrite in `vercel.json` so all `.html` internal links (e.g., `/legislative/ordinance-framework.html`, `/services/business.html`, `/service-details/*.html`) resolve cleanly with HTTP `200` alongside `"cleanUrls": true` on Vercel.
