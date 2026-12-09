@@ -36,6 +36,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - Refreshed `data/news-headlines.json` via `scripts/sync-rosales-news.js` (`12` verified Google News Rosales, Pangasinan headlines).
 
 ### Fixed
+- Rewrote broken machine-translated Filipino paragraphs (`mbudget-*`, `terms-*`, `"na maaari"` substitutions) into natural Filipino in `assets/js/translations.js` and bumped `sw.js` to `v44`.
 - Collapsed broken Filipino article pairs (`sa ang`, `ng ang`, `ang ang`, `sa sa`) across the `fil` dictionary in `assets/js/translations.js`.
 - Replaced Tagalog bleed words (`pamamagitan`, `lahat`, `anumang`, `kanilang`, `iyong`) inside the Ilocano (`ilo`) dictionary in `assets/js/translations.js` with proper Ilocano (`babaen ti`, `amin`, `aniaman a`, `ti`).
 - Collapsed doubled Ilocano articles (`ti ti`, `iti ti`, `iti iti`) and rewrote 8 broken hybrid Ilocano paragraphs into natural Ilocano in `assets/js/translations.js`.

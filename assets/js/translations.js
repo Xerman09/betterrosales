@@ -7292,7 +7292,7 @@ const translations = {
     'acct-tax-payments-2': 'Buwis at Pagbabayad',
     'acct-terms-of-use': 'Mga Tuntunin ng Paggamit',
     'acct-the-municipal-accounting-office-preaudits':
-      'Ang Opisina ng Accounting ng Munisipyo pre-audits disbursement mga voucher sa ensure pagsunod na maaari accounting sa auditing rules sa mga regulasyon',
+      'Ang Opisina ng Accounting ng Munisipyo pre-audits disbursement mga voucher sa ensure pagsunod na may accounting sa auditing rules sa mga regulasyon',
     'acct-total-processing-time': 'Kabuuang Oras ng Pagproseso',
     'acct-transparency': 'Transparensiya',
     'acct-trial-balance': 'Trial Balance',
@@ -7597,7 +7597,7 @@ const translations = {
       "What's ang difference sa pagitan ng lokal na copy sa PSA copy?",
     'bc-who-can-apply': 'Sino ang Maaaring Mag-apply',
     'bc-you-can-request-if-you-are-the-owner':
-      'Ikaw maaaring request kung ikaw ay ang owner, parent/guardian, o awtorisadong representative na maaari proper awtorisasyon letter.',
+      'Ikaw maaaring request kung ikaw ay ang owner, parent/guardian, o awtorisadong representative na may proper awtorisasyon letter.',
     'biz-accessibility': 'Aksesibilidad',
     'biz-agriculture': 'Agrikultura',
     'biz-apply-for-a-new-business-permit-online':
@@ -8790,7 +8790,7 @@ const translations = {
     'faq-terms-of-use': 'Mga Tuntunin ng Paggamit',
     'faq-the-id-is-issued-for-free': 'Ang ID ay ibinibigay nang libre.',
     'faq-the-municipal-hall-is-open-monday-to-friday-800':
-      'Ang Munisipyo ay open Monday sa Friday, 8:00 AM sa 5:00 PM, na maaari isang lunch break mula sa 12:00 PM sa 1:00 PM. Kami ay closed sa weekends sa pambansang/lokal na holidays.',
+      'Ang Munisipyo ay open Monday sa Friday, 8:00 AM sa 5:00 PM, na may isang lunch break mula sa 12:00 PM sa 1:00 PM. Kami ay closed sa weekends sa pambansang/lokal na holidays.',
     'faq-to-start-a-new-business-youll-need': "To simulan a bago business, you'll kailangan:",
     'faq-valid-id-of-both-you-and-the-representative': 'Balidong ID ng iyo at ng kinatawan',
     'faq-visit-the-municipal-treasurers-office-at-the':
@@ -9622,7 +9622,7 @@ const translations = {
     'leg-legislative-staff-prepares-and-prints-the-final':
       'Ang kawani ng lehislatura ay naghahanda at nagpi-print ng huling draft ng resolusyon',
     'leg-local-laws-with-permanent-and-general-application':
-      'Local laws na maaari permanent sa pangkalahatang application na require pagsunod mula sa mga residente sa businesses sa loob ng municipality.',
+      'Local laws na may permanent sa pangkalahatang application na require pagsunod mula sa mga residente sa businesses sa loob ng municipality.',
     'leg-mayor-reviews-and-approves-the-enacted-ordinance':
       'Sinusuri at inaprubahan ng Alkalde ang naipatupad na ordinansa sa loob ng 10 araw',
     'leg-municipal-ordinances-enacted-by-the-sangguniang':
@@ -10202,7 +10202,7 @@ const translations = {
     'mbudget-the-authorized-expenditure-program-for-the-budget':
       'Ang Awtorisadong Programa ng Gastusin para sa Taon ng Badyet o Ordinansa ng Appropriasyon',
     'mbudget-the-municipal-budget-office-assists-barangays-in':
-      'Ang Opisina ng Badyet ng Munisipyo assists barangays sa paghahanda ng kanilang Taunang Budget. It conducts pagsasanay whenever necessary sa ensures pagsunod na maaari statutory, contractual mga obligasyon sa budgetary mga kinakailangan bago ang suriin sa pag-apruba ng Sangguniang Bayan.',
+      'Tumutulong ang Opisina ng Badyet ng Munisipyo sa mga barangay sa paghahanda ng kanilang Taunang Badyet. Nagsasagawa ito ng pagsasanay kung kinakailangan upang matiyak ang pagsunod sa mga batas, kontrata, at kinakailangan sa badyet bago ang pagsusuri at pag-apruba ng Sangguniang Bayan.',
     'mbudget-the-municipal-budget-office-assists-the-different':
       "Ang Opisina ng Badyet ng Munisipyo ay tumutulong sa iba't ibang paaralan sa paghahanda ng Taunang Badyet ng SEF. Tinutulungan nito ang Municipal School Board sa pagsasagawa ng mga pagdinig sa badyet at deliberasyon ng mga panukala sa badyet. Tinitiyak nito ang pagsunod sa mga statutory, kontraktwal na obligasyon at mga kinakailangan sa badyet bago ang pagsusuri at pag-apruba ng Municipal School Board (MSB).",
     'mbudget-the-municipal-budget-office-processes':
@@ -11079,7 +11079,7 @@ const translations = {
     'mswdo-selfemployment-assistance-kaunlaran-seak':
       'Tulong sa Sariling Negosyo - Kaunlaran (SEA-K)',
     'mswdo-senior-citizens-with-viable-projects':
-      'Senior mga mamamayan na maaari viable mga proyekto',
+      'Senior mga mamamayan na may viable mga proyekto',
     'mswdo-services': 'Mga Serbisyo',
     'mswdo-services-provided': 'Mga Serbisyong Ibinibigay',
     'mswdo-sitemap': 'Mapa ng Site',
@@ -11633,7 +11633,7 @@ const translations = {
     'privacy-thirdparty-links': 'Mga Link ng Third-Party',
     'privacy-to-analyze-website-traffic-and-usage-patterns':
       'Upang suriin ang trapiko ng website at mga pattern ng paggamit',
-    'privacy-to-comply-with-legal-obligations': 'To comply na maaari legal mga obligasyon',
+    'privacy-to-comply-with-legal-obligations': 'To comply na may legal mga obligasyon',
     'privacy-to-ensure-website-security-and-prevent-abuse':
       'To tiyakin website security and prevent abuse',
     'privacy-to-improve-website-functionality-and-user':
@@ -11675,7 +11675,7 @@ const translations = {
     'privacy-you-can-disable-cookies-through-your-browser':
       'Maaari mong i-disable ang mga cookie sa pamamagitan ng mga setting ng iyong browser',
     'privacy-you-may-also-file-a-complaint-with-the-national':
-      'Ikaw maaari din file isang reklamo na maaari ang National Privacy Commission kung ikaw believe iyong data privacy mga karapatan ay maaari been violated:',
+      'Ikaw maaari din file isang reklamo na may ang National Privacy Commission kung ikaw believe iyong data privacy mga karapatan ay maaari been violated:',
     'privacy-your-continued-use-of-the-website-after-changes':
       'Your continued gamitin of the website after changes constitutes acceptance of the na-update patakaran',
     'privacy-your-rights': 'Ang Iyong mga Karapatan',
@@ -12408,7 +12408,7 @@ const translations = {
       'Isang malinaw na paglalarawan ng iyong alalahanin',
     'terms-acceptance-of-terms': 'Pagtanggap ng mga Tuntunin',
     'terms-accepting-any-consequences-that-may-arise-from':
-      'Pagtanggap ng anumang mga kahihinatnan na maaari arise mula sa iyong use ng website sa nito content',
+      'Pagtanggap ng anumang mga kahihinatnan na may arise mula sa iyong use ng website sa nito content',
     'terms-access-primary-documents-and-official':
       'I-access ang mga pangunahing dokumento at opisyal na publikasyong binanggit',
     'terms-accessibility': 'Aksesibilidad',
@@ -12428,7 +12428,7 @@ const translations = {
     'terms-any-loss-corruption-or-disclosure-of-data-or':
       'Any loss, corruption, or disclosure of datos or impormasyon',
     'terms-as-a-volunteerrun-initiative-this-website-does':
-      'Bilang isang inisyatibang pinapatakbo ng mga boluntaryo, ang website na ito ay hindi pumapalit sa mga opisyal na channel ng pamahalaan. Residents sa stakeholders ay encouraged sa conduct kanilang own independent research sa beripikasyon ng lahat ng impormasyon found here sa consult opisyal na LGU Rosales mga opisina sa government mga ahensya kapag making important decisions.',
+      'Bilang isang inisyatibang pinapatakbo ng mga boluntaryo, ang website na ito ay hindi pumapalit sa mga opisyal na kanal ng pamahalaan. Hinihikayat ang mga residente at nakikilahok na magsagawa ng sariling beripikasyon ng lahat ng impormasyon dito at sumangguni sa mga opisyal na opisina ng LGU Rosales at ahensya ng pamahalaan bago gumawa ng mahahalagang desisyon.',
     'terms-as-is-disclaimer':
       '\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"As Is\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\" Disclaimer',
     'terms-available-or-accessible-at-all-times': 'Magagamit or naa-access at all times',
@@ -12437,7 +12437,7 @@ const translations = {
     'terms-betterrosalesorg-provides-public-domain':
       'Ang BetterRosales.org ay nagbibigay ng impormasyon sa pampublikong domain upang suportahan ang civic engagement, transparency, sa maaari kaalamang pakikilahok sa lokal na governance.',
     'terms-betterrosalesorg-values-accuracy-public-safety-and':
-      'Pinahahalagahan ng BetterRosales.org ang katumpakan, kaligtasan ng publiko, sa paggalang sa mga karapatan. Sa kabila ng mga pagsisikap na maaari mabuting layunin, ang ilang nilalaman ay maaaringcome outdated, incomplete, o raise legitimate mga alalahanin.',
+      'Pinahahalagahan ng BetterRosales.org ang katumpakan, kaligtasan ng publiko, sa paggalang sa mga karapatan. Sa kabila ng mga pagsisikap na may mabuting layunin, ang ilang nilalaman ay maaaringcome outdated, incomplete, o raise legitimate mga alalahanin.',
     'terms-blgf-portal': 'BLGF Portal',
     'terms-business': 'Negosyo',
     'terms-by-accessing-and-using-this-website-you':
@@ -12452,7 +12452,7 @@ const translations = {
       'Click through and suriin all source links provided',
     'terms-cmci-dti-portal': 'CMCI DTI Portal',
     'terms-complying-with-all-applicable-laws-regulations':
-      'Complying na maaari lahat ng naaangkop laws, mga regulasyon, sa lokal na ordinances',
+      'Complying na may lahat ng naaangkop laws, mga regulasyon, sa lokal na ordinances',
     'terms-conduct-additional-research-beyond-what-is':
       'Conduct karagdagang research beyond what is presented on this website',
     'terms-consult-official-government-websites-offices-and':
@@ -18165,7 +18165,7 @@ const translations = {
       'Ikaw maaari din file isang reklamo na maaari ti National Privacy Commission no ikaw believe ti data privacy dagiti karapatan ay maaari been violated:',
     'privacy-your-continued-use-of-the-website-after-changes':
       'Your continued usaren of the website after changes constitutes acceptance of the na-update patakaran',
-    'privacy-your-rights': 'Ti ti dagiti Karapatan',
+    'privacy-your-rights': 'Dagiti Karbengam',
     'privacy-your-rights-under-the-data-privacy-act':
       'Dagiti Karbenganmo iti sidong ti Data Privacy Act',
     'propdec-35-working-days': '3-5 Aldaw ti Trabaho',
