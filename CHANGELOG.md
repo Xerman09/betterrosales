@@ -36,6 +36,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - Refreshed `data/news-headlines.json` via `scripts/sync-rosales-news.js` (`12` verified Google News Rosales, Pangasinan headlines).
 
 ### Fixed
+- Externalized all remaining `19` public inline `<script>` blocks and inline `onclick` attributes across `17` HTML pages into `assets/js/inline/*.js` in preparation for strict CSP `script-src`.
 - Made the homepage hero landmark backdrop (`assets/images/banners/rosales-presidencia.jpg` via `.hero-landmark-bg`) clearly visible by raising `opacity` from `0.22` to `0.42`, adjusting `background-position` to `center 78%`, and replacing `grayscale(100%)` / `mix-blend-mode: luminosity` in `assets/css/ui-enhancements.css` (`sw.js` `v45`).
 - Rewrote broken machine-translated Filipino paragraphs (`mbudget-*`, `terms-*`, `"na maaari"` substitutions) into natural Filipino in `assets/js/translations.js` and bumped `sw.js` to `v44`.
 - Collapsed broken Filipino article pairs (`sa ang`, `ng ang`, `ang ang`, `sa sa`) across the `fil` dictionary in `assets/js/translations.js`.
