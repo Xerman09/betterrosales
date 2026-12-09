@@ -3558,13 +3558,12 @@
   inset: 0;
   background-image: url('../images/banners/rosales-presidencia.jpg');
   background-repeat: no-repeat;
-  background-position: center 65%;
+  background-position: center 78%;
   background-size: cover;
-  opacity: 0.22;
-  filter: grayscale(100%) contrast(1.15);
-  mix-blend-mode: luminosity;
-  -webkit-mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.75) 45%, rgba(0, 0, 0, 0.95) 100%);
-  mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.75) 45%, rgba(0, 0, 0, 0.95) 100%);
+  opacity: 0.42;
+  filter: saturate(1.05) brightness(0.88);
+  -webkit-mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.85) 55%, rgba(0, 0, 0, 1) 100%);
+  mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.85) 55%, rgba(0, 0, 0, 1) 100%);
   pointer-events: none;
   user-select: none;
   z-index: 0;
