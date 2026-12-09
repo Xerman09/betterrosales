@@ -10150,7 +10150,7 @@ const translations = {
     'mbudget-obligation-request-processing-barangay-budget':
       'Pagproseso ng obligation request, pagsusuri ng badyet ng barangay, at paghahanda ng badyet ng SEF',
     'mbudget-obr-duly-signed-by-the-municipal-budget-officer':
-      'ObR duly signed sa pamamagitan ng ang Opisina ng Badyet ng Munisipyor',
+      'ObR duly signed sa pamamagitan ng ang Opisina ng Badyet ng Munisipalidad',
     'mbudget-obr-with-assigned-account-code': 'ObR na may nakatalagang account code',
     'mbudget-office': 'Opisina',
     'mbudget-office-information': 'Impormasyon ng Opisina',
@@ -12948,7 +12948,7 @@ const translations = {
     'nav-government': 'Gobierno',
     'nav-statistics': 'Estadistika',
     'nav-legislative': 'Lehislatura',
-    'nav-transparency': 'Kinasiluag',
+    'nav-transparency': 'Kinalawag',
     'nav-contact': 'Kontak',
     'nav-budget': 'Badyet',
     'nav-news': 'Damag',
@@ -12970,7 +12970,7 @@ const translations = {
     'breadcrumb-home': 'Pagtaengan',
     'breadcrumb-services': 'Dagiti Serbisio',
     'breadcrumb-government': 'Gobierno',
-    'breadcrumb-budget': 'Badyet ken Kinasiluag',
+    'breadcrumb-budget': 'Badyet ken Kinalawag',
     'breadcrumb-contact': 'Kontaken',
     'breadcrumb-faq': 'Masansan a Maisaludsod',
     'breadcrumb-accessibility': 'Aksesibilidad',
@@ -13348,7 +13348,7 @@ const translations = {
     'gov-barangays-count': '22 a Barangay a mangserserbisio iti komunidad tayo',
     'gov-organizational-chart': 'Tsart ti Organisasion',
     'gov-term': 'Termino',
-    'budget-title': 'Badyet ken Kinasiluag ti Pinansia',
+    'budget-title': 'Badyet ken Kinalawag ti Pinansia',
     'budget-subtitle':
       'Panagsubaybay ti pinansia ken proyekto ti munisipalidad para iti panagresponsable',
     'budget-overview': 'Pakabuklan ti Badyet ti Munisipalidad 2025',
@@ -13359,7 +13359,7 @@ const translations = {
     'budget-by-dept': 'Badyet Sigun iti Departamento',
     'budget-projects': 'Dagiti Kangrunaan a Proyekto 2025',
     'budget-reports': 'Dagiti Report ken Dokumento ti Pinansia',
-    'budget-metrics': 'Dagiti Sukatan ti Kinasiluag',
+    'budget-metrics': 'Dagiti Sukatan ti Kinalawag',
     'budget-utilization': 'Rate ti Panagusar ti Badyet',
     'budget-foi': 'Dagiti Dawat ti Freedom of Information',
     'budget-response-time': 'Average a Tiempo ti Panagsungbat',
@@ -14367,7 +14367,7 @@ const translations = {
     'budget-general-public-services': 'Sapasap Publiko Dagiti serbisio',
     'budget-government': 'Gobierno',
     'budget-health': 'Salun-at',
-    'budget-health-education-welfare': 'Salun-ken, Edukasyon, Kagalingan',
+    'budget-health-education-welfare': 'Salun-at, Edukasyon, Kagalingan',
     'budget-home': 'Pagtaengan',
     'budget-implementing-agency-pangasinan-district':
       'Implementing Agency: Pangasinan Distrito Opisina ti Inhinyero',
@@ -15360,7 +15360,7 @@ const translations = {
     'gov-gsosolanogovph': 'gso@rosales.gov.ph',
     'gov-health': 'Salun-at',
     'gov-health-sanitation-finance-appropriation-and-budget':
-      'Salun-ken ken Kalinisan, Paglalaan ti Pananalapi ken Badyet',
+      'Salun-at ken Kalinisan, Paglalaan ti Pananalapi ken Badyet',
     'gov-hog-cattle-goat-carabao-slaughter-with-meat':
       'Hog, cattle, goat, carabao slaughter with meat inspeksion',
     'gov-home': 'Pagtaengan',
@@ -16633,7 +16633,7 @@ const translations = {
     'mbudget-obligation-request-processing-barangay-budget':
       'Panagproseso ti obligation request, panagrepaso ti badyet ti barangay, ken panagisagana ti badyet ti SEF',
     'mbudget-obr-duly-signed-by-the-municipal-budget-officer':
-      'ObR duly signed iti pamamagitan ti ti Opisina ti Badyet ti Munisipyor',
+      'ObR duly signed iti pamamagitan ti ti Opisina ti Badyet ti Munisipalidad',
     'mbudget-obr-with-assigned-account-code': 'ObR na may nakatalagang account code',
     'mbudget-office': 'Opisina',
     'mbudget-office-information': 'Impormasion ti Opisina',
@@ -17473,8 +17473,8 @@ const translations = {
       'Dagiti aktibidad ti grupo upang mapaunlad ti dagiti kasanayan iti pakikisalamuha.',
     'mswdo-growth-monitoring': 'Panagmonitor iti Paglago',
     'mswdo-health': 'Salun-at',
-    'mswdo-health-monitoring': 'Panagmonitor iti Salun-ken',
-    'mswdo-health-services': 'Dagiti Serbisio iti Salun-ken',
+    'mswdo-health-monitoring': 'Panagmonitor iti Salun-at',
+    'mswdo-health-services': 'Dagiti Serbisio iti Salun-at',
     'mswdo-home': 'Pagtaengan',
     'mswdo-hot-meals': 'Mainit na Makan',
     'mswdo-hotline': 'Hotline',
@@ -18453,7 +18453,7 @@ const translations = {
     'sitemap-government-legislative': 'Gobierno & Legislative',
     'sitemap-government-structure': 'Istruktura ti Pamahalaan',
     'sitemap-health': 'Salun-at',
-    'sitemap-health-wellness': 'Salun-ken ken Kagalingan',
+    'sitemap-health-wellness': 'Salun-at ken Kagalingan',
     'sitemap-home': 'Pagtaengan',
     'sitemap-hr-management': 'Panagtaripato ti HR',
     'sitemap-infrastructure': 'Imprastraktura',
