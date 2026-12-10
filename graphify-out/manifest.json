@@ -1,0 +1,1850 @@
+{
+  ".github/dependabot.yml": {
+    "mtime": 1796283522.113461,
+    "seen": 1796886216.058555,
+    "ast_hash": "a1aaf50f59e787433d36ce8d40ac35e5",
+    "semantic_hash": "a1aaf50f59e787433d36ce8d40ac35e5"
+  },
+  ".github/workflows/facebook-sync.yml": {
+    "mtime": 1792597260.330322,
+    "seen": 1796886216.0585723,
+    "ast_hash": "a43c516b99b7b266d9b99d7213169cb2",
+    "semantic_hash": "a43c516b99b7b266d9b99d7213169cb2"
+  },
+  ".github/workflows/lighthouse.yml": {
+    "mtime": 1796283532.8900294,
+    "seen": 1796886216.0585797,
+    "ast_hash": "db1ea100bd7c74f52d05d83fecf510fc",
+    "semantic_hash": "db1ea100bd7c74f52d05d83fecf510fc"
+  },
+  ".github/workflows/pr-quality-gate.yml": {
+    "mtime": 1796283520.7395575,
+    "seen": 1796886216.0585842,
+    "ast_hash": "99f6870fc6f6bcf1fcf66ba33b4b675e",
+    "semantic_hash": "99f6870fc6f6bcf1fcf66ba33b4b675e"
+  },
+  ".lighthouserc.json": {
+    "mtime": 1792595191.3066957,
+    "seen": 1796886216.0585885,
+    "ast_hash": "cf2d090648c150babf13b16067d7cd94",
+    "semantic_hash": "cf2d090648c150babf13b16067d7cd94"
+  },
+  ".vscode/settings.json": {
+    "mtime": 1792595191.3188448,
+    "seen": 1796886216.058592,
+    "ast_hash": "66bb999b322d6f6f2c0625be2c04c4a7",
+    "semantic_hash": "66bb999b322d6f6f2c0625be2c04c4a7"
+  },
+  "assets/animation/ramonloganjr-booking.json": {
+    "mtime": 1792595191.4666317,
+    "seen": 1796886216.0585966,
+    "ast_hash": "ee8b2ada4b8f296d63c5ce845f6f94c2",
+    "semantic_hash": "ee8b2ada4b8f296d63c5ce845f6f94c2"
+  },
+  "assets/animation/ramonloganjr-exam.json": {
+    "mtime": 1792595191.4726417,
+    "seen": 1796886216.0585997,
+    "ast_hash": "2ec858743a620fd3fc0264881b01356f",
+    "semantic_hash": "2ec858743a620fd3fc0264881b01356f"
+  },
+  "assets/css/accessibility.css": {
+    "mtime": 1792595191.4771805,
+    "seen": 1796886216.0586028,
+    "ast_hash": "89dc69b1f3959867c58f0de53312807e",
+    "semantic_hash": "89dc69b1f3959867c58f0de53312807e"
+  },
+  "assets/css/footer.css": {
+    "mtime": 1792595191.4797564,
+    "seen": 1796886216.0586052,
+    "ast_hash": "fc25e5c7fe5b07b8a7250500da217809",
+    "semantic_hash": "fc25e5c7fe5b07b8a7250500da217809"
+  },
+  "assets/css/legal.css": {
+    "mtime": 1792595191.4822478,
+    "seen": 1796886216.0586076,
+    "ast_hash": "1a2c31a2b04e814e13128946c32e8444",
+    "semantic_hash": "1a2c31a2b04e814e13128946c32e8444"
+  },
+  "assets/css/legislative.css": {
+    "mtime": 1792595191.484766,
+    "seen": 1796886216.058611,
+    "ast_hash": "7606c8ef5a34c156475f08a4875d5b6b",
+    "semantic_hash": "7606c8ef5a34c156475f08a4875d5b6b"
+  },
+  "assets/css/responsive.css": {
+    "mtime": 1792595191.4876506,
+    "seen": 1796886216.0586133,
+    "ast_hash": "2bc9037729861c5f5883d37ec2ac2327",
+    "semantic_hash": "2bc9037729861c5f5883d37ec2ac2327"
+  },
+  "assets/css/statistics.css": {
+    "mtime": 1792595191.4904132,
+    "seen": 1796886216.058616,
+    "ast_hash": "f091ebe40b1f853f81078eb6cc665e36",
+    "semantic_hash": "f091ebe40b1f853f81078eb6cc665e36"
+  },
+  "assets/css/style.css": {
+    "mtime": 1796186439.3263712,
+    "seen": 1796886216.0586185,
+    "ast_hash": "8a4f2f320b10155782ebfc2c30d5cdf0",
+    "semantic_hash": "8a4f2f320b10155782ebfc2c30d5cdf0"
+  },
+  "assets/css/transparency-v2.css": {
+    "mtime": 1792595191.5062525,
+    "seen": 1796886216.058621,
+    "ast_hash": "d2b200f41c2ed010156f4d9c996294d2",
+    "semantic_hash": "d2b200f41c2ed010156f4d9c996294d2"
+  },
+  "assets/css/transparency.css": {
+    "mtime": 1792595191.5095553,
+    "seen": 1796886216.058623,
+    "ast_hash": "d833b31ab3104973a9dcdf71ec544595",
+    "semantic_hash": "d833b31ab3104973a9dcdf71ec544595"
+  },
+  "assets/css/ui-enhancements.css": {
+    "mtime": 1796822212.023656,
+    "seen": 1796886216.0586255,
+    "ast_hash": "77766eb9743c34ffa22429201c69ca98",
+    "semantic_hash": "77766eb9743c34ffa22429201c69ca98"
+  },
+  "assets/js/accessibility-bar.js": {
+    "mtime": 1795964231.1159997,
+    "seen": 1796886216.058628,
+    "ast_hash": "8358912173fa17c163c5b0348c210ec1",
+    "semantic_hash": "8358912173fa17c163c5b0348c210ec1"
+  },
+  "assets/js/advisory-banner.js": {
+    "mtime": 1796816107.7390652,
+    "seen": 1796886216.0586305,
+    "ast_hash": "87e7d204f0b30120049a26b79f281b78",
+    "semantic_hash": "87e7d204f0b30120049a26b79f281b78"
+  },
+  "assets/js/barangay-explorer.js": {
+    "mtime": 1796815528.5902958,
+    "seen": 1796886216.0586329,
+    "ast_hash": "1d94e7e35b8000f78d090e1a1c0115e4",
+    "semantic_hash": "1d94e7e35b8000f78d090e1a1c0115e4"
+  },
+  "assets/js/benefits-calculator.js": {
+    "mtime": 1795964113.2482426,
+    "seen": 1796886216.0586355,
+    "ast_hash": "02cfad7dae9a6f921cf40a68f43b6abd",
+    "semantic_hash": "02cfad7dae9a6f921cf40a68f43b6abd"
+  },
+  "assets/js/business-tax-estimator.js": {
+    "mtime": 1795951047.8171668,
+    "seen": 1796886216.0586395,
+    "ast_hash": "af9bc18362531107ae5197e66bed9107",
+    "semantic_hash": "af9bc18362531107ae5197e66bed9107"
+  },
+  "assets/js/dpwh-projects.js": {
+    "mtime": 1796461779.9733071,
+    "seen": 1796886216.058642,
+    "ast_hash": "80a988dd66aaea30826564a4260426e8",
+    "semantic_hash": "80a988dd66aaea30826564a4260426e8"
+  },
+  "assets/js/emergency-guide.js": {
+    "mtime": 1795963967.8722312,
+    "seen": 1796886216.058644,
+    "ast_hash": "35589ee51c3e67ae15a1592dbd7c2981",
+    "semantic_hash": "35589ee51c3e67ae15a1592dbd7c2981"
+  },
+  "assets/js/executive-orders.js": {
+    "mtime": 1796144925.249294,
+    "seen": 1796886216.0586462,
+    "ast_hash": "89c3b816dad4be6c6e09d321d8b1e750",
+    "semantic_hash": "89c3b816dad4be6c6e09d321d8b1e750"
+  },
+  "assets/js/fb-feed.js": {
+    "mtime": 1792597260.402134,
+    "seen": 1796886216.0586486,
+    "ast_hash": "ecb8848d9292f973faebe8e54889251c",
+    "semantic_hash": "ecb8848d9292f973faebe8e54889251c"
+  },
+  "assets/js/feedback-form.js": {
+    "mtime": 1796350765.631235,
+    "seen": 1796886216.0586512,
+    "ast_hash": "ace51ebbe05b3eb5671e1a578526c006",
+    "semantic_hash": "ace51ebbe05b3eb5671e1a578526c006"
+  },
+  "assets/js/forms-hub.js": {
+    "mtime": 1795953866.0521255,
+    "seen": 1796886216.0586534,
+    "ast_hash": "b2ae5cb650c7b46709c576b12baebab2",
+    "semantic_hash": "b2ae5cb650c7b46709c576b12baebab2"
+  },
+  "assets/js/gis-explorer.js": {
+    "mtime": 1796348564.5219536,
+    "seen": 1796886216.0586557,
+    "ast_hash": "b35691fddafcfdc01f24117e4802e17b",
+    "semantic_hash": "b35691fddafcfdc01f24117e4802e17b"
+  },
+  "assets/js/global-search.js": {
+    "mtime": 1796457943.785176,
+    "seen": 1796886216.0586581,
+    "ast_hash": "bbdcb78528c472ceb14ca3543903adc0",
+    "semantic_hash": "bbdcb78528c472ceb14ca3543903adc0"
+  },
+  "assets/js/gtag-init.js": {
+    "mtime": 1796461891.4132078,
+    "seen": 1796886216.05866,
+    "ast_hash": "d5f03da3bdf0345ebaf1084d9acc1e6f",
+    "semantic_hash": "d5f03da3bdf0345ebaf1084d9acc1e6f"
+  },
+  "assets/js/heritage-quiz.js": {
+    "mtime": 1796457721.7961028,
+    "seen": 1796886216.0586627,
+    "ast_hash": "81264c3caa460ae19bdb3542d55a219a",
+    "semantic_hash": "81264c3caa460ae19bdb3542d55a219a"
+  },
+  "assets/js/human-check.js": {
+    "mtime": 1796350761.3286428,
+    "seen": 1796886216.0586653,
+    "ast_hash": "f297f57a3a12a95b005005e18da21966",
+    "semantic_hash": "f297f57a3a12a95b005005e18da21966"
+  },
+  "assets/js/info-bar.js": {
+    "mtime": 1795268601.1230278,
+    "seen": 1796886216.0586677,
+    "ast_hash": "6d474336d60d3f70100a1a8f77a77b9f",
+    "semantic_hash": "6d474336d60d3f70100a1a8f77a77b9f"
+  },
+  "assets/js/inline/faq-toggle.js": {
+    "mtime": 1796820629.947474,
+    "seen": 1796886216.05867,
+    "ast_hash": "a1b466d07ef59b69630ca15c2bfe0987",
+    "semantic_hash": "a1b466d07ef59b69630ca15c2bfe0987"
+  },
+  "assets/js/inline/government-index.js": {
+    "mtime": 1796820550.9588957,
+    "seen": 1796886216.0586724,
+    "ast_hash": "56bd9161bfdd2187e08a569e7db1de4d",
+    "semantic_hash": "56bd9161bfdd2187e08a569e7db1de4d"
+  },
+  "assets/js/inline/index.js": {
+    "mtime": 1796820550.9618955,
+    "seen": 1796886216.0586746,
+    "ast_hash": "68ac8ba39e3d2febcb24ec01b8b35e95",
+    "semantic_hash": "68ac8ba39e3d2febcb24ec01b8b35e95"
+  },
+  "assets/js/inline/legislative-index.js": {
+    "mtime": 1796820550.96381,
+    "seen": 1796886216.058677,
+    "ast_hash": "d6cb3a353507e8db2bf9e901dfc54466",
+    "semantic_hash": "d6cb3a353507e8db2bf9e901dfc54466"
+  },
+  "assets/js/inline/offline.js": {
+    "mtime": 1796820550.9668198,
+    "seen": 1796886216.0586793,
+    "ast_hash": "86e41420ac4e07df8eb0478198e81159",
+    "semantic_hash": "86e41420ac4e07df8eb0478198e81159"
+  },
+  "assets/js/inline/service-details-business-permits-licensing.js": {
+    "mtime": 1796820550.9763296,
+    "seen": 1796886216.0586815,
+    "ast_hash": "501a601dcb178b95f783aa2a1b9a20fd",
+    "semantic_hash": "501a601dcb178b95f783aa2a1b9a20fd"
+  },
+  "assets/js/inline/service-details-death-certificate.js": {
+    "mtime": 1796820550.9783318,
+    "seen": 1796886216.058684,
+    "ast_hash": "602763bff63c115fb1e4c6625a307e63",
+    "semantic_hash": "602763bff63c115fb1e4c6625a307e63"
+  },
+  "assets/js/inline/service-details-human-resource-management.js": {
+    "mtime": 1796820550.9803388,
+    "seen": 1796886216.0586865,
+    "ast_hash": "656ff1dacb92e90948ae62c21e29a0ab",
+    "semantic_hash": "656ff1dacb92e90948ae62c21e29a0ab"
+  },
+  "assets/js/inline/service-details-mswdo-services.js": {
+    "mtime": 1796820550.9838593,
+    "seen": 1796886216.0586908,
+    "ast_hash": "656ff1dacb92e90948ae62c21e29a0ab",
+    "semantic_hash": "656ff1dacb92e90948ae62c21e29a0ab"
+  },
+  "assets/js/inline/service-details-municipal-accounting.js": {
+    "mtime": 1796820550.9858594,
+    "seen": 1796886216.0586934,
+    "ast_hash": "501a601dcb178b95f783aa2a1b9a20fd",
+    "semantic_hash": "501a601dcb178b95f783aa2a1b9a20fd"
+  },
+  "assets/js/inline/service-details-municipal-agriculture.js": {
+    "mtime": 1796820550.9858594,
+    "seen": 1796886216.0586958,
+    "ast_hash": "0376c0f8a6b1d6d95b4108898247318d",
+    "semantic_hash": "0376c0f8a6b1d6d95b4108898247318d"
+  },
+  "assets/js/inline/service-details-municipal-assessor.js": {
+    "mtime": 1796820550.9883785,
+    "seen": 1796886216.0586982,
+    "ast_hash": "17b3e496f9a68190b9d9c7712e8d93d9",
+    "semantic_hash": "17b3e496f9a68190b9d9c7712e8d93d9"
+  },
+  "assets/js/inline/service-details-municipal-budget.js": {
+    "mtime": 1796820550.9904425,
+    "seen": 1796886216.0587008,
+    "ast_hash": "501a601dcb178b95f783aa2a1b9a20fd",
+    "semantic_hash": "501a601dcb178b95f783aa2a1b9a20fd"
+  },
+  "assets/js/inline/service-details-municipal-civil-registrar.js": {
+    "mtime": 1796820550.9919524,
+    "seen": 1796886216.0587032,
+    "ast_hash": "501a601dcb178b95f783aa2a1b9a20fd",
+    "semantic_hash": "501a601dcb178b95f783aa2a1b9a20fd"
+  },
+  "assets/js/inline/service-details-municipal-general-services.js": {
+    "mtime": 1796820550.9939637,
+    "seen": 1796886216.0587056,
+    "ast_hash": "501a601dcb178b95f783aa2a1b9a20fd",
+    "semantic_hash": "501a601dcb178b95f783aa2a1b9a20fd"
+  },
+  "assets/js/inline/service-details-seedo-public-market.js": {
+    "mtime": 1796820550.9959655,
+    "seen": 1796886216.058708,
+    "ast_hash": "656ff1dacb92e90948ae62c21e29a0ab",
+    "semantic_hash": "656ff1dacb92e90948ae62c21e29a0ab"
+  },
+  "assets/js/inline/service-details-seedo-slaughterhouse.js": {
+    "mtime": 1796820550.996963,
+    "seen": 1796886216.0587106,
+    "ast_hash": "656ff1dacb92e90948ae62c21e29a0ab",
+    "semantic_hash": "656ff1dacb92e90948ae62c21e29a0ab"
+  },
+  "assets/js/inline/service-details-tricycle-franchising.js": {
+    "mtime": 1796820550.9979618,
+    "seen": 1796886216.0587125,
+    "ast_hash": "e883ccf789263d3cb039f9ff0d7e6516",
+    "semantic_hash": "e883ccf789263d3cb039f9ff0d7e6516"
+  },
+  "assets/js/main.js": {
+    "mtime": 1796457278.4610972,
+    "seen": 1796886216.0587149,
+    "ast_hash": "4e9edb95a722036a988e6bd3cc1a6d9e",
+    "semantic_hash": "4e9edb95a722036a988e6bd3cc1a6d9e"
+  },
+  "assets/js/news-headlines.js": {
+    "mtime": 1796457508.4909468,
+    "seen": 1796886216.0587173,
+    "ast_hash": "b90052358e9dee9dbe718961c40aaa3a",
+    "semantic_hash": "b90052358e9dee9dbe718961c40aaa3a"
+  },
+  "assets/js/news.js": {
+    "mtime": 1792597260.4129615,
+    "seen": 1796886216.0587194,
+    "ast_hash": "5d2715e9b4fbaa053ac0b60ed32f857f",
+    "semantic_hash": "5d2715e9b4fbaa053ac0b60ed32f857f"
+  },
+  "assets/js/officials.js": {
+    "mtime": 1792595191.6509817,
+    "seen": 1796886216.0587218,
+    "ast_hash": "b4ad96d3a9dbe32163cb650dd1b143ee",
+    "semantic_hash": "b4ad96d3a9dbe32163cb650dd1b143ee"
+  },
+  "assets/js/ordinances.js": {
+    "mtime": 1795323625.5995564,
+    "seen": 1796886216.0587244,
+    "ast_hash": "bbcc25f4053a3249e1e5e969d1ffd9f2",
+    "semantic_hash": "bbcc25f4053a3249e1e5e969d1ffd9f2"
+  },
+  "assets/js/resolutions.js": {
+    "mtime": 1795414507.3919804,
+    "seen": 1796886216.058727,
+    "ast_hash": "b3c5a41767d2d7be4466c895021fa70b",
+    "semantic_hash": "b3c5a41767d2d7be4466c895021fa70b"
+  },
+  "assets/js/rpt-estimator.js": {
+    "mtime": 1795953628.84784,
+    "seen": 1796886216.0587292,
+    "ast_hash": "00cabec40623dab60d5cd21063d539b8",
+    "semantic_hash": "00cabec40623dab60d5cd21063d539b8"
+  },
+  "assets/js/search.js": {
+    "mtime": 1796461780.0308194,
+    "seen": 1796886216.0587318,
+    "ast_hash": "693cfb9e23e331bdb9edff4465f03bcb",
+    "semantic_hash": "693cfb9e23e331bdb9edff4465f03bcb"
+  },
+  "assets/js/service-checklist.js": {
+    "mtime": 1795953447.3100634,
+    "seen": 1796886216.0587344,
+    "ast_hash": "1719ab02a79aa1f189e913781bbdbd1b",
+    "semantic_hash": "1719ab02a79aa1f189e913781bbdbd1b"
+  },
+  "assets/js/service-wizard.js": {
+    "mtime": 1795964324.7839985,
+    "seen": 1796886216.0587368,
+    "ast_hash": "e69f3a360e0e2df90a364cd5dc82506c",
+    "semantic_hash": "e69f3a360e0e2df90a364cd5dc82506c"
+  },
+  "assets/js/services-validator.js": {
+    "mtime": 1792597260.419726,
+    "seen": 1796886216.058739,
+    "ast_hash": "3462fa2662c17319f2493ad47c9ca43f",
+    "semantic_hash": "3462fa2662c17319f2493ad47c9ca43f"
+  },
+  "assets/js/sre-formatter.js": {
+    "mtime": 1792595191.6923532,
+    "seen": 1796886216.0587416,
+    "ast_hash": "d53f50aea3a8050a0b16237cb3977c42",
+    "semantic_hash": "d53f50aea3a8050a0b16237cb3977c42"
+  },
+  "assets/js/statistics-new.js": {
+    "mtime": 1795317779.9313986,
+    "seen": 1796886216.0587437,
+    "ast_hash": "6eb9f8da13267c4dc2647eb2f000eeb2",
+    "semantic_hash": "6eb9f8da13267c4dc2647eb2f000eeb2"
+  },
+  "assets/js/statistics.js": {
+    "mtime": 1795322292.9654298,
+    "seen": 1796886216.058746,
+    "ast_hash": "74668dfb782b5be7d77c8937c28f16a1",
+    "semantic_hash": "74668dfb782b5be7d77c8937c28f16a1"
+  },
+  "assets/js/tourism-place.js": {
+    "mtime": 1796479234.7171814,
+    "seen": 1796886216.0587487,
+    "ast_hash": "ca1f1015c6bd23fc617b836b4ecc89de",
+    "semantic_hash": "ca1f1015c6bd23fc617b836b4ecc89de"
+  },
+  "assets/js/tourism.js": {
+    "mtime": 1796460434.8890665,
+    "seen": 1796886216.0587513,
+    "ast_hash": "32d9c82ca80ceb797b2452ef6b644d1d",
+    "semantic_hash": "32d9c82ca80ceb797b2452ef6b644d1d"
+  },
+  "assets/js/translations.js": {
+    "mtime": 1796819527.0652325,
+    "seen": 1796886216.0587537,
+    "ast_hash": "bf233c50752154132a272c96405a2f15",
+    "semantic_hash": "bf233c50752154132a272c96405a2f15"
+  },
+  "assets/js/transparency-2025.js": {
+    "mtime": 1792595191.748685,
+    "seen": 1796886216.058756,
+    "ast_hash": "0048c6a22c77d90c60b49049e31b65e1",
+    "semantic_hash": "0048c6a22c77d90c60b49049e31b65e1"
+  },
+  "assets/js/transparency-dashboard.js": {
+    "mtime": 1795274263.419431,
+    "seen": 1796886216.058759,
+    "ast_hash": "01aee154dab5d6e31245f9509ce8fcc1",
+    "semantic_hash": "01aee154dab5d6e31245f9509ce8fcc1"
+  },
+  "assets/js/transparency-v2.js": {
+    "mtime": 1792595191.7516806,
+    "seen": 1796886216.0587614,
+    "ast_hash": "237bd27fb028be632679aa699a25ed44",
+    "semantic_hash": "237bd27fb028be632679aa699a25ed44"
+  },
+  "assets/js/transparency.js": {
+    "mtime": 1792597260.4815335,
+    "seen": 1796886216.0587637,
+    "ast_hash": "741b74e416f40f6ff0c273ea831d2f35",
+    "semantic_hash": "741b74e416f40f6ff0c273ea831d2f35"
+  },
+  "assets/js/validation-utils.js": {
+    "mtime": 1792597260.4827552,
+    "seen": 1796886216.0587661,
+    "ast_hash": "e499b97669e902e5ba29949ca5c81b4a",
+    "semantic_hash": "e499b97669e902e5ba29949ca5c81b4a"
+  },
+  "assets/js/version.js": {
+    "mtime": 1792597260.483848,
+    "seen": 1796886216.058769,
+    "ast_hash": "80cf2f44f388479a0b0b7edee966f0ec",
+    "semantic_hash": "80cf2f44f388479a0b0b7edee966f0ec"
+  },
+  "assets/js/volunteer-popup.js": {
+    "mtime": 1792595191.7637384,
+    "seen": 1796886216.0587711,
+    "ast_hash": "6439672aba19a79be2a9f480db5311b1",
+    "semantic_hash": "6439672aba19a79be2a9f480db5311b1"
+  },
+  "assets/js/weather-map.js": {
+    "mtime": 1795274263.5754168,
+    "seen": 1796886216.058774,
+    "ast_hash": "85bf4787723d8ff33763872d3a167fc0",
+    "semantic_hash": "85bf4787723d8ff33763872d3a167fc0"
+  },
+  "assets/js/windy-radar.js": {
+    "mtime": 1796349910.2806249,
+    "seen": 1796886216.0587764,
+    "ast_hash": "c883ee7227a28d24f582f906b8515a97",
+    "semantic_hash": "c883ee7227a28d24f582f906b8515a97"
+  },
+  "babel.config.json": {
+    "mtime": 1792595191.7743022,
+    "seen": 1796886216.0587795,
+    "ast_hash": "0a18c206e8ae5d2248334d18720ebc3a",
+    "semantic_hash": "0a18c206e8ae5d2248334d18720ebc3a"
+  },
+  "build.sh": {
+    "mtime": 1792597260.3037715,
+    "seen": 1796886216.058782,
+    "ast_hash": "7e6913ce5b153f914e47ef19585ebfe2",
+    "semantic_hash": "7e6913ce5b153f914e47ef19585ebfe2"
+  },
+  "data/advisories.json": {
+    "mtime": 1796529589.0015073,
+    "seen": 1796886216.058785,
+    "ast_hash": "9361ae5ceb965eb6576c575677c7f42a",
+    "semantic_hash": "9361ae5ceb965eb6576c575677c7f42a"
+  },
+  "data/competitive-index.json": {
+    "mtime": 1792597260.4914896,
+    "seen": 1796886216.0587876,
+    "ast_hash": "ab87fa6089d13657f8952234d25bd201",
+    "semantic_hash": "ab87fa6089d13657f8952234d25bd201"
+  },
+  "data/demographics.json": {
+    "mtime": 1796818324.845822,
+    "seen": 1796886216.0587902,
+    "ast_hash": "ba5b0d4938531c7a89aaea99de0ec63b",
+    "semantic_hash": "ba5b0d4938531c7a89aaea99de0ec63b"
+  },
+  "data/dpwh-projects.json": {
+    "mtime": 1792596412.137267,
+    "seen": 1796886216.058793,
+    "ast_hash": "253f7d8ec8d958a2753e5ef9cb833703",
+    "semantic_hash": "253f7d8ec8d958a2753e5ef9cb833703"
+  },
+  "data/executive-orders.json": {
+    "mtime": 1796144925.2523017,
+    "seen": 1796886216.0587955,
+    "ast_hash": "8e51937a8c7d3bbca88bd5ceb89ac97b",
+    "semantic_hash": "8e51937a8c7d3bbca88bd5ceb89ac97b"
+  },
+  "data/fiscal_transparency.json": {
+    "mtime": 1792596376.0118897,
+    "seen": 1796886216.0588012,
+    "ast_hash": "71940a66d9ce2dd1f9b81959c6717c24",
+    "semantic_hash": "71940a66d9ce2dd1f9b81959c6717c24"
+  },
+  "data/news-headlines.json": {
+    "mtime": 1796818355.158577,
+    "seen": 1796886216.0588043,
+    "ast_hash": "b9f11a97f577f805c82c3b0498904351",
+    "semantic_hash": "b9f11a97f577f805c82c3b0498904351"
+  },
+  "data/news.json": {
+    "mtime": 1792597520.6056654,
+    "seen": 1796886216.0588071,
+    "ast_hash": "cc15bfee8c42c0f13f2b7bdf4cefb5ed",
+    "semantic_hash": "cc15bfee8c42c0f13f2b7bdf4cefb5ed"
+  },
+  "data/officials.json": {
+    "mtime": 1792596349.7149186,
+    "seen": 1796886216.0588095,
+    "ast_hash": "4b20a05c848f05d56cfe6480766e7824",
+    "semantic_hash": "4b20a05c848f05d56cfe6480766e7824"
+  },
+  "data/ordinances.json": {
+    "mtime": 1796144925.2533033,
+    "seen": 1796886216.0588121,
+    "ast_hash": "672a3b9d1f6f75f0db6c78268df5a08d",
+    "semantic_hash": "672a3b9d1f6f75f0db6c78268df5a08d"
+  },
+  "data/resolutions.json": {
+    "mtime": 1796145194.2045372,
+    "seen": 1796886216.0588148,
+    "ast_hash": "0afbbdc78ee2e227c0601e4bca95e62f",
+    "semantic_hash": "0afbbdc78ee2e227c0601e4bca95e62f"
+  },
+  "data/rosales-barangays-map.json": {
+    "mtime": 1796815537.8173473,
+    "seen": 1796886216.0588174,
+    "ast_hash": "012c7bab7f064366e2f8684362b0f7b7",
+    "semantic_hash": "012c7bab7f064366e2f8684362b0f7b7"
+  },
+  "data/rosales-gis.json": {
+    "mtime": 1796348413.1703713,
+    "seen": 1796886216.05882,
+    "ast_hash": "9a6e866bf75f8e74b23227ecff6d5223",
+    "semantic_hash": "9a6e866bf75f8e74b23227ecff6d5223"
+  },
+  "data/services.json": {
+    "mtime": 1795318640.875659,
+    "seen": 1796886216.0588224,
+    "ast_hash": "dbc5b59dd489cbbf14bc0b8ef63ef415",
+    "semantic_hash": "dbc5b59dd489cbbf14bc0b8ef63ef415"
+  },
+  "data/tourism.json": {
+    "mtime": 1796528203.2078567,
+    "seen": 1796886216.0588253,
+    "ast_hash": "43e03aec2b6151c8e055a789289cd448",
+    "semantic_hash": "43e03aec2b6151c8e055a789289cd448"
+  },
+  "package.json": {
+    "mtime": 1792595943.5539658,
+    "seen": 1796886216.058828,
+    "ast_hash": "2eef7f288a69eed74c2e2fe86b97a106",
+    "semantic_hash": "2eef7f288a69eed74c2e2fe86b97a106"
+  },
+  "playwright.config.js": {
+    "mtime": 1792595192.0148697,
+    "seen": 1796886216.0588303,
+    "ast_hash": "47a344a625ba6330e8e53e2dc0f0da20",
+    "semantic_hash": "47a344a625ba6330e8e53e2dc0f0da20"
+  },
+  "react-app/next-env.d.ts": {
+    "mtime": 1792595192.052973,
+    "seen": 1796886216.0588326,
+    "ast_hash": "90426577ad8f38459f3e566411c85589",
+    "semantic_hash": "90426577ad8f38459f3e566411c85589"
+  },
+  "react-app/next.config.js": {
+    "mtime": 1792597260.5246012,
+    "seen": 1796886216.0588353,
+    "ast_hash": "fa4b115689c72276328bb9c9aab73063",
+    "semantic_hash": "fa4b115689c72276328bb9c9aab73063"
+  },
+  "react-app/package.json": {
+    "mtime": 1792595955.1439364,
+    "seen": 1796886216.0588374,
+    "ast_hash": "3287c4283511040414933c5f19b68813",
+    "semantic_hash": "3287c4283511040414933c5f19b68813"
+  },
+  "react-app/public/assets/animation/ramonloganjr-booking.json": {
+    "mtime": 1792595192.125221,
+    "seen": 1796886216.0588403,
+    "ast_hash": "ee8b2ada4b8f296d63c5ce845f6f94c2",
+    "semantic_hash": "ee8b2ada4b8f296d63c5ce845f6f94c2"
+  },
+  "react-app/public/assets/animation/ramonloganjr-exam.json": {
+    "mtime": 1792595192.1317306,
+    "seen": 1796886216.0588427,
+    "ast_hash": "2ec858743a620fd3fc0264881b01356f",
+    "semantic_hash": "2ec858743a620fd3fc0264881b01356f"
+  },
+  "react-app/public/assets/css/accessibility.css": {
+    "mtime": 1792595192.1357858,
+    "seen": 1796886216.058845,
+    "ast_hash": "89dc69b1f3959867c58f0de53312807e",
+    "semantic_hash": "89dc69b1f3959867c58f0de53312807e"
+  },
+  "react-app/public/assets/css/footer.css": {
+    "mtime": 1792595192.1393013,
+    "seen": 1796886216.0588477,
+    "ast_hash": "fc25e5c7fe5b07b8a7250500da217809",
+    "semantic_hash": "fc25e5c7fe5b07b8a7250500da217809"
+  },
+  "react-app/public/assets/css/responsive.css": {
+    "mtime": 1792595192.142848,
+    "seen": 1796886216.05885,
+    "ast_hash": "2bc9037729861c5f5883d37ec2ac2327",
+    "semantic_hash": "2bc9037729861c5f5883d37ec2ac2327"
+  },
+  "react-app/public/assets/css/style.css": {
+    "mtime": 1792595192.149871,
+    "seen": 1796886216.0588527,
+    "ast_hash": "1c446b0e87588b54d786fda70fb10600",
+    "semantic_hash": "1c446b0e87588b54d786fda70fb10600"
+  },
+  "react-app/public/sw.js": {
+    "mtime": 1792597260.5297155,
+    "seen": 1796886216.0588555,
+    "ast_hash": "8c47e68c0cc61bff91a8dcca50d8febb",
+    "semantic_hash": "8c47e68c0cc61bff91a8dcca50d8febb"
+  },
+  "react-app/public/version.json": {
+    "mtime": 1792595192.189297,
+    "seen": 1796886216.0588577,
+    "ast_hash": "0198be1139e4bce8e3c31b3fe5b6f797",
+    "semantic_hash": "0198be1139e4bce8e3c31b3fe5b6f797"
+  },
+  "react-app/src/app/layout.tsx": {
+    "mtime": 1792597260.5703194,
+    "seen": 1796886216.05886,
+    "ast_hash": "dc9ffe5f030e4898d72095eceef55aee",
+    "semantic_hash": "dc9ffe5f030e4898d72095eceef55aee"
+  },
+  "react-app/src/app/page.tsx": {
+    "mtime": 1792597260.5728512,
+    "seen": 1796886216.0588627,
+    "ast_hash": "08047e97d7119983eb46662cb6dd416f",
+    "semantic_hash": "08047e97d7119983eb46662cb6dd416f"
+  },
+  "react-app/src/app/services/health/page.tsx": {
+    "mtime": 1792595192.2042203,
+    "seen": 1796886216.0588653,
+    "ast_hash": "018b7117bc49012a2fe817db222631a1",
+    "semantic_hash": "018b7117bc49012a2fe817db222631a1"
+  },
+  "react-app/src/components/PWAManager.tsx": {
+    "mtime": 1792597260.5748518,
+    "seen": 1796886216.0588682,
+    "ast_hash": "f305937ef162c6a7ddb5955d3eed17ff",
+    "semantic_hash": "f305937ef162c6a7ddb5955d3eed17ff"
+  },
+  "react-app/src/components/SearchAutocomplete.tsx": {
+    "mtime": 1792595192.210216,
+    "seen": 1796886216.0588708,
+    "ast_hash": "aaecebdf436a1eb831d625da10cf99fe",
+    "semantic_hash": "aaecebdf436a1eb831d625da10cf99fe"
+  },
+  "react-app/src/components/layout/Footer.tsx": {
+    "mtime": 1792597260.576862,
+    "seen": 1796886216.0588732,
+    "ast_hash": "4db8ca5140541e6467ddaaef72a9d71b",
+    "semantic_hash": "4db8ca5140541e6467ddaaef72a9d71b"
+  },
+  "react-app/src/components/layout/Header.tsx": {
+    "mtime": 1792597260.579379,
+    "seen": 1796886216.0588756,
+    "ast_hash": "845fb5cb27b81ec700c4b57e6ad7e8d8",
+    "semantic_hash": "845fb5cb27b81ec700c4b57e6ad7e8d8"
+  },
+  "react-app/src/components/layout/HotlineBar.tsx": {
+    "mtime": 1792595192.219776,
+    "seen": 1796886216.0588784,
+    "ast_hash": "2d46025cd2a50fe1b9f98d0c40bbd2f2",
+    "semantic_hash": "2d46025cd2a50fe1b9f98d0c40bbd2f2"
+  },
+  "react-app/src/components/layout/InfoBar.tsx": {
+    "mtime": 1792597260.5820754,
+    "seen": 1796886216.0588813,
+    "ast_hash": "987bc2e2ca4e9c880a0d9e1dc3dae67c",
+    "semantic_hash": "987bc2e2ca4e9c880a0d9e1dc3dae67c"
+  },
+  "react-app/src/contexts/LanguageContext.tsx": {
+    "mtime": 1792597260.5890944,
+    "seen": 1796886216.058884,
+    "ast_hash": "6065d04b1ded8ec2bc38f10ae3c626ab",
+    "semantic_hash": "6065d04b1ded8ec2bc38f10ae3c626ab"
+  },
+  "react-app/src/dotlottie.d.ts": {
+    "mtime": 1792595192.2298577,
+    "seen": 1796886216.058887,
+    "ast_hash": "0cf691e19843e74db266093314f18a61",
+    "semantic_hash": "0cf691e19843e74db266093314f18a61"
+  },
+  "react-app/tsconfig.json": {
+    "mtime": 1792595192.2318592,
+    "seen": 1796886216.0588896,
+    "ast_hash": "0f30e8b7b30167c189aab9359ce09271",
+    "semantic_hash": "0f30e8b7b30167c189aab9359ce09271"
+  },
+  "react-app/vercel.json": {
+    "mtime": 1796820630.1758902,
+    "seen": 1796886216.058892,
+    "ast_hash": "762fe8310ccb036748f199a59bad4e0a",
+    "semantic_hash": "762fe8310ccb036748f199a59bad4e0a"
+  },
+  "scripts/add-missing-keys.py": {
+    "mtime": 1792595192.2375329,
+    "seen": 1796886216.0588946,
+    "ast_hash": "18e9d4583fc1c32f70c1d7d6d24380b4",
+    "semantic_hash": "18e9d4583fc1c32f70c1d7d6d24380b4"
+  },
+  "scripts/add-quiz-keys.py": {
+    "mtime": 1792595192.239533,
+    "seen": 1796886216.0588968,
+    "ast_hash": "6010f7517345088da47fdbba6e2c9569",
+    "semantic_hash": "6010f7517345088da47fdbba6e2c9569"
+  },
+  "scripts/bump-version.js": {
+    "mtime": 1792597260.5911796,
+    "seen": 1796886216.0588994,
+    "ast_hash": "82686876be4cb44b82c85c7d4a2c97ca",
+    "semantic_hash": "82686876be4cb44b82c85c7d4a2c97ca"
+  },
+  "scripts/copy-dist.js": {
+    "mtime": 1792595192.245073,
+    "seen": 1796886216.0589023,
+    "ast_hash": "1086b2615a7b5b82692e4bb7092fdcc3",
+    "semantic_hash": "1086b2615a7b5b82692e4bb7092fdcc3"
+  },
+  "scripts/fix-footer-quiz-copyright.py": {
+    "mtime": 1792595192.2480757,
+    "seen": 1796886216.058905,
+    "ast_hash": "968b06e1279bd4c0fa39d9a5981fcb4f",
+    "semantic_hash": "968b06e1279bd4c0fa39d9a5981fcb4f"
+  },
+  "scripts/generate_rosales_logo.js": {
+    "mtime": 1795270427.8921466,
+    "seen": 1796886216.058907,
+    "ast_hash": "82b41c050a98d30ed13c598f35e45bd5",
+    "semantic_hash": "82b41c050a98d30ed13c598f35e45bd5"
+  },
+  "scripts/i18n-upgrade.py": {
+    "mtime": 1792595192.251601,
+    "seen": 1796886216.0589097,
+    "ast_hash": "e78ec5bcbcaa8f323a7c324e61562e02",
+    "semantic_hash": "e78ec5bcbcaa8f323a7c324e61562e02"
+  },
+  "scripts/migrate_to_rosales.py": {
+    "mtime": 1792597244.2795198,
+    "seen": 1796886216.0589123,
+    "ast_hash": "9f6e5c4a2c87e17be134724f1bcd1a8b",
+    "semantic_hash": "9f6e5c4a2c87e17be134724f1bcd1a8b"
+  },
+  "scripts/package-cpanel.sh": {
+    "mtime": 1792597260.5931985,
+    "seen": 1796886216.058915,
+    "ast_hash": "b0d3343f90c71668a4604f1106b4b9a0",
+    "semantic_hash": "b0d3343f90c71668a4604f1106b4b9a0"
+  },
+  "scripts/sync-facebook.js": {
+    "mtime": 1792597260.5961754,
+    "seen": 1796886216.0589173,
+    "ast_hash": "5064195933b80e562f1e0408605643d4",
+    "semantic_hash": "5064195933b80e562f1e0408605643d4"
+  },
+  "scripts/sync-rosales-news.js": {
+    "mtime": 1796457447.2875571,
+    "seen": 1796886216.0589197,
+    "ast_hash": "eb981187cfd5375799356a478dab2b65",
+    "semantic_hash": "eb981187cfd5375799356a478dab2b65"
+  },
+  "scripts/sync-seo-domain.js": {
+    "mtime": 1796472609.4063663,
+    "seen": 1796886216.058922,
+    "ast_hash": "4b4d25db86e2bc1a9c18d4d807dcff75",
+    "semantic_hash": "4b4d25db86e2bc1a9c18d4d807dcff75"
+  },
+  "scripts/test-popup-headed.mjs": {
+    "mtime": 1792595192.2601478,
+    "seen": 1796886216.058925,
+    "ast_hash": "fe31542cc82259a7ee868d5fe4279260",
+    "semantic_hash": "fe31542cc82259a7ee868d5fe4279260"
+  },
+  "scripts/test-popup.mjs": {
+    "mtime": 1792595192.2632775,
+    "seen": 1796886216.0589273,
+    "ast_hash": "780c4cde710240e9d5c5585f868a0b4e",
+    "semantic_hash": "780c4cde710240e9d5c5585f868a0b4e"
+  },
+  "scripts/translate-pass2.py": {
+    "mtime": 1792595192.2688248,
+    "seen": 1796886216.0589297,
+    "ast_hash": "7bd72bf5107d10752d61d23ce4fa25e6",
+    "semantic_hash": "7bd72bf5107d10752d61d23ce4fa25e6"
+  },
+  "scripts/translate-pass3.py": {
+    "mtime": 1792595192.273871,
+    "seen": 1796886216.0589323,
+    "ast_hash": "a82deda3be852eebf6e7c28c1b59a56c",
+    "semantic_hash": "a82deda3be852eebf6e7c28c1b59a56c"
+  },
+  "scripts/translate-pass3b.py": {
+    "mtime": 1792595192.278429,
+    "seen": 1796886216.0589347,
+    "ast_hash": "f3147ed734cc39a588fa424a60f1c2f2",
+    "semantic_hash": "f3147ed734cc39a588fa424a60f1c2f2"
+  },
+  "scripts/translate-pass3c.py": {
+    "mtime": 1792595192.285183,
+    "seen": 1796886216.058937,
+    "ast_hash": "91b13d899449a539d88dedd114c6375e",
+    "semantic_hash": "91b13d899449a539d88dedd114c6375e"
+  },
+  "scripts/translate-pass3d.py": {
+    "mtime": 1792595192.2902055,
+    "seen": 1796886216.0589395,
+    "ast_hash": "c50372787323f225994ace861adf3bcd",
+    "semantic_hash": "c50372787323f225994ace861adf3bcd"
+  },
+  "scripts/translate-remaining.py": {
+    "mtime": 1792595192.294254,
+    "seen": 1796886216.0589418,
+    "ast_hash": "ebb80ad57a3eb9092485072660f3caaa",
+    "semantic_hash": "ebb80ad57a3eb9092485072660f3caaa"
+  },
+  "scripts/vercel-build.js": {
+    "mtime": 1796457943.7312648,
+    "seen": 1796886216.0589447,
+    "ast_hash": "0c3c72dbf45c0b39de991c4bcc5befee",
+    "semantic_hash": "0c3c72dbf45c0b39de991c4bcc5befee"
+  },
+  "scripts/verify-pr-gate.js": {
+    "mtime": 1796283508.8229623,
+    "seen": 1796886216.058947,
+    "ast_hash": "87dd4190028cf9ca6c89d80d95f477ce",
+    "semantic_hash": "87dd4190028cf9ca6c89d80d95f477ce"
+  },
+  "scripts/version.sh": {
+    "mtime": 1792597260.59717,
+    "seen": 1796886216.0589495,
+    "ast_hash": "75fcf0bbd52377ef9c5068961df4195d",
+    "semantic_hash": "75fcf0bbd52377ef9c5068961df4195d"
+  },
+  "serve.py": {
+    "mtime": 1792595192.3023627,
+    "seen": 1796886216.0589519,
+    "ast_hash": "4fb78c054a678a6aba20cc8f2329fabd",
+    "semantic_hash": "4fb78c054a678a6aba20cc8f2329fabd"
+  },
+  "sw.js": {
+    "mtime": 1796822550.371322,
+    "seen": 1796886216.0589547,
+    "ast_hash": "6d09f296e58bb49ee71337611e2513da",
+    "semantic_hash": "6d09f296e58bb49ee71337611e2513da"
+  },
+  "tests/helpers/volunteer-modal.js": {
+    "mtime": 1792595192.5236118,
+    "seen": 1796886216.0589573,
+    "ast_hash": "345be15e0222b20c87f3a7647ece126e",
+    "semantic_hash": "345be15e0222b20c87f3a7647ece126e"
+  },
+  "tests/volunteer-modal.a11y.spec.js": {
+    "mtime": 1792595192.5337994,
+    "seen": 1796886216.0589597,
+    "ast_hash": "420bc20e4ffc37a6676856480dbde7c8",
+    "semantic_hash": "420bc20e4ffc37a6676856480dbde7c8"
+  },
+  "tests/volunteer-modal.behavior.spec.js": {
+    "mtime": 1792597260.7335863,
+    "seen": 1796886216.058962,
+    "ast_hash": "8ffea0d82fe99722f6605e1a03a061f8",
+    "semantic_hash": "8ffea0d82fe99722f6605e1a03a061f8"
+  },
+  "tests/volunteer-modal.performance.spec.js": {
+    "mtime": 1792595192.5501847,
+    "seen": 1796886216.0589647,
+    "ast_hash": "27cd53cb483d76328a98ae6d614d2c96",
+    "semantic_hash": "27cd53cb483d76328a98ae6d614d2c96"
+  },
+  "tests/volunteer-modal.responsive.spec.js": {
+    "mtime": 1792595192.5569253,
+    "seen": 1796886216.0589674,
+    "ast_hash": "f1094f17d56156ae23e859d567db1c14",
+    "semantic_hash": "f1094f17d56156ae23e859d567db1c14"
+  },
+  "vercel.json": {
+    "mtime": 1796820693.7970912,
+    "seen": 1796886216.0589702,
+    "ast_hash": "c4e4ebc184fe5e83d25a8a198926c7cc",
+    "semantic_hash": "c4e4ebc184fe5e83d25a8a198926c7cc"
+  },
+  "version.json": {
+    "mtime": 1792595192.5655024,
+    "seen": 1796886216.0589726,
+    "ast_hash": "0198be1139e4bce8e3c31b3fe5b6f797",
+    "semantic_hash": "0198be1139e4bce8e3c31b3fe5b6f797"
+  },
+  ".agents/skills/civic-ui-ux/SKILL.md": {
+    "mtime": 1795273797.2652738,
+    "seen": 1796886216.0589752,
+    "ast_hash": "98be038a9bc78602b9425bc322d680df",
+    "semantic_hash": "98be038a9bc78602b9425bc322d680df"
+  },
+  ".github/pull_request_template.md": {
+    "mtime": 1796283507.3901532,
+    "seen": 1796886216.058978,
+    "ast_hash": "895094849adf059bae0384ea685942f1",
+    "semantic_hash": "895094849adf059bae0384ea685942f1"
+  },
+  "403.html": {
+    "mtime": 1796804558.228658,
+    "seen": 1796886216.058981,
+    "ast_hash": "173753bed3c25b14ac3a2be763bd72ce",
+    "semantic_hash": "173753bed3c25b14ac3a2be763bd72ce"
+  },
+  "404.html": {
+    "mtime": 1796804558.2299395,
+    "seen": 1796886216.0589833,
+    "ast_hash": "95309f5405b89ec53f744b0fb3f53d0f",
+    "semantic_hash": "95309f5405b89ec53f744b0fb3f53d0f"
+  },
+  "500.html": {
+    "mtime": 1796804558.2304473,
+    "seen": 1796886216.058986,
+    "ast_hash": "6a047a4bbd4bbe4d5041d0cf1dbff59d",
+    "semantic_hash": "6a047a4bbd4bbe4d5041d0cf1dbff59d"
+  },
+  "AGENTS.md": {
+    "mtime": 1795278964.3242946,
+    "seen": 1796886216.0589888,
+    "ast_hash": "a95d944c85c12523117175081b91c861",
+    "semantic_hash": "a95d944c85c12523117175081b91c861"
+  },
+  "CHANGELOG.md": {
+    "mtime": 1796822212.4073281,
+    "seen": 1796886216.0589914,
+    "ast_hash": "a96d52856a162643b38fca08f27a72a2",
+    "semantic_hash": "a96d52856a162643b38fca08f27a72a2"
+  },
+  "CODE_OF_CONDUCT.md": {
+    "mtime": 1792595921.617951,
+    "seen": 1796886216.0589938,
+    "ast_hash": "824709480958afca3318097ed2ffd5f9",
+    "semantic_hash": "824709480958afca3318097ed2ffd5f9"
+  },
+  "CONTRIBUTING.md": {
+    "mtime": 1792595935.7359726,
+    "seen": 1796886216.0589967,
+    "ast_hash": "b02f12c079189568d7107c52bc73dbfc",
+    "semantic_hash": "b02f12c079189568d7107c52bc73dbfc"
+  },
+  "MIGRATION.md": {
+    "mtime": 1792597260.3102832,
+    "seen": 1796886216.0589995,
+    "ast_hash": "c3cb8e2d47b74d56b408566c224138cd",
+    "semantic_hash": "c3cb8e2d47b74d56b408566c224138cd"
+  },
+  "PORTFOLIO_AND_LINKEDIN_SUMMARY.md": {
+    "mtime": 1795446940.1208959,
+    "seen": 1796886216.0590026,
+    "ast_hash": "0ad0bdce62acf7e8dc440ef792b3c3a7",
+    "semantic_hash": "0ad0bdce62acf7e8dc440ef792b3c3a7"
+  },
+  "README.md": {
+    "mtime": 1792597260.322787,
+    "seen": 1796886216.0590053,
+    "ast_hash": "7b932cd1806b7ae98efb804de657057c",
+    "semantic_hash": "7b932cd1806b7ae98efb804de657057c"
+  },
+  "SECURITY.md": {
+    "mtime": 1792595912.8836453,
+    "seen": 1796886216.0590084,
+    "ast_hash": "cdc8235de0ccc70f1041826de5c9f16e",
+    "semantic_hash": "cdc8235de0ccc70f1041826de5c9f16e"
+  },
+  "about/index.html": {
+    "mtime": 1796804558.231699,
+    "seen": 1796886216.0590112,
+    "ast_hash": "4460b75183b753ac8fa8f07464ad21dd",
+    "semantic_hash": "4460b75183b753ac8fa8f07464ad21dd"
+  },
+  "accessibility/index.html": {
+    "mtime": 1796804570.5815468,
+    "seen": 1796886216.0590138,
+    "ast_hash": "b94fb9fdb44b056816c1c40f4e7279d3",
+    "semantic_hash": "b94fb9fdb44b056816c1c40f4e7279d3"
+  },
+  "admin/news-editor.html": {
+    "mtime": 1796804570.7077122,
+    "seen": 1796886216.0590165,
+    "ast_hash": "01b453dfaede0f061888ab7b1aae79da",
+    "semantic_hash": "01b453dfaede0f061888ab7b1aae79da"
+  },
+  "b7e4c9a2d1f84e6390c5a1b2d3e4f5a6.txt": {
+    "mtime": 1795940222.8354373,
+    "seen": 1796886216.059019,
+    "ast_hash": "082110a524d05ff21c8f382ad11e842f",
+    "semantic_hash": "082110a524d05ff21c8f382ad11e842f"
+  },
+  "budget/index.html": {
+    "mtime": 1796804570.7321954,
+    "seen": 1796886216.0590272,
+    "ast_hash": "ca89ee9a2f8d6784ab627a49eb5c55f7",
+    "semantic_hash": "ca89ee9a2f8d6784ab627a49eb5c55f7"
+  },
+  "contact/index.html": {
+    "mtime": 1796804570.8287368,
+    "seen": 1796886216.0590303,
+    "ast_hash": "8e4a8ab402409026f7d2372c02ba933b",
+    "semantic_hash": "8e4a8ab402409026f7d2372c02ba933b"
+  },
+  "docs/facebook-sync.md": {
+    "mtime": 1792597260.499214,
+    "seen": 1796886216.059033,
+    "ast_hash": "9ff030b5bec5bde1dd03f9cfec751e87",
+    "semantic_hash": "9ff030b5bec5bde1dd03f9cfec751e87"
+  },
+  "docs/migration/ANNOUNCEMENT.md": {
+    "mtime": 1792597260.5008936,
+    "seen": 1796886216.0590353,
+    "ast_hash": "1e1eeafbd03f4dfc244e6bc94218213c",
+    "semantic_hash": "1e1eeafbd03f4dfc244e6bc94218213c"
+  },
+  "docs/migration/RELEASE_NOTES.md": {
+    "mtime": 1792597260.501993,
+    "seen": 1796886216.0590382,
+    "ast_hash": "69079e4659cadd13095338ab64cb69b1",
+    "semantic_hash": "69079e4659cadd13095338ab64cb69b1"
+  },
+  "docs/news-curation.md": {
+    "mtime": 1792595191.8902972,
+    "seen": 1796886216.0590408,
+    "ast_hash": "d99c065af2de92b7e461b557c2d8ad4b",
+    "semantic_hash": "d99c065af2de92b7e461b557c2d8ad4b"
+  },
+  "docs/rollout/MUNICIPALITY_ROLLOUT_LOG.md": {
+    "mtime": 1796804526.3660119,
+    "seen": 1796886216.0590432,
+    "ast_hash": "7d991a75ea5d4fc99bc9b4695bc90bae",
+    "semantic_hash": "7d991a75ea5d4fc99bc9b4695bc90bae"
+  },
+  "docs/rollout/MUNICIPALITY_ROLLOUT_LOG_V2.md": {
+    "mtime": 1796822212.595409,
+    "seen": 1796886216.059046,
+    "ast_hash": "a28d1bad4804e1136c6c2f0bc701f920",
+    "semantic_hash": "a28d1bad4804e1136c6c2f0bc701f920"
+  },
+  "docs/rollout/ROLLOUT_STRATEGY.md": {
+    "mtime": 1792597260.5025413,
+    "seen": 1796886216.0590487,
+    "ast_hash": "4a5da1d4afcbab41de1e6e6791720e86",
+    "semantic_hash": "4a5da1d4afcbab41de1e6e6791720e86"
+  },
+  "docs/rollout/TEAM_SYNC.md": {
+    "mtime": 1792597260.5036447,
+    "seen": 1796886216.059051,
+    "ast_hash": "85b8ef90d7594680d5497b4778039b2b",
+    "semantic_hash": "85b8ef90d7594680d5497b4778039b2b"
+  },
+  "faq/index.html": {
+    "mtime": 1796804570.9549427,
+    "seen": 1796886216.059054,
+    "ast_hash": "6bc04df0296d5d7d8ef0768962b1f0e4",
+    "semantic_hash": "6bc04df0296d5d7d8ef0768962b1f0e4"
+  },
+  "government/index.html": {
+    "mtime": 1796820550.9598951,
+    "seen": 1796886216.059057,
+    "ast_hash": "9e20c67e53275675a97bbee4f773cdd3",
+    "semantic_hash": "9e20c67e53275675a97bbee4f773cdd3"
+  },
+  "government/officials.html": {
+    "mtime": 1796804571.125598,
+    "seen": 1796886216.0590596,
+    "ast_hash": "acf56ce510f707ef7e254f44bf80b993",
+    "semantic_hash": "acf56ce510f707ef7e254f44bf80b993"
+  },
+  "index.html": {
+    "mtime": 1796821922.7420957,
+    "seen": 1796886216.059062,
+    "ast_hash": "d151d2993dc8c527f57d8f65c65b54f1",
+    "semantic_hash": "d151d2993dc8c527f57d8f65c65b54f1"
+  },
+  "legislative/index.html": {
+    "mtime": 1796820550.9648204,
+    "seen": 1796886216.0590644,
+    "ast_hash": "3534ee7d5af86730cfcbdae3281e4662",
+    "semantic_hash": "3534ee7d5af86730cfcbdae3281e4662"
+  },
+  "legislative/ordinance-framework.html": {
+    "mtime": 1796804571.4584157,
+    "seen": 1796886216.0590665,
+    "ast_hash": "5c7c13766c579c77f0c1966e93f9066a",
+    "semantic_hash": "5c7c13766c579c77f0c1966e93f9066a"
+  },
+  "legislative/resolution-framework.html": {
+    "mtime": 1796804571.5137453,
+    "seen": 1796886216.0590692,
+    "ast_hash": "a66b2e24799a8a42dceb93910275f0ec",
+    "semantic_hash": "a66b2e24799a8a42dceb93910275f0ec"
+  },
+  "news/index.html": {
+    "mtime": 1796804571.6313999,
+    "seen": 1796886216.059072,
+    "ast_hash": "1e0efeb21995c6a6bf940da187dc1b57",
+    "semantic_hash": "1e0efeb21995c6a6bf940da187dc1b57"
+  },
+  "offline.html": {
+    "mtime": 1796820550.9668198,
+    "seen": 1796886216.0590744,
+    "ast_hash": "404bdceb045f3538b3a29a2826089685",
+    "semantic_hash": "404bdceb045f3538b3a29a2826089685"
+  },
+  "privacy/index.html": {
+    "mtime": 1796804571.7350605,
+    "seen": 1796886216.059077,
+    "ast_hash": "c9bf25bb7942594347b73ee51df4fbb0",
+    "semantic_hash": "c9bf25bb7942594347b73ee51df4fbb0"
+  },
+  "quiz/index.html": {
+    "mtime": 1796804571.792862,
+    "seen": 1796886216.0590794,
+    "ast_hash": "b8b5662c5ce2447cba6b5e4cc9439a7a",
+    "semantic_hash": "b8b5662c5ce2447cba6b5e4cc9439a7a"
+  },
+  "robots.txt": {
+    "mtime": 1796804574.8549545,
+    "seen": 1796886216.059082,
+    "ast_hash": "0b41074b68b1ae9569313400041a88be",
+    "semantic_hash": "0b41074b68b1ae9569313400041a88be"
+  },
+  "service-details/birth-certificate.html": {
+    "mtime": 1796820693.1105125,
+    "seen": 1796886216.0590842,
+    "ast_hash": "036ae3ab55ec1fd5bf566bd5697af0fc",
+    "semantic_hash": "036ae3ab55ec1fd5bf566bd5697af0fc"
+  },
+  "service-details/business-permits-licensing.html": {
+    "mtime": 1796820550.9773307,
+    "seen": 1796886216.0590866,
+    "ast_hash": "9e744e7cbe4dc053baa6426cabfa5b67",
+    "semantic_hash": "9e744e7cbe4dc053baa6426cabfa5b67"
+  },
+  "service-details/civil-registrar.html": {
+    "mtime": 1796804571.9891126,
+    "seen": 1796886216.059089,
+    "ast_hash": "66c820953ff5d56f8b1a86b53380479f",
+    "semantic_hash": "66c820953ff5d56f8b1a86b53380479f"
+  },
+  "service-details/death-certificate.html": {
+    "mtime": 1796820693.2950933,
+    "seen": 1796886216.0590916,
+    "ast_hash": "61154c21b9df4f18c0c2c82d3fffd41f",
+    "semantic_hash": "61154c21b9df4f18c0c2c82d3fffd41f"
+  },
+  "service-details/general-services.html": {
+    "mtime": 1796804572.111897,
+    "seen": 1796886216.059094,
+    "ast_hash": "1a69d20028ac802499759055dfdcc940",
+    "semantic_hash": "1a69d20028ac802499759055dfdcc940"
+  },
+  "service-details/human-resource-management.html": {
+    "mtime": 1796820550.9818492,
+    "seen": 1796886216.0590966,
+    "ast_hash": "2e03f796d1c957c59b5b776ea0ed50ec",
+    "semantic_hash": "2e03f796d1c957c59b5b776ea0ed50ec"
+  },
+  "service-details/marriage-certificate.html": {
+    "mtime": 1796820693.4451554,
+    "seen": 1796886216.0590997,
+    "ast_hash": "9c8e1acf263bedbca19fc97263db699f",
+    "semantic_hash": "9c8e1acf263bedbca19fc97263db699f"
+  },
+  "service-details/mswdo-services.html": {
+    "mtime": 1796820550.9838593,
+    "seen": 1796886216.0591028,
+    "ast_hash": "9c3fc6e7a8f05cd13c671200a962a529",
+    "semantic_hash": "9c3fc6e7a8f05cd13c671200a962a529"
+  },
+  "service-details/mswdo.html": {
+    "mtime": 1796804572.378374,
+    "seen": 1796886216.0591054,
+    "ast_hash": "6ad5040107d45f0441dfc4cb599c52b2",
+    "semantic_hash": "6ad5040107d45f0441dfc4cb599c52b2"
+  },
+  "service-details/municipal-accounting.html": {
+    "mtime": 1796820550.9858594,
+    "seen": 1796886216.0591078,
+    "ast_hash": "ff5498ecba7483b1400bb7fdec3f9ec4",
+    "semantic_hash": "ff5498ecba7483b1400bb7fdec3f9ec4"
+  },
+  "service-details/municipal-agriculture.html": {
+    "mtime": 1796820550.9873695,
+    "seen": 1796886216.0591106,
+    "ast_hash": "c521078e9b647b7106675812a8bf6e7a",
+    "semantic_hash": "c521078e9b647b7106675812a8bf6e7a"
+  },
+  "service-details/municipal-assessor.html": {
+    "mtime": 1796820550.9894311,
+    "seen": 1796886216.0591133,
+    "ast_hash": "2fde01dec3fdd27d3fccbed990c78927",
+    "semantic_hash": "2fde01dec3fdd27d3fccbed990c78927"
+  },
+  "service-details/municipal-budget.html": {
+    "mtime": 1796820550.9904425,
+    "seen": 1796886216.059116,
+    "ast_hash": "eaa04262dda373e75b524e4f6d395f70",
+    "semantic_hash": "eaa04262dda373e75b524e4f6d395f70"
+  },
+  "service-details/municipal-civil-registrar.html": {
+    "mtime": 1796820550.9919524,
+    "seen": 1796886216.0591183,
+    "ast_hash": "594813cc08433940a6968d723f297874",
+    "semantic_hash": "594813cc08433940a6968d723f297874"
+  },
+  "service-details/municipal-engineering.html": {
+    "mtime": 1796804572.8410635,
+    "seen": 1796886216.059121,
+    "ast_hash": "4d0295a96c188fd4943537cc3eebd978",
+    "semantic_hash": "4d0295a96c188fd4943537cc3eebd978"
+  },
+  "service-details/municipal-general-services.html": {
+    "mtime": 1796820550.9939637,
+    "seen": 1796886216.0591233,
+    "ast_hash": "fc6f010b486cb8fbe151e3df9c17f199",
+    "semantic_hash": "fc6f010b486cb8fbe151e3df9c17f199"
+  },
+  "service-details/municipal-planning.html": {
+    "mtime": 1796804573.0237823,
+    "seen": 1796886216.0591254,
+    "ast_hash": "40ee05500c3d53116d18e38bae6da13a",
+    "semantic_hash": "40ee05500c3d53116d18e38bae6da13a"
+  },
+  "service-details/municipal-treasurer.html": {
+    "mtime": 1796804573.1177294,
+    "seen": 1796886216.0591278,
+    "ast_hash": "51c2b3a0ef0378f1137783af434e9dfb",
+    "semantic_hash": "51c2b3a0ef0378f1137783af434e9dfb"
+  },
+  "service-details/property-declaration.html": {
+    "mtime": 1796804573.181904,
+    "seen": 1796886216.0591302,
+    "ast_hash": "37acdf8128e685f3acdd5c8607de0150",
+    "semantic_hash": "37acdf8128e685f3acdd5c8607de0150"
+  },
+  "service-details/seedo-public-market.html": {
+    "mtime": 1796820550.9959655,
+    "seen": 1796886216.0591326,
+    "ast_hash": "2adc0c12fd446eb9f4f659519f3dbacd",
+    "semantic_hash": "2adc0c12fd446eb9f4f659519f3dbacd"
+  },
+  "service-details/seedo-slaughterhouse.html": {
+    "mtime": 1796820550.996963,
+    "seen": 1796886216.0591354,
+    "ast_hash": "dd7f27327de711ae7e8bac10262dd34f",
+    "semantic_hash": "dd7f27327de711ae7e8bac10262dd34f"
+  },
+  "service-details/tricycle-franchising.html": {
+    "mtime": 1796820550.9989622,
+    "seen": 1796886216.059138,
+    "ast_hash": "70a18dc3e24ebdea8e9129bc4b7591c8",
+    "semantic_hash": "70a18dc3e24ebdea8e9129bc4b7591c8"
+  },
+  "services/agriculture.html": {
+    "mtime": 1796804573.465324,
+    "seen": 1796886216.0591404,
+    "ast_hash": "315dd94e9e47d22da0c958c0ca2a0758",
+    "semantic_hash": "315dd94e9e47d22da0c958c0ca2a0758"
+  },
+  "services/benefits-guide.html": {
+    "mtime": 1796804573.5435212,
+    "seen": 1796886216.0591426,
+    "ast_hash": "eb1f97b5615af1208510a4d666db4b7c",
+    "semantic_hash": "eb1f97b5615af1208510a4d666db4b7c"
+  },
+  "services/business-tax-estimator.html": {
+    "mtime": 1796804573.6007278,
+    "seen": 1796886216.059145,
+    "ast_hash": "46e631e108189f7789dced4eb126699f",
+    "semantic_hash": "46e631e108189f7789dced4eb126699f"
+  },
+  "services/business.html": {
+    "mtime": 1796804573.6612854,
+    "seen": 1796886216.0591471,
+    "ast_hash": "cca9fc839912f17b5fa6319257baccb0",
+    "semantic_hash": "cca9fc839912f17b5fa6319257baccb0"
+  },
+  "services/certificates.html": {
+    "mtime": 1796804573.7300537,
+    "seen": 1796886216.0591495,
+    "ast_hash": "567c1e001df82d2c0f6cbd119592f6e1",
+    "semantic_hash": "567c1e001df82d2c0f6cbd119592f6e1"
+  },
+  "services/education.html": {
+    "mtime": 1796804573.798591,
+    "seen": 1796886216.0591516,
+    "ast_hash": "0bd581f8e336159712364913a5c1f604",
+    "semantic_hash": "0bd581f8e336159712364913a5c1f604"
+  },
+  "services/emergency-guide.html": {
+    "mtime": 1796804573.8580315,
+    "seen": 1796886216.059154,
+    "ast_hash": "b1416d73fd000ab20986d0704843636a",
+    "semantic_hash": "b1416d73fd000ab20986d0704843636a"
+  },
+  "services/environment.html": {
+    "mtime": 1796804573.9210668,
+    "seen": 1796886216.0591562,
+    "ast_hash": "06e69a8f8b907e79d49b178c7e9c3c9e",
+    "semantic_hash": "06e69a8f8b907e79d49b178c7e9c3c9e"
+  },
+  "services/forms.html": {
+    "mtime": 1796804573.9840884,
+    "seen": 1796886216.0591586,
+    "ast_hash": "6e3efc5b30f979bf059908eab54d2391",
+    "semantic_hash": "6e3efc5b30f979bf059908eab54d2391"
+  },
+  "services/health.html": {
+    "mtime": 1796804574.0493581,
+    "seen": 1796886216.059161,
+    "ast_hash": "eb1c053bec1df9a3b33877a66070150f",
+    "semantic_hash": "eb1c053bec1df9a3b33877a66070150f"
+  },
+  "services/index.html": {
+    "mtime": 1796804574.1183033,
+    "seen": 1796886216.0591629,
+    "ast_hash": "b01b2f6c596a1248b882524db2b06b01",
+    "semantic_hash": "b01b2f6c596a1248b882524db2b06b01"
+  },
+  "services/infrastructure.html": {
+    "mtime": 1796804574.1855526,
+    "seen": 1796886216.0591652,
+    "ast_hash": "074b3ef5ba7b5f9e6c6b0841cd6cd4b9",
+    "semantic_hash": "074b3ef5ba7b5f9e6c6b0841cd6cd4b9"
+  },
+  "services/public-safety.html": {
+    "mtime": 1796804574.2421286,
+    "seen": 1796886216.0591674,
+    "ast_hash": "f9716e0bb7cce8a397ba9f20f7daf9a7",
+    "semantic_hash": "f9716e0bb7cce8a397ba9f20f7daf9a7"
+  },
+  "services/rpt-estimator.html": {
+    "mtime": 1796804574.3035967,
+    "seen": 1796886216.05917,
+    "ast_hash": "c0fbf45d308f58c81601acf925e58976",
+    "semantic_hash": "c0fbf45d308f58c81601acf925e58976"
+  },
+  "services/social-services.html": {
+    "mtime": 1796804574.3771684,
+    "seen": 1796886216.0591724,
+    "ast_hash": "fa6962b578f751e0edd88c0077547f49",
+    "semantic_hash": "fa6962b578f751e0edd88c0077547f49"
+  },
+  "services/tax-payments.html": {
+    "mtime": 1796804574.4424875,
+    "seen": 1796886216.0591745,
+    "ast_hash": "f7d5ed07e9d458a481a513104b461d4f",
+    "semantic_hash": "f7d5ed07e9d458a481a513104b461d4f"
+  },
+  "sitemap/index.html": {
+    "mtime": 1796804574.5019908,
+    "seen": 1796886216.0591772,
+    "ast_hash": "88991365de85f1346d830325a20e3ae3",
+    "semantic_hash": "88991365de85f1346d830325a20e3ae3"
+  },
+  "statistics/index.html": {
+    "mtime": 1796804574.561963,
+    "seen": 1796886216.0591793,
+    "ast_hash": "cb635874100eaa7435cf9ccb1dfedb43",
+    "semantic_hash": "cb635874100eaa7435cf9ccb1dfedb43"
+  },
+  "terms/index.html": {
+    "mtime": 1796804574.6323307,
+    "seen": 1796886216.0591812,
+    "ast_hash": "7d4125f50f43df96e99ae0efca41e243",
+    "semantic_hash": "7d4125f50f43df96e99ae0efca41e243"
+  },
+  "tourism/index.html": {
+    "mtime": 1796804574.701037,
+    "seen": 1796886216.0591836,
+    "ast_hash": "6827f06ddb8edd2ae6db4d3dd04b9c2b",
+    "semantic_hash": "6827f06ddb8edd2ae6db4d3dd04b9c2b"
+  },
+  "tourism/place.html": {
+    "mtime": 1796804574.7796197,
+    "seen": 1796886216.059186,
+    "ast_hash": "68a8c13315985e95eef9ef01357db69d",
+    "semantic_hash": "68a8c13315985e95eef9ef01357db69d"
+  },
+  "assets/images/banners/opengraph.png": {
+    "mtime": 1795882888.7700706,
+    "seen": 1796886216.0591884,
+    "ast_hash": "2efb6d0a70dfa7be627d9076c0ff8111",
+    "semantic_hash": "2efb6d0a70dfa7be627d9076c0ff8111"
+  },
+  "assets/images/banners/rosales-presidencia.jpg": {
+    "mtime": 1795282574.2647722,
+    "seen": 1796886216.0591905,
+    "ast_hash": "a865ba94df423f3aa94d1d07a830681d",
+    "semantic_hash": "a865ba94df423f3aa94d1d07a830681d"
+  },
+  "assets/images/landmarks/acop-countryside.svg": {
+    "mtime": 1795313779.7430322,
+    "seen": 1796886216.059193,
+    "ast_hash": "f5fca022109942514c646ad72a9b00f2",
+    "semantic_hash": "f5fca022109942514c646ad72a9b00f2"
+  },
+  "assets/images/landmarks/acop-lake.jpg": {
+    "mtime": 1795313594.4756355,
+    "seen": 1796886216.0591953,
+    "ast_hash": "10201685402ce9ecb15729ba828b250e",
+    "semantic_hash": "10201685402ce9ecb15729ba828b250e"
+  },
+  "assets/images/landmarks/carmen-bridge-tupig.jpg": {
+    "mtime": 1795952277.3615706,
+    "seen": 1796886216.0591981,
+    "ast_hash": "6a3ffcf47efc79a2c1fed833000bc0da",
+    "semantic_hash": "6a3ffcf47efc79a2c1fed833000bc0da"
+  },
+  "assets/images/landmarks/countryside-road.svg": {
+    "mtime": 1795313780.1004136,
+    "seen": 1796886216.0592005,
+    "ast_hash": "2b346b0cbaa7e5e2d76d786af06ae032",
+    "semantic_hash": "2b346b0cbaa7e5e2d76d786af06ae032"
+  },
+  "assets/images/landmarks/sm-rosales-bus-hub.jpg": {
+    "mtime": 1795952277.36317,
+    "seen": 1796886216.059203,
+    "ast_hash": "5c9268dcf60cf7b9e525750bc4508088",
+    "semantic_hash": "5c9268dcf60cf7b9e525750bc4508088"
+  },
+  "assets/images/landmarks/st-anthony-church.jpg": {
+    "mtime": 1795313589.5080168,
+    "seen": 1796886216.059205,
+    "ast_hash": "a877194fb2c7f9b843947d6b99408f5d",
+    "semantic_hash": "a877194fb2c7f9b843947d6b99408f5d"
+  },
+  "assets/images/landmarks/tplex-rosales-interchange.jpg": {
+    "mtime": 1795952277.3653052,
+    "seen": 1796886216.0592074,
+    "ast_hash": "efeb8d8c088a82281dbd924c3e549238",
+    "semantic_hash": "efeb8d8c088a82281dbd924c3e549238"
+  },
+  "assets/images/landmarks/welcome-marker.jpg": {
+    "mtime": 1795313626.6532805,
+    "seen": 1796886216.0592098,
+    "ast_hash": "8e3ff6ca3130a7b7e048ebf66e2088a6",
+    "semantic_hash": "8e3ff6ca3130a7b7e048ebf66e2088a6"
+  },
+  "assets/images/logo/abakada-footer.svg": {
+    "mtime": 1792595191.527071,
+    "seen": 1796886216.059212,
+    "ast_hash": "a11ea4c7fd7b329d48d0e66d5369bc43",
+    "semantic_hash": "a11ea4c7fd7b329d48d0e66d5369bc43"
+  },
+  "assets/images/logo/abakada-light.svg": {
+    "mtime": 1792595191.5337083,
+    "seen": 1796886216.0592146,
+    "ast_hash": "e7029995c1a99fe41e7e09e2ae547bae",
+    "semantic_hash": "e7029995c1a99fe41e7e09e2ae547bae"
+  },
+  "assets/images/logo/abakada.svg": {
+    "mtime": 1792595191.5393062,
+    "seen": 1796886216.0592167,
+    "ast_hash": "08be2aacfced8cdb3243516371cd7ae4",
+    "semantic_hash": "08be2aacfced8cdb3243516371cd7ae4"
+  },
+  "assets/images/logo/better-rosales-logo-white.svg": {
+    "mtime": 1795270167.7963903,
+    "seen": 1796886216.059219,
+    "ast_hash": "95c5b9f244d1152b6d169fad7ce6b2e3",
+    "semantic_hash": "95c5b9f244d1152b6d169fad7ce6b2e3"
+  },
+  "assets/images/logo/better-rosales-logo.svg": {
+    "mtime": 1795270167.795698,
+    "seen": 1796886216.0592213,
+    "ast_hash": "853ccfb456392c619db9bdc54dd42838",
+    "semantic_hash": "853ccfb456392c619db9bdc54dd42838"
+  },
+  "assets/images/logo/better-solano-logo-white.svg": {
+    "mtime": 1795270167.7950785,
+    "seen": 1796886216.0592237,
+    "ast_hash": "95c5b9f244d1152b6d169fad7ce6b2e3",
+    "semantic_hash": "95c5b9f244d1152b6d169fad7ce6b2e3"
+  },
+  "assets/images/logo/better-solano-logo.svg": {
+    "mtime": 1795270167.7920887,
+    "seen": 1796886216.0592256,
+    "ast_hash": "853ccfb456392c619db9bdc54dd42838",
+    "semantic_hash": "853ccfb456392c619db9bdc54dd42838"
+  },
+  "assets/images/logo/bettergov-footer.svg": {
+    "mtime": 1792595191.5641527,
+    "seen": 1796886216.059228,
+    "ast_hash": "15557159d1885b2771c636de6260cd55",
+    "semantic_hash": "15557159d1885b2771c636de6260cd55"
+  },
+  "assets/images/logo/favicon.svg": {
+    "mtime": 1795270167.797567,
+    "seen": 1796886216.05923,
+    "ast_hash": "d7512a6c45ee9555b59b118d81941208",
+    "semantic_hash": "d7512a6c45ee9555b59b118d81941208"
+  },
+  "assets/images/logo/hiv-care-logo-footer.svg": {
+    "mtime": 1792595191.5933945,
+    "seen": 1796886216.0592325,
+    "ast_hash": "82c74d33fd070eee584669d0075ded3d",
+    "semantic_hash": "82c74d33fd070eee584669d0075ded3d"
+  },
+  "assets/images/logo/hivcareph-logo.svg": {
+    "mtime": 1792595191.6000242,
+    "seen": 1796886216.059235,
+    "ast_hash": "4dfef4f7b37b16b2caeb707134c37328",
+    "semantic_hash": "4dfef4f7b37b16b2caeb707134c37328"
+  },
+  "assets/images/offices/assessor.svg": {
+    "mtime": 1795278157.3602934,
+    "seen": 1796886216.0592375,
+    "ast_hash": "fadb691f23a236e5866bb1d34548f6dc",
+    "semantic_hash": "fadb691f23a236e5866bb1d34548f6dc"
+  },
+  "assets/images/offices/lcro.svg": {
+    "mtime": 1795278157.357841,
+    "seen": 1796886216.0592396,
+    "ast_hash": "a8ac473a05c065d04fb8a1950f7999de",
+    "semantic_hash": "a8ac473a05c065d04fb8a1950f7999de"
+  },
+  "assets/images/offices/mdrrmo.svg": {
+    "mtime": 1795278157.3528438,
+    "seen": 1796886216.0592418,
+    "ast_hash": "7a2f03035daec3aaeb90b4eca192391b",
+    "semantic_hash": "7a2f03035daec3aaeb90b4eca192391b"
+  },
+  "assets/images/offices/meo.svg": {
+    "mtime": 1795278157.3528438,
+    "seen": 1796886216.059244,
+    "ast_hash": "f575347abc75cddaef62a7bbcb372ab8",
+    "semantic_hash": "f575347abc75cddaef62a7bbcb372ab8"
+  },
+  "assets/images/offices/mho.svg": {
+    "mtime": 1795278157.3538487,
+    "seen": 1796886216.059246,
+    "ast_hash": "0ff34b7295e1a47361fbcceccd33cdb6",
+    "semantic_hash": "0ff34b7295e1a47361fbcceccd33cdb6"
+  },
+  "assets/images/offices/mpdo.svg": {
+    "mtime": 1795278157.3568482,
+    "seen": 1796886216.0592484,
+    "ast_hash": "4a5338b09c7f90c85613ea1cf5907fa4",
+    "semantic_hash": "4a5338b09c7f90c85613ea1cf5907fa4"
+  },
+  "assets/images/offices/mswdo.svg": {
+    "mtime": 1795278157.3592823,
+    "seen": 1796886216.0592506,
+    "ast_hash": "c5bbda2525d0246b499bbaa9d6f816c7",
+    "semantic_hash": "c5bbda2525d0246b499bbaa9d6f816c7"
+  },
+  "assets/images/offices/mto.svg": {
+    "mtime": 1795278157.360968,
+    "seen": 1796886216.059253,
+    "ast_hash": "978968bb3bc046d70432ee3cdceb06b4",
+    "semantic_hash": "978968bb3bc046d70432ee3cdceb06b4"
+  },
+  "assets/images/offices/peso.svg": {
+    "mtime": 1795278157.3518307,
+    "seen": 1796886216.0592556,
+    "ast_hash": "1d58ca2662df8b46c80db5bfd41e14ec",
+    "semantic_hash": "1d58ca2662df8b46c80db5bfd41e14ec"
+  },
+  "assets/images/officials/mayor-william-cezar.jpg": {
+    "mtime": 1795274760.8660014,
+    "seen": 1796886216.0592582,
+    "ast_hash": "0a681223d87c2d90677ad29a8f67ecc5",
+    "semantic_hash": "0a681223d87c2d90677ad29a8f67ecc5"
+  },
+  "assets/images/officials/sb-bince.svg": {
+    "mtime": 1795276269.0579176,
+    "seen": 1796886216.0592604,
+    "ast_hash": "dc3081b9aa52f61c22d48a96f4e4fd45",
+    "semantic_hash": "dc3081b9aa52f61c22d48a96f4e4fd45"
+  },
+  "assets/images/officials/sb-carino.svg": {
+    "mtime": 1795276269.0595255,
+    "seen": 1796886216.0592628,
+    "ast_hash": "a491a26f24dda668e898302fd1993294",
+    "semantic_hash": "a491a26f24dda668e898302fd1993294"
+  },
+  "assets/images/officials/sb-coloma-abc.svg": {
+    "mtime": 1795276269.0595255,
+    "seen": 1796886216.0592654,
+    "ast_hash": "93c9783de632ed044c837e617f8f24cd",
+    "semantic_hash": "93c9783de632ed044c837e617f8f24cd"
+  },
+  "assets/images/officials/sb-coloma-cc.svg": {
+    "mtime": 1795276269.0579176,
+    "seen": 1796886216.0592675,
+    "ast_hash": "e759b2e5cc1063342bffb64751238c5a",
+    "semantic_hash": "e759b2e5cc1063342bffb64751238c5a"
+  },
+  "assets/images/officials/sb-consue.svg": {
+    "mtime": 1795276269.0584521,
+    "seen": 1796886216.0592701,
+    "ast_hash": "e63d467cd5d6f74961776bd943f94e51",
+    "semantic_hash": "e63d467cd5d6f74961776bd943f94e51"
+  },
+  "assets/images/officials/sb-cruiz-lauraya.svg": {
+    "mtime": 1795276269.0568194,
+    "seen": 1796886216.059273,
+    "ast_hash": "80c505d7949c666ad66662c769b342fb",
+    "semantic_hash": "80c505d7949c666ad66662c769b342fb"
+  },
+  "assets/images/officials/sb-ganotice.svg": {
+    "mtime": 1795276269.0600572,
+    "seen": 1796886216.0592752,
+    "ast_hash": "0d9837ad440d65a60e774ed8127a7956",
+    "semantic_hash": "0d9837ad440d65a60e774ed8127a7956"
+  },
+  "assets/images/officials/sb-monje.svg": {
+    "mtime": 1795276269.0573714,
+    "seen": 1796886216.0592778,
+    "ast_hash": "20c675f750d05f4932af70f3297970e4",
+    "semantic_hash": "20c675f750d05f4932af70f3297970e4"
+  },
+  "assets/images/officials/sb-revita.svg": {
+    "mtime": 1795276269.0562499,
+    "seen": 1796886216.0592804,
+    "ast_hash": "c9247b2a37d00eec922a46031f82a597",
+    "semantic_hash": "c9247b2a37d00eec922a46031f82a597"
+  },
+  "assets/images/officials/sb-tagalicud.svg": {
+    "mtime": 1795276269.0589871,
+    "seen": 1796886216.0592828,
+    "ast_hash": "62c0e9154715a6668e80b874488903f9",
+    "semantic_hash": "62c0e9154715a6668e80b874488903f9"
+  },
+  "assets/images/officials/vice-mayor-john-isaac-kho.jpg": {
+    "mtime": 1795274546.9651911,
+    "seen": 1796886216.059285,
+    "ast_hash": "44d3109165c0bf5f5ce444659d2cd41c",
+    "semantic_hash": "44d3109165c0bf5f5ce444659d2cd41c"
+  },
+  "portfolio_assets/01-home-desktop.png": {
+    "mtime": 1795446886.48683,
+    "seen": 1796886216.0592873,
+    "ast_hash": "392c7eba097b19e5397a1df571657295",
+    "semantic_hash": "392c7eba097b19e5397a1df571657295"
+  },
+  "portfolio_assets/02-services-directory.png": {
+    "mtime": 1795446888.1796443,
+    "seen": 1796886216.05929,
+    "ast_hash": "e0bd762e1c521040c26e5aaeac7e9bcd",
+    "semantic_hash": "e0bd762e1c521040c26e5aaeac7e9bcd"
+  },
+  "portfolio_assets/03-services-certificates.png": {
+    "mtime": 1795446890.3886309,
+    "seen": 1796886216.0592923,
+    "ast_hash": "145a6712a8eea13fdae12a8fadd531e4",
+    "semantic_hash": "145a6712a8eea13fdae12a8fadd531e4"
+  },
+  "portfolio_assets/04-service-detail-business-permit.png": {
+    "mtime": 1795446892.1658626,
+    "seen": 1796886216.0592947,
+    "ast_hash": "d7fdfbcae440a80f053e2f227792f0a1",
+    "semantic_hash": "d7fdfbcae440a80f053e2f227792f0a1"
+  },
+  "portfolio_assets/05-government-directory.png": {
+    "mtime": 1795446894.612296,
+    "seen": 1796886216.0592968,
+    "ast_hash": "32cbaa4b32a3b66b6624b0acbe1e7a9c",
+    "semantic_hash": "32cbaa4b32a3b66b6624b0acbe1e7a9c"
+  },
+  "portfolio_assets/06-government-officials.png": {
+    "mtime": 1795446896.5850382,
+    "seen": 1796886216.059299,
+    "ast_hash": "083ae441cb1c5b81a75199a6ce9baa8c",
+    "semantic_hash": "083ae441cb1c5b81a75199a6ce9baa8c"
+  },
+  "portfolio_assets/07-statistics.png": {
+    "mtime": 1795446898.4826488,
+    "seen": 1796886216.0593016,
+    "ast_hash": "2cbf06b3bf044798bd16df83c88f0962",
+    "semantic_hash": "2cbf06b3bf044798bd16df83c88f0962"
+  },
+  "portfolio_assets/08-legislative.png": {
+    "mtime": 1795446900.60647,
+    "seen": 1796886216.0593042,
+    "ast_hash": "57c4008972d27b2e765d6b8f3e18ec5c",
+    "semantic_hash": "57c4008972d27b2e765d6b8f3e18ec5c"
+  },
+  "portfolio_assets/09-ordinance-framework.png": {
+    "mtime": 1795446902.54803,
+    "seen": 1796886216.0593069,
+    "ast_hash": "3b590bef95190f2f43959e119a90f166",
+    "semantic_hash": "3b590bef95190f2f43959e119a90f166"
+  },
+  "portfolio_assets/10-resolution-framework.png": {
+    "mtime": 1795446904.5322845,
+    "seen": 1796886216.0593092,
+    "ast_hash": "7fffaff1bad0f1c14257146cb58cc0b6",
+    "semantic_hash": "7fffaff1bad0f1c14257146cb58cc0b6"
+  },
+  "portfolio_assets/11-budget-transparency.png": {
+    "mtime": 1795446906.745767,
+    "seen": 1796886216.0593119,
+    "ast_hash": "5b511055b8ac8027508055d0d6c82cfa",
+    "semantic_hash": "5b511055b8ac8027508055d0d6c82cfa"
+  },
+  "portfolio_assets/12-news-announcements.png": {
+    "mtime": 1795446909.3745654,
+    "seen": 1796886216.0593143,
+    "ast_hash": "568f3debc179daa91b1eda0b71aaf322",
+    "semantic_hash": "568f3debc179daa91b1eda0b71aaf322"
+  },
+  "portfolio_assets/13-contact-feedback.png": {
+    "mtime": 1795446911.247358,
+    "seen": 1796886216.0593174,
+    "ast_hash": "60d6c9be2acbe2a9e90012c3adc17409",
+    "semantic_hash": "60d6c9be2acbe2a9e90012c3adc17409"
+  },
+  "portfolio_assets/14-faq.png": {
+    "mtime": 1795446913.1270063,
+    "seen": 1796886216.0593197,
+    "ast_hash": "74f681011043234992118b8335fd72ae",
+    "semantic_hash": "74f681011043234992118b8335fd72ae"
+  },
+  "portfolio_assets/15-sitemap.png": {
+    "mtime": 1795446915.053241,
+    "seen": 1796886216.0593224,
+    "ast_hash": "32a28c9c44a6415e3ff0a642d9b9b1ef",
+    "semantic_hash": "32a28c9c44a6415e3ff0a642d9b9b1ef"
+  },
+  "portfolio_assets/16-accessibility.png": {
+    "mtime": 1795446916.9091065,
+    "seen": 1796886216.0593245,
+    "ast_hash": "bcb119c066ee3412319082bc2b03abf3",
+    "semantic_hash": "bcb119c066ee3412319082bc2b03abf3"
+  },
+  "portfolio_assets/17-privacy.png": {
+    "mtime": 1795446919.0053866,
+    "seen": 1796886216.0593266,
+    "ast_hash": "1a00a23b7cfd8b5c349d31e689e9e031",
+    "semantic_hash": "1a00a23b7cfd8b5c349d31e689e9e031"
+  },
+  "portfolio_assets/18-terms.png": {
+    "mtime": 1795446920.8001845,
+    "seen": 1796886216.059329,
+    "ast_hash": "e0a64d9b611bb918cbb3f2277278a29f",
+    "semantic_hash": "e0a64d9b611bb918cbb3f2277278a29f"
+  },
+  "portfolio_assets/19-highlight-to-report-popover.png": {
+    "mtime": 1795446924.865868,
+    "seen": 1796886216.0593314,
+    "ast_hash": "e9a33e57fd54b2f68519dd1d3a307001",
+    "semantic_hash": "e9a33e57fd54b2f68519dd1d3a307001"
+  },
+  "react-app/public/assets/images/logo/abakada-footer.svg": {
+    "mtime": 1792595192.1554403,
+    "seen": 1796886216.0593336,
+    "ast_hash": "a11ea4c7fd7b329d48d0e66d5369bc43",
+    "semantic_hash": "a11ea4c7fd7b329d48d0e66d5369bc43"
+  },
+  "react-app/public/assets/images/logo/abakada-light.svg": {
+    "mtime": 1792595192.1574376,
+    "seen": 1796886216.0593362,
+    "ast_hash": "e7029995c1a99fe41e7e09e2ae547bae",
+    "semantic_hash": "e7029995c1a99fe41e7e09e2ae547bae"
+  },
+  "react-app/public/assets/images/logo/abakada.svg": {
+    "mtime": 1792595192.1604416,
+    "seen": 1796886216.0593388,
+    "ast_hash": "08be2aacfced8cdb3243516371cd7ae4",
+    "semantic_hash": "08be2aacfced8cdb3243516371cd7ae4"
+  },
+  "react-app/public/assets/images/logo/better-rosales-logo-white.svg": {
+    "mtime": 1795270167.8012083,
+    "seen": 1796886216.0593414,
+    "ast_hash": "95c5b9f244d1152b6d169fad7ce6b2e3",
+    "semantic_hash": "95c5b9f244d1152b6d169fad7ce6b2e3"
+  },
+  "react-app/public/assets/images/logo/better-rosales-logo.svg": {
+    "mtime": 1795270167.799664,
+    "seen": 1796886216.0593436,
+    "ast_hash": "853ccfb456392c619db9bdc54dd42838",
+    "semantic_hash": "853ccfb456392c619db9bdc54dd42838"
+  },
+  "react-app/public/assets/images/logo/better-solano-logo-white.svg": {
+    "mtime": 1795270167.7991505,
+    "seen": 1796886216.059346,
+    "ast_hash": "95c5b9f244d1152b6d169fad7ce6b2e3",
+    "semantic_hash": "95c5b9f244d1152b6d169fad7ce6b2e3"
+  },
+  "react-app/public/assets/images/logo/better-solano-logo.svg": {
+    "mtime": 1795270167.7981303,
+    "seen": 1796886216.0593486,
+    "ast_hash": "853ccfb456392c619db9bdc54dd42838",
+    "semantic_hash": "853ccfb456392c619db9bdc54dd42838"
+  },
+  "react-app/public/assets/images/logo/bettergov-footer.svg": {
+    "mtime": 1792595192.1680107,
+    "seen": 1796886216.0593507,
+    "ast_hash": "15557159d1885b2771c636de6260cd55",
+    "semantic_hash": "15557159d1885b2771c636de6260cd55"
+  },
+  "react-app/public/assets/images/logo/favicon.svg": {
+    "mtime": 1795270167.8017614,
+    "seen": 1796886216.059353,
+    "ast_hash": "d7512a6c45ee9555b59b118d81941208",
+    "semantic_hash": "d7512a6c45ee9555b59b118d81941208"
+  },
+  "react-app/public/assets/images/logo/hiv-care-logo-footer.svg": {
+    "mtime": 1792595192.1781168,
+    "seen": 1796886216.0593555,
+    "ast_hash": "82c74d33fd070eee584669d0075ded3d",
+    "semantic_hash": "82c74d33fd070eee584669d0075ded3d"
+  },
+  "react-app/public/assets/images/logo/hivcareph-logo.svg": {
+    "mtime": 1792595192.1816387,
+    "seen": 1796886216.0593581,
+    "ast_hash": "4dfef4f7b37b16b2caeb707134c37328",
+    "semantic_hash": "4dfef4f7b37b16b2caeb707134c37328"
+  }
+}

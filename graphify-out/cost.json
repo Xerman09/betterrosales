@@ -1,0 +1,14 @@
+{
+  "runs": [
+    {
+      "mode": "hybrid_ast_plus_subagent_docs",
+      "nodes": 1011,
+      "edges": 1478,
+      "communities": 121,
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  ],
+  "total_input_tokens": 0,
+  "total_output_tokens": 0
+}
