@@ -5,6 +5,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 ## [Unreleased]
 
 ### Added
+- **San Isidro Elementary School Photo** (`assets/images/landmarks/san-isidro-elementary-school.jpg`, `data/rosales-barangays-map.json`): added verified aerial school campus photo for `San Isidro Elementary School` (`san-isidro` / `gis-82`).
 - **Guiling Iglesia ni Cristo Photo** (`assets/images/landmarks/guiling-iglesia-ni-cristo.jpg`, `data/rosales-barangays-map.json`): added verified aerial chapel photo for Barangay `Guiling` (`gis-45`).
 - **Guiling-Coliling School Photo** (`assets/images/landmarks/guiling-coliling-school.jpg`, `data/rosales-barangays-map.json`): added campus gate photo for `Guiling-Coliling Elementary School` (`coliling` / `gis-68`) and `Guiling-Coliling National High School` (`guiling` / `gis-76`).
 - **San Bartolome Elementary School Photo & Per-Destination Banner Support** (`assets/images/landmarks/san-bartolome-elementary-school.jpg`, `data/rosales-barangays-map.json`, `assets/js/barangay-explorer.js`): added San Bartolome Elementary School photo (`san-bartolome` / `gis-114`) and enabled per-destination banner photo switching when selecting destinations in **Explore by Barangay**.
