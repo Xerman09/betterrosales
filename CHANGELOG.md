@@ -5,6 +5,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 ## [Unreleased]
 
 ### Added
+- **Pangaoan Integrated School Photo** (`assets/images/landmarks/pangaoan-integrated-school.jpg`, `data/rosales-barangays-map.json`, `data/rosales-gis.json`, `sw.js` `v49`): added verified campus photo for `Pangaoan Integrated School` (`pangaoan` / `gis-66`), updated its school label, and bumped service worker cache version to `v49`.
 - **San Isidro Elementary School Photo** (`assets/images/landmarks/san-isidro-elementary-school.jpg`, `data/rosales-barangays-map.json`): added verified aerial school campus photo for `San Isidro Elementary School` (`san-isidro` / `gis-82`).
 - **Guiling Iglesia ni Cristo Photo** (`assets/images/landmarks/guiling-iglesia-ni-cristo.jpg`, `data/rosales-barangays-map.json`): added verified aerial chapel photo for Barangay `Guiling` (`gis-45`).
 - **Guiling-Coliling School Photo** (`assets/images/landmarks/guiling-coliling-school.jpg`, `data/rosales-barangays-map.json`): added campus gate photo for `Guiling-Coliling Elementary School` (`coliling` / `gis-68`) and `Guiling-Coliling National High School` (`guiling` / `gis-76`).
