@@ -52,11 +52,21 @@
       barangays.find((b) => /carmen east/i.test(b.name)) ||
       barangays[0];
 
+    function applyBannerImage(imgPath) {
+      if (imgPath) {
+        bannerEl.style.backgroundImage = `linear-gradient(180deg, rgba(6,24,68,0.28) 0%, rgba(6,24,68,0.82) 100%), url("${imgPath}")`;
+      } else {
+        bannerEl.style.backgroundImage =
+          'linear-gradient(135deg, #061844 0%, #0032a0 65%, #1d4ed8 100%)';
+      }
+    }
+
     function selectDestination(brgy, idx) {
       const list = brgy.destinations || [];
       const dest = list[idx] || list[0];
       if (!dest) return;
 
+      applyBannerImage(dest.image || brgy.image);
       catEl.textContent = dest.category || 'Barangay';
       locEl.textContent = `BRGY. ${brgy.name.toUpperCase()}, ROSALES · ${Number(dest.lat).toFixed(4)}°N, ${Number(dest.lon).toFixed(4)}°E`;
       destTitleEl.textContent = dest.name;
@@ -79,12 +89,7 @@
       countKickerEl.textContent = `${dests.length} DESTINATION${dests.length === 1 ? '' : 'S'}${popText}`;
       titleEl.textContent = brgy.name.toUpperCase();
 
-      if (brgy.image) {
-        bannerEl.style.backgroundImage = `linear-gradient(180deg, rgba(6,24,68,0.28) 0%, rgba(6,24,68,0.82) 100%), url("${brgy.image}")`;
-      } else {
-        bannerEl.style.backgroundImage =
-          'linear-gradient(135deg, #061844 0%, #0032a0 65%, #1d4ed8 100%)';
-      }
+      applyBannerImage(brgy.image);
 
       listEl.textContent = '';
       dests.forEach((d, idx) => {

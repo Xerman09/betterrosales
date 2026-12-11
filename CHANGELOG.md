@@ -5,6 +5,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 ## [Unreleased]
 
 ### Added
+- **San Bartolome Elementary School Photo & Per-Destination Banner Support** (`assets/images/landmarks/san-bartolome-elementary-school.jpg`, `data/rosales-barangays-map.json`, `assets/js/barangay-explorer.js`): added San Bartolome Elementary School photo (`san-bartolome` / `gis-114`) and enabled per-destination banner photo switching when selecting destinations in **Explore by Barangay**.
 - **Carmay East Barangay Photo** (`assets/images/landmarks/carmay-east.jpg`, `data/rosales-barangays-map.json`): added verified Carmay East Barangay Hall photo to Barangay `Carmay East` in **Explore by Barangay**.
 - **Sirmata Eco Farm & Nature Park Photo** (`assets/images/landmarks/sirmata-eco-farm.jpg`, `data/tourism.json`): added verified user-supplied photo for `Sirmata Eco Farm & Nature Park` (`sirmata-eco-farm`).
 - **Casa Amarillo Tourism Photo & Profile** (`assets/images/landmarks/casa-amarillo.jpg`, `data/tourism.json`): added verified user-supplied photo for `Casa Amarillo` (`amarillo-garden-resort`) in Barangay Palakipak and updated its tourism profile with signage-verified details.
