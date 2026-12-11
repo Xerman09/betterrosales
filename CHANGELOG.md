@@ -5,6 +5,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 ## [Unreleased]
 
 ### Added
+- **Carmay East Barangay Photo** (`assets/images/landmarks/carmay-east.jpg`, `data/rosales-barangays-map.json`): added verified Carmay East Barangay Hall photo to Barangay `Carmay East` in **Explore by Barangay**.
 - **Sirmata Eco Farm & Nature Park Photo** (`assets/images/landmarks/sirmata-eco-farm.jpg`, `data/tourism.json`): added verified user-supplied photo for `Sirmata Eco Farm & Nature Park` (`sirmata-eco-farm`).
 - **Casa Amarillo Tourism Photo & Profile** (`assets/images/landmarks/casa-amarillo.jpg`, `data/tourism.json`): added verified user-supplied photo for `Casa Amarillo` (`amarillo-garden-resort`) in Barangay Palakipak and updated its tourism profile with signage-verified details.
 - **Graphify Knowledge Graph for Token Optimization** (`graphify-out/GRAPH_REPORT.md`, `graphify-out/graph.json`, `graphify-out/graph.html`, `graphify-out/manifest.json`, `graphify-out/cost.json`, `graphify-out/cache/`): built a persistent `1,011`-node, `1,478`-edge, `121`-community codebase and portal documentation knowledge graph combining deterministic AST extraction (`154` code files) and verified semantic extraction (`15` Markdown docs + `15` top-level HTML portals) for fast structural `graphify query` lookups across sessions.
