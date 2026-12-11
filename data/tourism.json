@@ -80,21 +80,21 @@
     },
     {
       "id": "amarillo-garden-resort",
-      "name": "Amarillo Garden Resort",
+      "name": "Casa Amarillo",
       "category": "resorts",
       "categoryLabel": "Resorts & Eco-Parks",
       "barangay": "Brgy. Palakipak",
-      "description": "Garden-style resort near the TPLEX Carmen Interchange, ideal for weekend family outings and gatherings.",
-      "details": "Situated in Barangay Palakipak close to the TPLEX Carmen Interchange, Amarillo Garden Resort combines landscaped garden grounds with swimming and private venue facilities. Its proximity to the expressway makes it a convenient stopover for visiting families and travelers.",
+      "description": "Bed and breakfast, cafe gallery, artist's village, lifestyle event venue, and gardens near the TPLEX Carmen Rosales Interchange.",
+      "details": "Situated in Barangay Palakipak close to the TPLEX Carmen Rosales Interchange, Casa Amarillo (Amarillo Garden Resort) combines a bed and breakfast, cafe gallery, artist's village, carved woodwork, lifestyle event venue, and scenic garden grounds for family outings and celebrations.",
       "highlights": [
-        "Landscaped garden setting in Barangay Palakipak",
-        "Convenient access near the TPLEX Rosales/Carmen Exit",
-        "Outdoor leisure space suited for group outings and events"
+        "Bed and breakfast, cafe gallery, and artist's village in Brgy. Palakipak",
+        "Convenient access near the TPLEX Carmen Rosales Interchange",
+        "Landscaped gardens and lifestyle event venue for gatherings and pictorials"
       ],
       "gettingThere": "Exit via TPLEX Rosales/Carmen Interchange and follow local signage toward Barangay Palakipak.",
       "source": "Rosales Local Tourism & Travel Directories",
-      "image": "",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Amarillo+Garden+Resort+Rosales+Pangasinan"
+      "image": "../assets/images/landmarks/casa-amarillo.jpg",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Casa+Amarillo+Rosales+Pangasinan"
     },
     {
       "id": "sirmata-eco-farm",
