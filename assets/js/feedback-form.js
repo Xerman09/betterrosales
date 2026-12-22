@@ -27,10 +27,18 @@
   }
 
   function initFeedbackForm(form) {
+    const mountedAt = Date.now();
     const statusEl = form.querySelector('.fb-form-status');
     const submitBtn = form.querySelector('[type="submit"]');
     const typeButtons = form.querySelectorAll('[data-fb-type]');
     const typeInput = form.querySelector('input[name="submission_type"]');
+
+    if (
+      window.BetterRosalesHumanCheck &&
+      typeof window.BetterRosalesHumanCheck.attachFormGuard === 'function'
+    ) {
+      window.BetterRosalesHumanCheck.attachFormGuard(form);
+    }
 
     typeButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -67,8 +75,17 @@
       }
 
       const honeyEl = form.querySelector('[name="_honey"]');
-      const robotCb = form.querySelector('#fb-robot-check');
-      if (honeyEl && honeyEl.value) {
+      const robotCb = form.querySelector('.fb-robot-checkbox, #fb-robot-check');
+      const humanProof =
+        typeof form.__getHumanProof === 'function' ? form.__getHumanProof() : null;
+
+      if ((honeyEl && honeyEl.value) || (humanProof && humanProof.honeypotFilled)) {
+        return;
+      }
+      if (Date.now() - mountedAt < 1000) {
+        statusEl.className = 'fb-form-status is-error';
+        statusEl.innerHTML =
+          '<i class="bi bi-shield-exclamation" aria-hidden="true"></i> Please wait a moment and review your details before submitting.';
         return;
       }
       if (robotCb && !robotCb.checked) {
@@ -76,6 +93,13 @@
         statusEl.innerHTML =
           '<i class="bi bi-shield-exclamation" aria-hidden="true"></i> Please confirm "I am not a robot" before submitting.';
         robotCb.focus();
+        return;
+      }
+      if (humanProof && !humanProof.verified) {
+        statusEl.className = 'fb-form-status is-error';
+        statusEl.innerHTML =
+          '<i class="bi bi-hourglass-split" aria-hidden="true"></i> Completing security verification. Please re-check "I am not a robot" cleanly.';
+        if (robotCb) robotCb.focus();
         return;
       }
 
@@ -105,7 +129,9 @@
             official_source: data.source || 'Not provided',
             submitted_by: data.name || 'Anonymous',
             reply_email: data.email || 'Not provided',
-            page_url: window.location.href
+            page_url: window.location.href,
+            verification_method: humanProof ? humanProof.method : 'checkbox',
+            verification_proof: humanProof ? humanProof.token : ''
           })
         });
 
