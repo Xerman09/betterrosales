@@ -1,6 +1,6 @@
 # Remaining Municipality Rollout Phase Guide (Detailed Full Multi-Page Portal)
 
-Detailed technical replication playbook continuing directly from [basic_municipality_rollout_phase.md](./basic_municipality_rollout_phase.md) (**Phases 0–4: Homepage `index.html` only**). Use **Phases 5–11** below to build out every remaining subpage, JSON dataset, interactive calculator, transparency/legislative hub, tourism/heritage module, legal/error page, and cross-site verification check.
+Detailed technical replication playbook continuing directly from [basic_municipality_rollout_phase.md](./basic_municipality_rollout_phase.md) (**Phases 0–4: Homepage `index.html` only**). Use **Phases 5–13** below to build out every remaining subpage, JSON dataset, interactive calculator, transparency/statistics/legislative hub, tourism/heritage module, legal/error page, and cross-site verification check.
 
 > **Mandatory Standards (`AGENTS.md`):**
 > 1. **Real, Verified Data Only (Rule #4):** Never invent statistics, budgets, contract totals, project amounts, phone numbers, emails, or portraits. When granular datasets (e.g., PhilGEPS contract totals or DPWH allocations) are unavailable, publish qualitative summaries with direct links to the official source portals.
@@ -12,7 +12,7 @@ Detailed technical replication playbook continuing directly from [basic_municipa
 
 ## Provincial & Utility Quick Reference (Customization Inputs)
 
-Before starting Phases 5–11, keep these province-specific values ready:
+Before starting Phases 5–13, keep these province-specific values ready:
 
 | Province | ISO / Geo Code | DRRMO / Provincial Source | Electric Cooperative | Provincial Capitol / SP Portal |
 | :--- | :--- | :--- | :--- | :--- |
@@ -116,15 +116,11 @@ Update municipal name, province, official online portal URL (e.g., `<lgu>.gov.ph
 
 ---
 
-## Phase 8 — Budget Transparency, Statistics & Legislative Portals
+## Phase 8 — Budget & Fiscal Transparency (`budget/index.html`)
 
-**Goal:** Publish verified fiscal appropriations, PSA demographics, and searchable municipal legislation.  
-**Suggested Commits:**
-- `feat(budget): add verified LGU fiscal transparency and DPWH district map`
-- `feat(statistics): add verified PSA 2020 demographics and official portal links`
-- `feat(legislative): add verified ordinances, resolutions, and executive orders`
+**Goal:** Publish verified municipal fiscal appropriations, statutory funds, procurement links, DPWH district projects, and COA audit reports.  
+**Suggested Commit:** `feat(budget): add verified LGU fiscal transparency, statutory funds, and DPWH district map`
 
-### 8.1 Budget & Fiscal Transparency (`budget/index.html`)
 - **Files:** `budget/index.html`, `data/fiscal_transparency.json`, `data/dpwh-projects.json`, `assets/js/transparency-2025.js`, `assets/js/dpwh-projects.js`, `assets/js/sre-formatter.js`.
 - **Anchored Sections (Required for the 6-link Transparency Navbar Dropdown):**
   1. `#ari-dependencies` — **ARI (NTA) and Dependencies** (BLGF SRE portal link + verified NTA share if published)
@@ -135,20 +131,32 @@ Update municipal name, province, official online portal URL (e.g., `<lgu>.gov.ph
   6. `#dpwh-projects` — **DPWH Projects** (District Engineering Office number, verified project corridors on Leaflet map, Flood Control / Buildings / Roadways filter pills)
 - **COA Reports Section:** Link to official COA Annual Audit Reports for the Municipality, Local Water District, and Barangays.
 
-### 8.2 Municipal Statistics (`statistics/index.html`)
+---
+
+## Phase 9 — Municipal Statistics (`statistics/index.html`)
+
+**Goal:** Publish verified PSA 2020 demographic profiles, municipal KPIs, and direct official statistical portal links with zero synthetic charts.  
+**Suggested Commit:** `feat(statistics): add verified PSA 2020 demographics and official statistical portal links`
+
 - **Files:** `statistics/index.html`, `data/demographics.json`, `assets/js/statistics-new.js`.
 - Replace `data/demographics.json` with the verified PSA 2020 barangay list and population breakdown.
 - Update KPI cards (`Population`, `Barangays`, `Land Area`, `Income Class`, `Density`) with `tabular-nums` and link directly to **PSA PSGC**, **BLGF SRE**, and **DTI CMCI** official municipality pages.
 - Remove any legacy Chart.js placeholder datasets that lack verified official JSON numbers.
 
-### 8.3 Legislative Portal (`legislative/index.html`, `ordinance-framework.html`, `resolution-framework.html`)
-- **Files:** `data/ordinances.json`, `data/resolutions.json`, `data/executive-orders.json`, `assets/js/ordinances.js`, `assets/js/resolutions.js`, `assets/js/executive-orders.js`, `assets/js/inline/legislative-index.js`.
+---
+
+## Phase 10 — Legislative Portal (`legislative/index.html`, `ordinance-framework.html`, `resolution-framework.html`)
+
+**Goal:** Provide a searchable, filterable archive of verified Municipal Ordinances, Sangguniang Bayan / Panlalawigan Resolutions, and Municipal Executive Orders.  
+**Suggested Commit:** `feat(legislative): add verified ordinances, resolutions, and executive orders`
+
+- **Files:** `legislative/index.html`, `legislative/ordinance-framework.html`, `legislative/resolution-framework.html`, `data/ordinances.json`, `data/resolutions.json`, `data/executive-orders.json`, `assets/js/ordinances.js`, `assets/js/resolutions.js`, `assets/js/executive-orders.js`, `assets/js/inline/legislative-index.js`.
 - Populate verified **Municipal Ordinances**, **Sangguniang Bayan / Panlalawigan Resolutions**, and **Executive Orders** using consistent fields (`number`, `series`, `title`, `dateApproved`, `category`, `summary`, `source`, `pdfUrl`).
-- Keep `#executive-orders` section active and filterable on `legislative/index.html`.
+- Keep `#executive-orders` section active and filterable on `legislative/index.html`, and localize ordinance/resolution framework guides.
 
 ---
 
-## Phase 9 — Tourism Directory, Place Detail Pages, Heritage Quiz & News Portal
+## Phase 11 — Tourism Directory, Place Detail Pages, Heritage Quiz & News Portal
 
 **Goal:** Showcase verified local destinations, delicacies/cottage products, civic heritage, and official municipal news.  
 **Suggested Commits:**
@@ -156,7 +164,7 @@ Update municipal name, province, official online portal URL (e.g., `<lgu>.gov.ph
 - `feat(quiz): add 10-question verified municipal heritage quiz`
 - `feat(news): configure news hub, Google News RSS sync, and local news editor`
 
-### 9.1 Tourism Directory & Separate Place Detail Pages (`tourism/index.html`, `tourism/place.html`)
+### 11.1 Tourism Directory & Separate Place Detail Pages (`tourism/index.html`, `tourism/place.html`)
 - **Files:** `data/tourism.json`, `assets/js/tourism.js`, `assets/js/tourism-place.js`.
 - **Categories (`categories[]` in `data/tourism.json`):**
   - `resorts` (Resorts & Eco-Parks), `dining` (Cafes & Dining), `lodging` (Hotels & Lodging), `heritage` (Cultural & Heritage Sites), `commercial` (Commercial & Retail Hubs), `activities` (Activities & Recreation), and `products` (**Delicacies & Local Products** — OTOP food, produce, and local crafts).
@@ -165,18 +173,18 @@ Update municipal name, province, official online portal URL (e.g., `<lgu>.gov.ph
 - Store verified destination photos in `assets/images/landmarks/<slug>.jpg` (`../assets/images/landmarks/<slug>.jpg` in `data/tourism.json`).
 - Verify every directory card links to `place.html?id=<slug>` and renders full background, highlights checklist, getting-there guide, Google Maps link, and up to 3 related spots.
 
-### 9.2 Municipal Heritage Quiz (`quiz/index.html`, `assets/js/heritage-quiz.js`)
+### 11.2 Municipal Heritage Quiz (`quiz/index.html`, `assets/js/heritage-quiz.js`)
 - Author **10 verified multiple-choice questions** covering founding history, PSA 2020 demographics, local landmarks, OTOP delicacies, geography, and civic heritage.
 - Include an official source attribution line on every answer explanation and retain `localStorage` personal-best score tracking.
 
-### 9.3 News Portal & Local Curation (`news/index.html`, `admin/news-editor.html`)
+### 11.3 News Portal & Local Curation (`news/index.html`, `admin/news-editor.html`)
 - **Files:** `data/news.json`, `data/news-headlines.json`, `assets/js/news.js`, `assets/js/news-headlines.js`, `assets/js/fb-feed.js`, `scripts/sync-<slug>-news.js`, `scripts/sync-facebook.js`.
 - Render **12 verified Google News headlines** on `news/index.html` alongside official LGU announcements (`data/news.json`) and the official LGU Facebook Page embed.
 - Keep `admin/news-editor.html` local-only (never expose credentials or server write endpoints in static hosting) for drafting XSS-safe `data/news.json` entries.
 
 ---
 
-## Phase 10 — Contact, FAQ, Legal, Accessibility, Sitemap & Error Pages
+## Phase 12 — Contact, FAQ, Legal, Accessibility, Sitemap & Error Pages
 
 **Goal:** Complete all citizen feedback channels, legal notices, accessibility statements, and offline/error fallbacks.  
 **Suggested Commit:** `feat(pages): localize contact form, FAQ, legal, accessibility, sitemap, and error pages`
@@ -195,12 +203,12 @@ Update municipal name, province, official online portal URL (e.g., `<lgu>.gov.ph
 
 ---
 
-## Phase 11 — Cross-Site Sync, i18n, Security, Search Index & Final QA
+## Phase 13 — Cross-Site Sync, i18n, Security, Search Index & Final QA
 
 **Goal:** Guarantee zero broken links, zero leftover template strings, strict CSP compliance, and clean desktop/mobile rendering across the entire portal.  
 **Suggested Commit:** `chore(release): sync nav/search/i18n across all subpages, bump SW, and pass full-portal QA`
 
-### 11.1 Global Chrome & Navigation Parity
+### 13.1 Global Chrome & Navigation Parity
 - Sync across **every** HTML page (`/` and all subdirectories):
   - Single-row emergency hotline carousel (`.hotline-carousel-viewport` / `.hotline-track`)
   - 6-link **Transparency** dropdown menu (`budget/#ari-dependencies`, `#receipts-expenditures`, `#drrm-funds`, `#sef-funds`, `#procurement`, `#dpwh-projects`)
@@ -208,13 +216,13 @@ Update municipal name, province, official online portal URL (e.g., `<lgu>.gov.ph
   - Official LGU Facebook URL in footers and JSON-LD `sameAs`
   - `assets/css/ui-enhancements.css` `<link>` tag
 
-### 11.2 Global Search (`assets/js/global-search.js`) & Trilingual i18n (`assets/js/translations.js`)
+### 13.2 Global Search (`assets/js/global-search.js`) & Trilingual i18n (`assets/js/translations.js`)
 - Register all pages, barangays, services, calculators, ordinances, resolutions, executive orders, tourism categories, and heritage quiz in `assets/js/global-search.js` (`Ctrl+K`).
 - Audit `assets/js/translations.js` (`EN`, `FIL`, `ILO` or regional language) for:
   - Municipality-specific hero titles, hotlines, PDRRMO/electric coop names, and DPWH project labels.
   - Natural Filipino & Ilocano phrasing (no doubled articles like `sa ang`/`ti ti`, no Tagalog bleed in Ilocano, no leftover Solano/Rosales/NUVELCO strings).
 
-### 11.3 Build, SEO, Service Worker & Automated Verification Commands
+### 13.3 Build, SEO, Service Worker & Automated Verification Commands
 1. **Verify Static Build Staging (`scripts/vercel-build.js`):** Confirm `dirs` includes `about`, `accessibility`, `assets`, `budget`, `contact`, `data`, `faq`, `government`, `legislative`, `news`, `privacy`, `quiz`, `service-details`, `services`, `sitemap`, `statistics`, `terms`, `tourism`.
 2. **Bump Service Worker (`sw.js`):** Increment `CACHE_VERSION` (e.g., `'v50'` → `'v51'`) and confirm `PRECACHE_URLS` includes `/assets/js/human-check.js`, `/assets/js/accessibility-bar.js`, and `/assets/js/service-checklist.js`.
 3. **Sync Domain SEO & Sitemap:**
