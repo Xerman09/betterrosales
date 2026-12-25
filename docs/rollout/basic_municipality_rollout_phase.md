@@ -94,16 +94,3 @@ Phased rollout checklist covering **100% of the BetterGov Municipal Homepage (`i
   - Audit for `0` leftover `Rosales` / `Solano` / `Nueva Vizcaya` / `NUVELCO` strings.
   - Run `node scripts/verify-pr-gate.js` and verify `index.html` at `1280px` desktop & `375px` mobile (`0` console errors, `0` horizontal overflow).
 
----
-
-## 7-Municipality Homepage Rollout Tracker
-
-| # | Municipality | Province | Domain | Phase 0 (Shell) | Phase 1 (Top Fold) | Phase 2 (Profile & Transp.) | Phase 3 (Maps & Landmarks) | Phase 4 (News, Leaders & QA) |
-| :---: | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| 1 | *TBD* | | `better___.org` | [ ] | [ ] | [ ] | [ ] | [ ] |
-| 2 | *TBD* | | `better___.org` | [ ] | [ ] | [ ] | [ ] | [ ] |
-| 3 | *TBD* | | `better___.org` | [ ] | [ ] | [ ] | [ ] | [ ] |
-| 4 | *TBD* | | `better___.org` | [ ] | [ ] | [ ] | [ ] | [ ] |
-| 5 | *TBD* | | `better___.org` | [ ] | [ ] | [ ] | [ ] | [ ] |
-| 6 | *TBD* | | `better___.org` | [ ] | [ ] | [ ] | [ ] | [ ] |
-| 7 | *TBD* | | `better___.org` | [ ] | [ ] | [ ] | [ ] | [ ] |
