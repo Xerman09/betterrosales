@@ -23,7 +23,7 @@ Phased rollout checklist covering **100% of the BetterGov Municipal Homepage (`i
 
 - [ ] **1. Critical-Only Advisory Banner (`assets/js/advisory-banner.js`, `data/advisories.json`):** Keep hidden unless an active `critical: true` PAGASA/MDRRMO/electric-coop warning is present.
 - [ ] **2. Single-Row Emergency Hotline Carousel (`.hotline-bar`):** Replace with verified local **PNP**, **BFP**, **Municipal Hall**, **Hospital/RHU**, and **PDRRMO** `tel:` pills.
-- [ ] **3. Header Navbar (`.site-header`):** Swap logo, keep single-row non-wrapping links (`.main-nav a { white-space: nowrap; }`), `Ctrl+K` global search (`assets/js/global-search.js`), and `EN / FIL / ILO` language switcher (`assets/js/translations.js`).
+- [ ] **3. Header Navbar (`.site-header`):** Swap logo, keep single-row non-wrapping links (`.main-nav a { white-space: nowrap; }`), `Ctrl+K` global search (`assets/js/global-search.js`), and working trilingual language switcher (`EN`, `FIL`, + local regional dialect such as `ILO` / `PAG` / `PAM` in `assets/js/translations.js`).
 - [ ] **4. Real-Time Info Bar (`.info-bar`, `assets/js/info-bar.js`):** Update municipality `LAT` and `LON` for live Open-Meteo weather, live FX (`open.er-api.com`), and PHT date/time.
 - [ ] **5. Hero Banner (`.home-hero-v2`):**
   - Replace town hall/landmark backdrop photo (`assets/images/banners/<slug>-landmark.jpg` via `.hero-landmark-bg`).
@@ -92,5 +92,6 @@ Phased rollout checklist covering **100% of the BetterGov Municipal Homepage (`i
   - Confirm passive Web Crypto SHA-256 PoW anti-bot shield (`human-check.js`) is active (no math popup).
   - Update `offline.html` emergency hotlines, bump `CACHE_VERSION` in `sw.js`, and run `node scripts/sync-seo-domain.js https://better<slug>.org`.
   - Audit for `0` leftover `Rosales` / `Solano` / `Nueva Vizcaya` / `NUVELCO` strings.
+  - **Multilingual Switcher Check (`EN` + `FIL` + Local Dialect):** Verify **English (`EN`)** and **Filipino (`FIL`)** translate every homepage section, navbar link, hotline bar, and card cleanly (no broken grammar or untranslated leftover keys), and configure the 3rd toggle for the municipality's local dialect (e.g., **Ilocano `ILO`** in Ilocano-speaking areas, or **Pangasinan `PAG` / Kapampangan `PAM`** where applicable).
   - Run `node scripts/verify-pr-gate.js` and verify `index.html` at `1280px` desktop & `375px` mobile (`0` console errors, `0` horizontal overflow).
 

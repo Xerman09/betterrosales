@@ -6,7 +6,8 @@ Detailed technical replication playbook continuing directly from [basic_municipa
 > 1. **Real, Verified Data Only (Rule #4):** Never invent statistics, budgets, contract totals, project amounts, phone numbers, emails, or portraits. When granular datasets (e.g., PhilGEPS contract totals or DPWH allocations) are unavailable, publish qualitative summaries with direct links to the official source portals.
 > 2. **Civic UI/UX Craft (`.agents/skills/civic-ui-ux/SKILL.md`):** Left-aligned card hierarchy, `1px solid #e2e8f0` hairline borders, `font-variant-numeric: tabular-nums` on numbers, Bootstrap Icons (`bi-*`) instead of raw emojis, interactive split layouts, and graceful image/map fallbacks.
 > 3. **Strict Security & CSP:** Zero inline `<script>` tags and zero inline `onclick` attributes across public HTML pages — extract page scripts into `assets/js/inline/*.js` and enforce `rel="noopener noreferrer"` on all `target="_blank"` anchors.
-> 4. **Document Every Change:** Log updates in `CHANGELOG.md` and `docs/rollout/MUNICIPALITY_ROLLOUT_LOG_V2.md`, and run `node scripts/verify-pr-gate.js` before committing.
+> 4. **Multilingual Requirement (`EN` + `FIL` + Local Dialect):** Every portal must have working **English (`EN`)** and **Filipino (`FIL`)** translations across all pages, plus a 3rd language button tailored to the municipality's own regional dialect (e.g., **Ilocano `ILO`** for Rosales/Villasis/Sto. Tomas/Ilocano-speaking Tarlac towns, or **Kapampangan `PAM`** / **Pangasinan `PAG`** depending on the LGU).
+> 5. **Document Every Change:** Log updates in `CHANGELOG.md` and `docs/rollout/MUNICIPALITY_ROLLOUT_LOG_V2.md`, and run `node scripts/verify-pr-gate.js` before committing.
 
 ---
 
@@ -218,9 +219,10 @@ Update municipal name, province, official online portal URL (e.g., `<lgu>.gov.ph
 
 ### 13.2 Global Search (`assets/js/global-search.js`) & Trilingual i18n (`assets/js/translations.js`)
 - Register all pages, barangays, services, calculators, ordinances, resolutions, executive orders, tourism categories, and heritage quiz in `assets/js/global-search.js` (`Ctrl+K`).
-- Audit `assets/js/translations.js` (`EN`, `FIL`, `ILO` or regional language) for:
-  - Municipality-specific hero titles, hotlines, PDRRMO/electric coop names, and DPWH project labels.
-  - Natural Filipino & Ilocano phrasing (no doubled articles like `sa ang`/`ti ti`, no Tagalog bleed in Ilocano, no leftover Solano/Rosales/NUVELCO strings).
+- **Verify Working `EN` + `FIL` + Local Dialect (`assets/js/translations.js`):**
+  - **English (`EN`) & Filipino (`FIL`):** Mandatory on every municipality — test switching `EN ↔ FIL` across all pages (navbar, hero, stats, government cards, services, budget, legislative, tourism, contact, footer) to ensure natural Filipino phrasing with zero broken article pairs (`sa ang`, `ng ang`, `ang ang`, `sa sa`) and zero navbar wrapping.
+  - **Local Regional Dialect (3rd Language Button):** Configure for the municipality's own spoken dialect — e.g., **Ilocano (`ILO`)** for Ilocano-speaking areas (verify zero Tagalog bleed words like `pamamagitan`/`lahat`/`anumang` and zero doubled articles `ti ti`/`iti ti`), or **Pangasinan (`PAG`)** / **Kapampangan (`PAM`)** where applicable.
+  - Update municipality-specific hero titles, hotline labels, PDRRMO/electric coop names, and DPWH project labels in all 3 language dictionaries, and confirm zero leftover Solano/Rosales/NUVELCO strings.
 
 ### 13.3 Build, SEO, Service Worker & Automated Verification Commands
 1. **Verify Static Build Staging (`scripts/vercel-build.js`):** Confirm `dirs` includes `about`, `accessibility`, `assets`, `budget`, `contact`, `data`, `faq`, `government`, `legislative`, `news`, `privacy`, `quiz`, `service-details`, `services`, `sitemap`, `statistics`, `terms`, `tourism`.

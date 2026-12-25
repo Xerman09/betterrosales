@@ -45,6 +45,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - **Real Property Tax (Amilyar) & Cedula Estimator** (`services/rpt-estimator.html`, `assets/js/rpt-estimator.js`): added dual-tab RA 7160 statutory calculator (Sec. 218 assessment levels, Sec. 233(a) 1% Basic RPT + Sec. 235 1% SEF, Sec. 250–251 quarterly & prompt-payment cap; Sec. 157 Individual & Sec. 158 Corporate Cedula) with links from `services/tax-payments.html` and `assets/js/global-search.js`.
 
 ### Changed
+- Updated `docs/rollout/basic_municipality_rollout_phase.md` and `docs/rollout/remaining_municipality_rollout_phase.md` to explicitly enforce working **English (`EN`)**, **Filipino (`FIL`)**, and the municipality's own local regional dialect (e.g., **Ilocano `ILO`**, **Pangasinan `PAG`**, or **Kapampangan `PAM`**) across all rollout phases.
 - Bumped `sw.js` `CACHE_VERSION` to `v40` and verified weekly maintenance release (`https://betterrosales.org`).
 - Refreshed `data/news-headlines.json` via `scripts/sync-rosales-news.js` (`12` verified Google News Rosales, Pangasinan headlines).
 
