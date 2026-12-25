@@ -7077,7 +7077,7 @@ body.gis-fs-lock {
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #dc2626;
+  color: #0032a0;
   margin-bottom: 6px;
 }
 
@@ -7085,7 +7085,7 @@ body.gis-fs-lock {
   content: '';
   width: 24px;
   height: 2px;
-  background: #dc2626;
+  background: #0032a0;
   display: inline-block;
 }
 
@@ -7167,8 +7167,8 @@ body.gis-fs-lock {
   display: inline-block;
   padding: 2px 8px;
   border-radius: 999px;
-  background: #fee2e2;
-  color: #b91c1c;
+  background: #eff6ff;
+  color: #0032a0;
   font-size: 0.68rem;
   font-weight: 800;
   text-transform: uppercase;
@@ -7204,7 +7204,7 @@ body.gis-fs-lock {
   font-weight: 800;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: #dc2626;
+  color: #0032a0;
   text-decoration: none;
 }
 
@@ -7258,9 +7258,9 @@ body.gis-fs-lock {
 }
 
 .brgy-dest-row.is-active {
-  background: #fef2f2;
-  border-color: #fecaca;
-  color: #b91c1c;
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  color: #0032a0;
   font-weight: 700;
 }
 
@@ -7273,7 +7273,7 @@ body.gis-fs-lock {
 }
 
 .brgy-dest-row.is-active .brgy-dest-dot {
-  background: #dc2626;
+  background: #0032a0;
 }
 
 .brgy-exp-footer {
@@ -7288,19 +7288,19 @@ body.gis-fs-lock {
   width: 100%;
   padding: 11px 16px;
   border-radius: 999px;
-  background: #e11d48;
+  background: #0032a0;
   color: #ffffff !important;
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   text-decoration: none;
-  box-shadow: 0 6px 16px rgba(225, 29, 72, 0.28);
+  box-shadow: 0 6px 16px rgba(0, 50, 160, 0.24);
   transition: background-color 0.15s ease, transform 0.15s ease;
 }
 
 .brgy-all-btn:hover {
-  background: #be123c;
+  background: #002170;
   transform: translateY(-1px);
 }
 
@@ -7332,7 +7332,7 @@ body.gis-fs-lock {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: #e11d48;
+  color: #0032a0;
   font-weight: 800;
 }
 
@@ -7341,7 +7341,7 @@ body.gis-fs-lock {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #e11d48;
+  background: #0032a0;
 }
 
 .brgy-svg-map {
@@ -7366,11 +7366,11 @@ body.gis-fs-lock {
 }
 
 .brgy-svg-cell:hover path {
-  fill: #fca5a5;
+  fill: #93c5fd;
 }
 
 .brgy-svg-cell.is-active path {
-  fill: #e11d48;
+  fill: #0032a0;
 }
 
 .brgy-svg-labels {
@@ -7382,6 +7382,11 @@ body.gis-fs-lock {
   font-weight: 800;
   fill: #334155;
   letter-spacing: 0.02em;
+  transition: fill 0.15s ease;
+}
+
+.brgy-svg-label.is-active {
+  fill: #ffffff;
 }
 
 .brgy-svg-label--dense {

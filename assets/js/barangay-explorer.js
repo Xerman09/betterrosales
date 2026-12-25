@@ -47,6 +47,7 @@
     }
 
     const cellNodes = new Map();
+    const labelNodes = new Map();
     const activeBrgy =
       barangays.find((b) => /carmen west/i.test(b.name)) ||
       barangays.find((b) => /carmen east/i.test(b.name)) ||
@@ -108,6 +109,9 @@
       cellNodes.forEach((g, id) => {
         g.classList.toggle('is-active', id === brgy.id);
       });
+      labelNodes.forEach((lbl, id) => {
+        lbl.classList.toggle('is-active', id === brgy.id);
+      });
 
       selectDestination(brgy, 0);
     }
@@ -142,6 +146,7 @@
       }
       label.textContent = b.shortLabel.toUpperCase();
       labelsGroup.appendChild(label);
+      labelNodes.set(b.id, label);
 
       const showTip = () => {
         if (!tooltipEl) return;

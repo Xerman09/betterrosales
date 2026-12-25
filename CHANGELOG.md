@@ -50,6 +50,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - Refreshed `data/news-headlines.json` via `scripts/sync-rosales-news.js` (`12` verified Google News Rosales, Pangasinan headlines).
 
 ### Fixed
+- Replaced hardcoded red/crimson accent colors (`#e11d48`, `#dc2626`, `#b91c1c`, `#fee2e2`, `#fef2f2`, `#fecaca`, `#fca5a5`) in the **Explore by Barangay** (`#explore-by-barangay`) section (`assets/css/ui-enhancements.css`, `assets/js/barangay-explorer.js`, `sw.js` `v51`) with the BetterRosales civic blue palette (`#0032a0`, `#002170`, `#eff6ff`, `#bfdbfe`, `#93c5fd`) and switched the active SVG barangay label to `#ffffff` for crisp contrast.
 - Polished the **DPWH · Infrastructure** split panel and **Commission on Audit (COA) Reports** UI in `assets/css/ui-enhancements.css` (`8px` filter chips, left-accented active project cards, boxed category legend, tinted COA accordions, button-styled `.coa-link` CTAs, and top-accented `.coa-cov-item` KPI tiles; `sw.js` `v48`).
 - Removed duplicate orphaned `<section class="bexp-section" id="explore-by-barangay">` block from `index.html` (`sw.js` `v47`) so only the live interactive 37-barangay map (`#brgy-svg-map`) renders.
 - Removed `'unsafe-inline'` from CSP `script-src` in `vercel.json` and `react-app/vercel.json`, extracted remaining `.faq-question` `onclick` handlers into `assets/js/inline/faq-toggle.js`, and bumped `sw.js` to `v46`.
