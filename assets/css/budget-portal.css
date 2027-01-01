@@ -1316,6 +1316,79 @@
   margin-bottom: 1rem;
 }
 
+.bp-lgu-history-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.bp-lgu-card--span {
+  grid-column: 1 / -1;
+}
+
+.bp-lgu-card--partial {
+  border-color: #fde68a;
+  background: #fffdf5;
+}
+
+.bp-lgu-chart-card {
+  margin-bottom: 1rem;
+}
+
+.bp-gaa-years-strip {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.bp-gaa-year-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+  padding: 0.7rem 0.8rem;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  color: #0f172a;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.12s ease;
+}
+
+.bp-gaa-year-btn:hover {
+  border-color: #93c5fd;
+  background: #f8fbff;
+  transform: translateY(-1px);
+}
+
+.bp-gaa-year-btn.is-active {
+  border-color: #0032a0;
+  background: #eff6ff;
+  box-shadow: 0 0 0 1px #0032a0;
+}
+
+.bp-gaa-year-lbl {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #475569;
+}
+
+.bp-gaa-year-btn.is-active .bp-gaa-year-lbl {
+  color: #0032a0;
+}
+
+.bp-gaa-year-val {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: #0f172a;
+  font-variant-numeric: tabular-nums;
+}
+
 .bp-lgu-card {
   background: #ffffff;
   border: 1px solid #e2e8f0;
@@ -1676,8 +1749,12 @@
   .bp-charts-grid,
   .bp-districts-grid,
   .bp-lgu-grid,
+  .bp-lgu-history-grid,
   .bp-about-grid {
     grid-template-columns: 1fr;
+  }
+  .bp-gaa-years-strip {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
   .bp-map-split {
     grid-template-columns: 1fr;
@@ -1774,6 +1851,9 @@
   .bp-drawer-meta-list,
   .bp-district-metrics {
     grid-template-columns: 1fr;
+  }
+  .bp-gaa-years-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .bp-field {
     min-width: 100%;

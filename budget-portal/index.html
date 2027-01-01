@@ -686,34 +686,18 @@
 
       <!-- TAB 4: BUDGETS 2020–2026 -->
       <section id="bp-tab-gaa" class="bp-tab-panel" role="tabpanel" aria-labelledby="bp-tab-btn-gaa" hidden>
-        <!-- Section A: Verified LGU Rosales Municipal Budgets -->
+        <!-- Section A: Verified LGU Rosales Municipal Budgets (2020–2026) -->
         <div class="bp-section-head">
           <div>
-            <h2>Verified LGU Rosales Municipal Budgets</h2>
-            <p>Authoritative municipal appropriations declared operative by the Sangguniang Panlalawigan of Pangasinan.</p>
+            <h2>Verified LGU Rosales Municipal Budgets (2020–2026)</h2>
+            <p>Authoritative municipal appropriations declared operative by the Sangguniang Panlalawigan of Pangasinan (<code>pangasinan.gov.ph</code>).</p>
           </div>
           <a href="../budget/" class="bp-btn bp-btn--ghost">
             Full LGU Budget Breakdown <i class="bi bi-arrow-right" aria-hidden="true"></i>
           </a>
         </div>
 
-        <div class="bp-lgu-grid">
-          <article class="bp-lgu-card bp-lgu-card--featured">
-            <span class="bp-badge bp-badge--primary">FY 2026 · Annual Budget</span>
-            <strong class="bp-lgu-amount">₱394,277,410.97</strong>
-            <p class="bp-lgu-source">
-              <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
-              Pangasinan SP Res. No. 379-2026
-            </p>
-          </article>
-          <article class="bp-lgu-card">
-            <span class="bp-badge bp-badge--info">FY 2026 · Supplemental Budget No. 03</span>
-            <strong class="bp-lgu-amount">₱11,000,000.00</strong>
-            <p class="bp-lgu-source">
-              <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
-              Pangasinan SP Res. No. 1134-2026
-            </p>
-          </article>
+        <div class="bp-lgu-history-grid" aria-label="LGU Rosales verified budgets 2020 to 2026">
           <article class="bp-lgu-card">
             <span class="bp-badge bp-badge--neutral">FY 2020 · Annual Budget</span>
             <strong class="bp-lgu-amount">₱249,718,576.00</strong>
@@ -722,7 +706,65 @@
               Pangasinan SP Res. No. 261-2020
             </p>
           </article>
+          <article class="bp-lgu-card">
+            <span class="bp-badge bp-badge--neutral">FY 2021 · Annual Budget</span>
+            <strong class="bp-lgu-amount">₱246,011,727.88</strong>
+            <p class="bp-lgu-source">
+              <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
+              Pangasinan SP Operative Declaration
+            </p>
+          </article>
+          <article class="bp-lgu-card">
+            <span class="bp-badge bp-badge--info">FY 2022 · Annual Budget</span>
+            <strong class="bp-lgu-amount">₱311,321,849.00</strong>
+            <p class="bp-lgu-source">
+              <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
+              Pangasinan SP · + ₱33.40M Supp. No. 01
+            </p>
+          </article>
+          <article class="bp-lgu-card">
+            <span class="bp-badge bp-badge--info">FY 2023 · Annual Budget</span>
+            <strong class="bp-lgu-amount">₱282,048,554.00</strong>
+            <p class="bp-lgu-source">
+              <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
+              Pangasinan SP · + ₱34.49M Supp. Nos. 1, 4, 6
+            </p>
+          </article>
+          <article class="bp-lgu-card">
+            <span class="bp-badge bp-badge--info">FY 2024 · Annual Budget</span>
+            <strong class="bp-lgu-amount">₱299,270,362.00</strong>
+            <p class="bp-lgu-source">
+              <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
+              SP Res. No. 300-2024 · + ₱12.15M Supp. No. 01
+            </p>
+          </article>
+          <article class="bp-lgu-card bp-lgu-card--partial">
+            <span class="bp-badge bp-badge--warning">FY 2025 · Supplemental Nos. 01–03</span>
+            <strong class="bp-lgu-amount">₱33,074,665.77</strong>
+            <p class="bp-lgu-source">
+              <i class="bi bi-info-circle-fill" aria-hidden="true"></i>
+              SP Res. 684 / 801 / 803-2025 (Annual Budget PDF pending index)
+            </p>
+          </article>
+          <article class="bp-lgu-card bp-lgu-card--featured bp-lgu-card--span">
+            <span class="bp-badge bp-badge--primary">FY 2026 · Annual Budget (+ Supp. No. 03)</span>
+            <strong class="bp-lgu-amount">₱394,277,410.97</strong>
+            <p class="bp-lgu-source">
+              <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
+              SP Res. No. 379-2026 · + ₱11,000,000.00 Supplemental Budget No. 03 (SP Res. No. 1134-2026)
+            </p>
+          </article>
         </div>
+
+        <article class="bp-card bp-lgu-chart-card">
+          <div class="bp-card-head">
+            <h3>LGU Rosales Annual Budget Trend (FY 2020–2026)</h3>
+            <p>Verified Annual Budgets declared operative by the Sangguniang Panlalawigan of Pangasinan. FY 2025 shows verified Supplemental Budgets Nos. 01–03 only (Annual Budget resolution not yet indexed online).</p>
+          </div>
+          <div class="bp-chart-canvas-wrap bp-chart-canvas-wrap--sm">
+            <canvas id="bp-chart-lgu-history" aria-label="LGU Rosales verified annual budgets 2020 to 2026"></canvas>
+          </div>
+        </article>
 
         <div class="bp-context-strip" aria-label="Rosales municipal profile context">
           <span><i class="bi bi-people-fill" aria-hidden="true"></i> <strong>66,711</strong> Population (PSA 2020)</span>
@@ -734,9 +776,11 @@
         <div class="bp-section-head bp-section-head--spaced">
           <div>
             <h2>Enacted National GAA (2020–2026) Mentioning Rosales</h2>
-            <p>Live General Appropriations Act program search via <code>/api/v1/gaa/departments/{id}/programs</code> using strict keyset cursor pagination.</p>
+            <p>Click any fiscal year pill below or search live via <code>/api/v1/gaa/departments/{id}/programs</code>.</p>
           </div>
         </div>
+
+        <div class="bp-gaa-years-strip" id="bp-gaa-years-strip" role="group" aria-label="Enacted GAA yearly totals 2020 to 2026"></div>
 
         <div class="bp-gaa-controls">
           <div class="bp-field">

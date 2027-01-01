@@ -35,7 +35,7 @@
     gaaNextCursor: null,
     gaaRows: [],
     gaaLoading: false,
-    charts: { totals: null, groups: null, top10: null },
+    charts: { totals: null, groups: null, top10: null, lguHistory: null },
   };
 
   /* ------------------------------------------------------------------------
@@ -1592,7 +1592,113 @@
 
   /* ------------------------------------------------------------------------
      Phase 2.3: Tab 4 Enacted National GAA 2020–2026 (Keyset Cursor Pagination)
+     + Verified LGU Rosales 2020–2026 Trend Chart & 7-Year GAA Strip
      ------------------------------------------------------------------------ */
+  const GAA_YEARS = ['2020', '2021', '2022', '2023', '2024', '2025', '2026'];
+
+  function renderLguHistoryChart() {
+    const canvas = document.getElementById('bp-chart-lgu-history');
+    if (!canvas || typeof window.Chart !== 'function') return;
+    destroyChart('lguHistory');
+    state.charts.lguHistory = new window.Chart(canvas, {
+      type: 'bar',
+      data: {
+        labels: ['FY 2020', 'FY 2021', 'FY 2022', 'FY 2023', 'FY 2024', 'FY 2025*', 'FY 2026'],
+        datasets: [
+          {
+            label: 'Verified Annual Budget (PHP)',
+            data: [249718576, 246011727.88, 311321849, 282048554, 299270362, null, 394277410.97],
+            backgroundColor: '#0032a0',
+            borderRadius: 8,
+            maxBarThickness: 54,
+          },
+          {
+            label: 'Verified Supplemental Budgets (PHP)',
+            data: [null, null, 33400000, 34493451.17, 12154449.59, 33074665.77, 11000000],
+            backgroundColor: '#f59e0b',
+            borderRadius: 8,
+            maxBarThickness: 54,
+          },
+        ],
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          tooltip: {
+            callbacks: {
+              label: function (ctx) {
+                if (ctx.raw === null || ctx.raw === undefined) return '';
+                return ctx.dataset.label + ': ' + formatPHP(ctx.raw);
+              },
+            },
+          },
+        },
+        scales: {
+          x: { stacked: true },
+          y: {
+            stacked: true,
+            beginAtZero: true,
+            ticks: {
+              callback: function (v) { return formatCompactPHP(v); },
+            },
+          },
+        },
+      },
+    });
+  }
+
+  async function loadGaaYearStrip() {
+    const strip = document.getElementById('bp-gaa-years-strip');
+    const deptEl = document.getElementById('bp-gaa-dept');
+    const yearEl = document.getElementById('bp-gaa-year');
+    const queryEl = document.getElementById('bp-gaa-query');
+    if (!strip) return;
+
+    const deptId = deptEl ? deptEl.value : '18';
+    const selectedYear = yearEl ? yearEl.value : '';
+    const q = queryEl ? queryEl.value.trim() : 'Rosales';
+
+    clearNode(strip);
+    const buttons = {};
+    GAA_YEARS.forEach(function (y) {
+      const valNode = el('strong', { className: 'bp-gaa-year-val', textContent: '…' });
+      const btn = el('button', {
+        type: 'button',
+        className: 'bp-gaa-year-btn' + (selectedYear === y ? ' is-active' : ''),
+        'data-year': y,
+        onClick: function () {
+          if (yearEl) yearEl.value = y;
+          strip.querySelectorAll('.bp-gaa-year-btn').forEach(function (b) {
+            b.classList.toggle('is-active', b.getAttribute('data-year') === y);
+          });
+          loadGaaPrograms(false);
+        },
+      }, [
+        el('span', { className: 'bp-gaa-year-lbl', textContent: 'FY ' + y }),
+        valNode,
+      ]);
+      buttons[y] = valNode;
+      strip.appendChild(btn);
+    });
+
+    await Promise.all(
+      GAA_YEARS.map(async function (y) {
+        try {
+          const params = new URLSearchParams();
+          if (q) params.set('q', q);
+          params.set('year', y);
+          params.set('limit', '1');
+          const url = API_BASE + '/gaa/departments/' + encodeURIComponent(deptId) + '/programs?' + params.toString();
+          const json = await fetchJSON(url, 12000);
+          const amt = json && json.meta ? json.meta.matched_amount : null;
+          buttons[y].textContent = amt !== null && amt !== undefined ? formatCompactPHP(amt) : '—';
+        } catch (_) {
+          buttons[y].textContent = '—';
+        }
+      })
+    );
+  }
   async function loadGaaDepartments() {
     if (state.gaaDeptsLoaded) return;
     const select = document.getElementById('bp-gaa-dept');
@@ -1761,8 +1867,10 @@
   }
 
   function initGaaTab() {
+    renderLguHistoryChart();
     loadGaaDepartments();
     if (!state.gaaLoaded) {
+      loadGaaYearStrip();
       loadGaaPrograms(false);
     }
   }
@@ -1775,19 +1883,30 @@
     const loadMoreBtn = document.getElementById('bp-gaa-load-more');
     const retryBtn = document.getElementById('bp-gaa-retry');
 
-    if (deptEl) deptEl.addEventListener('change', function () { loadGaaPrograms(false); });
-    if (yearEl) yearEl.addEventListener('change', function () { loadGaaPrograms(false); });
-    if (searchBtn) searchBtn.addEventListener('click', function () { loadGaaPrograms(false); });
+    if (deptEl) deptEl.addEventListener('change', function () { loadGaaYearStrip(); loadGaaPrograms(false); });
+    if (yearEl) {
+      yearEl.addEventListener('change', function () {
+        const strip = document.getElementById('bp-gaa-years-strip');
+        if (strip) {
+          strip.querySelectorAll('.bp-gaa-year-btn').forEach(function (b) {
+            b.classList.toggle('is-active', b.getAttribute('data-year') === yearEl.value);
+          });
+        }
+        loadGaaPrograms(false);
+      });
+    }
+    if (searchBtn) searchBtn.addEventListener('click', function () { loadGaaYearStrip(); loadGaaPrograms(false); });
     if (queryEl) {
       queryEl.addEventListener('keydown', function (e) {
         if (e.key === 'Enter') {
           e.preventDefault();
+          loadGaaYearStrip();
           loadGaaPrograms(false);
         }
       });
     }
     if (loadMoreBtn) loadMoreBtn.addEventListener('click', function () { loadGaaPrograms(true); });
-    if (retryBtn) retryBtn.addEventListener('click', function () { loadGaaPrograms(false); });
+    if (retryBtn) retryBtn.addEventListener('click', function () { loadGaaYearStrip(); loadGaaPrograms(false); });
   }
 
   window.__bpLoadMap = loadMapProjects;
