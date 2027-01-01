@@ -3,7 +3,7 @@
  * Enterprise-grade PWA with versioned caching, runtime strategies, and offline resilience.
  */
 
-var CACHE_VERSION = 'v68';
+var CACHE_VERSION = 'v69';
 var STATIC_CACHE = 'betterrosales-static-' + CACHE_VERSION;
 var RUNTIME_CACHE = 'betterrosales-runtime-' + CACHE_VERSION;
 var OFFLINE_URL = '/offline.html';
@@ -14,6 +14,7 @@ var PRECACHE_URLS = [
   '/offline.html',
   '/assets/css/style.css',
   '/assets/css/ui-enhancements.css',
+  '/assets/css/budget-portal.css',
   '/assets/css/responsive.css',
   '/assets/css/footer.css',
   '/assets/css/accessibility.css',
@@ -24,6 +25,7 @@ var PRECACHE_URLS = [
   '/assets/js/accessibility-bar.js',
   '/assets/js/civic-chatbot.js',
   '/assets/js/population-trends.js',
+  '/assets/js/budget-portal.js',
   '/assets/js/translations.js',
   '/assets/js/info-bar.js',
   '/assets/images/logo/better-solano-logo.svg',
