@@ -36,6 +36,7 @@
     { cat: 'pages', title: 'Explore by Barangay (37 Barangays Map)', sub: 'Click any Rosales barangay polygon to explore local landmarks & facilities', url: '#explore-by-barangay' },
     { cat: 'pages', title: 'Government Structure & Officials', sub: 'Executive Branch, Sangguniang Bayan, 17 Offices & 37 Barangays', url: 'government/' },
     { cat: 'pages', title: 'Budget & Financial Transparency', sub: 'FY 2026 appropriations (₱394.28M), COA & DPWH records', url: 'budget/' },
+    { cat: 'pages', title: 'Budget Transparency Portal (2020–2027)', sub: 'Live FY 2027 NEP vs. House Bill 10858 DPWH projects, map, charts & GAA 2020–2026', url: 'budget-portal/' },
     { cat: 'pages', title: 'Municipal Ordinances & Resolutions', sub: 'Verified 2023–2026 Sangguniang Bayan legislation', url: 'legislative/' },
     { cat: 'pages', title: 'Municipal Statistics & Demographics', sub: 'PSA 2020 Census (66,711), 37 barangays, 66.39 km², 1st Class', url: 'statistics/' },
     { cat: 'pages', title: 'Contact, Office Hours & Citizen Feedback', sub: 'The Presidencia (Mon–Fri 8AM–5PM), hotlines & correction form', url: 'contact/' },
