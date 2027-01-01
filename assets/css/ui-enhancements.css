@@ -9401,6 +9401,116 @@ body.gis-fs-lock {
   }
 }
 
+.about-init-section {
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+}
+
+.about-init-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) auto;
+  gap: 24px;
+  align-items: center;
+  padding: 28px 32px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #061844 0%, #0032a0 65%, #1d4ed8 100%);
+  color: #ffffff;
+  box-shadow: 0 16px 36px rgba(6, 24, 68, 0.18);
+}
+
+.about-init-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(250, 204, 21, 0.18);
+  border: 1px solid rgba(250, 204, 21, 0.42);
+  color: #fde047;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+
+.about-init-body h2 {
+  margin: 0 0 8px;
+  font-size: 1.38rem;
+  color: #ffffff;
+}
+
+.about-init-body p {
+  margin: 0 0 14px;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.about-init-sources {
+  font-size: 0.77rem;
+  font-weight: 600;
+  color: rgba(226, 232, 240, 0.9);
+}
+
+.about-init-sources i {
+  color: #facc15;
+  margin-right: 4px;
+}
+
+.about-init-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 220px;
+}
+
+.about-init-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.about-init-btn--gold {
+  background: #facc15;
+  color: #061844 !important;
+}
+
+.about-init-btn--gold:hover {
+  background: #fde047;
+  transform: translateY(-1px);
+}
+
+.about-init-btn--ghost {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: #ffffff !important;
+}
+
+.about-init-btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 860px) {
+  .about-init-card {
+    grid-template-columns: 1fr;
+    padding: 24px 20px;
+  }
+
+  .about-init-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+}
+
 @media (max-width: 480px) {
   .brc-root {
     right: 14px;
