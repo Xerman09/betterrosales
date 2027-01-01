@@ -8014,21 +8014,31 @@ body.gis-fs-lock {
 }
 
 .about-tl-item:nth-child(6) .about-tl-card {
+  background: linear-gradient(135deg, #ffffff 0%, #ecfeff 100%);
+  border-color: #a5f3fc;
+}
+
+.about-tl-item:nth-child(6) .about-tl-year {
+  background: #cffafe;
+  color: #0e7490;
+}
+
+.about-tl-item:last-child .about-tl-card {
   background: linear-gradient(135deg, #061844 0%, #0032a0 100%);
   border-color: #0032a0;
   color: #ffffff;
 }
 
-.about-tl-item:nth-child(6) .about-tl-year {
+.about-tl-item:last-child .about-tl-year {
   background: rgba(242, 201, 29, 0.2);
   color: #fde047;
 }
 
-.about-tl-item:nth-child(6) .about-tl-card h3 {
+.about-tl-item:last-child .about-tl-card h3 {
   color: #ffffff;
 }
 
-.about-tl-item:nth-child(6) .about-tl-card p {
+.about-tl-item:last-child .about-tl-card p {
   color: rgba(255, 255, 255, 0.88);
 }
 
