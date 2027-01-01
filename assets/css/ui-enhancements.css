@@ -9307,6 +9307,100 @@ body.gis-fs-lock {
   }
 }
 
+.about-econ-section {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.about-econ-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.about-econ-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 16px;
+  background: linear-gradient(160deg, #ffffff 0%, #f8fafc 100%);
+  border: 1px solid #e2e8f0;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.about-econ-card:hover {
+  transform: translateY(-3px);
+  border-color: #bfdbfe;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.06);
+}
+
+.about-econ-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.about-econ-ico {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.about-econ-ico--amber { background: #fef3c7; color: #b45309; }
+.about-econ-ico--blue { background: #eff6ff; color: #0032a0; }
+.about-econ-ico--rose { background: #fff1f2; color: #be123c; }
+.about-econ-ico--emerald { background: #ecfdf5; color: #047857; }
+
+.about-econ-pill {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #334155;
+  font-size: 0.7rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.about-econ-card h3 {
+  margin: 0 0 6px;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.3;
+}
+
+.about-econ-card p {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.58;
+  color: #475569;
+}
+
+.about-econ-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+@media (max-width: 1024px) {
+  .about-econ-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .about-econ-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 480px) {
   .brc-root {
     right: 14px;

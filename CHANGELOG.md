@@ -5,6 +5,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 ## [Unreleased]
 
 ### Added
+- **Festivals, Local Economy & OTOP Highlights Section on `/about/`** (`about/index.html`, `assets/css/ui-enhancements.css`): added `#economy-festivals` highlighting the June 13 Patronal Fiesta, November 28 Founding Anniversary, Carmen *Tinapa* (OTOP) & *Tupig*, and agribusiness/commercial economy with links to `/tourism/` and `/statistics/`.
 - **Geographic Boundaries & How to Get Here Section on `/about/`** (`about/index.html`, `assets/css/ui-enhancements.css`): added `#boundaries-access` with a 4-direction neighboring municipality compass (Villasis, Balungao, Cuyapo, Santo Tomas) paired with a TPLEX, Carmen Bus Hub, and Poblacion access card linking to `#gis-directory`.
 - **Municipal Mandate, Vision & Official Charter Section on `/about/`** (`about/index.html`, `assets/css/ui-enhancements.css`): added `#vision-mission` presenting Rosales's verified CLUP CY 2017–2026 (SP Res. No. 69-2019), RA 7160 / RA 11032 statutory mandate, and MPDO/Presidencia Citizen's Charter access link.
 - **Civic Chatbot Security Hardening** (`assets/js/civic-chatbot.js`, `sw.js` `v65`): eliminated `innerHTML` for all user-supplied text (DOM `textContent` nodes only), added strict URL scheme allowlisting (`isSafeUrl` blocking `javascript:`, `data:`, `vbscript:`, and `//`), enforced `240`-char input truncation & control-character stripping, added a `400ms` send cooldown and `50`-message DOM pruning cap to prevent spam/memory bloat, and bumped `sw.js` to `v65`.
