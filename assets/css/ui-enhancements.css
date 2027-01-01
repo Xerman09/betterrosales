@@ -7983,7 +7983,7 @@ body.gis-fs-lock {
   display: inline-flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 8px;
+  gap: 5px;
   margin-top: 20px;
   padding: 6px;
   border-radius: 999px;
@@ -7998,10 +7998,10 @@ body.gis-fs-lock {
   border: 1px solid transparent;
   background: transparent;
   color: rgba(226, 232, 240, 0.92);
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
-  padding: 6px 13px;
+  padding: 5px 11px;
   border-radius: 999px;
   cursor: pointer;
   transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
@@ -8201,7 +8201,7 @@ body.gis-fs-lock {
   color: #facc15;
 }
 
-.about-tl-item:nth-child(1) .about-tl-card {
+.about-tl-item:nth-child(6n + 1) .about-tl-card {
   background: linear-gradient(160deg, #ffffff 0%, #f1f6ff 100%);
   box-shadow:
     inset 0 4px 0 #1d4ed8,
@@ -8209,7 +8209,7 @@ body.gis-fs-lock {
     0 2px 6px rgba(2, 8, 28, 0.12);
 }
 
-.about-tl-item:nth-child(2) .about-tl-card {
+.about-tl-item:nth-child(6n + 2) .about-tl-card {
   background: linear-gradient(160deg, #ffffff 0%, #f0f9ff 100%);
   box-shadow:
     inset 0 4px 0 #0284c7,
@@ -8217,17 +8217,17 @@ body.gis-fs-lock {
     0 2px 6px rgba(2, 8, 28, 0.12);
 }
 
-.about-tl-item:nth-child(2) .about-tl-year {
+.about-tl-item:nth-child(6n + 2) .about-tl-year {
   background: #e0f2fe;
   color: #0369a1;
   border-color: #7dd3fc;
 }
 
-.about-tl-item:nth-child(2) .about-tl-meta i {
+.about-tl-item:nth-child(6n + 2) .about-tl-meta i {
   color: #0284c7;
 }
 
-.about-tl-item:nth-child(3) .about-tl-card {
+.about-tl-item:nth-child(6n + 3) .about-tl-card {
   background: linear-gradient(160deg, #ffffff 0%, #fffbeb 100%);
   box-shadow:
     inset 0 4px 0 #d97706,
@@ -8235,17 +8235,17 @@ body.gis-fs-lock {
     0 2px 6px rgba(2, 8, 28, 0.12);
 }
 
-.about-tl-item:nth-child(3) .about-tl-year {
+.about-tl-item:nth-child(6n + 3) .about-tl-year {
   background: #fef3c7;
   color: #78350f;
   border: 1px solid #f59e0b;
 }
 
-.about-tl-item:nth-child(3) .about-tl-meta i {
+.about-tl-item:nth-child(6n + 3) .about-tl-meta i {
   color: #b45309;
 }
 
-.about-tl-item:nth-child(4) .about-tl-card {
+.about-tl-item:nth-child(6n + 4) .about-tl-card {
   background: linear-gradient(160deg, #ffffff 0%, #ecfdf5 100%);
   box-shadow:
     inset 0 4px 0 #059669,
@@ -8253,17 +8253,17 @@ body.gis-fs-lock {
     0 2px 6px rgba(2, 8, 28, 0.12);
 }
 
-.about-tl-item:nth-child(4) .about-tl-year {
+.about-tl-item:nth-child(6n + 4) .about-tl-year {
   background: #d1fae5;
   color: #065f46;
   border: 1px solid #6ee7b7;
 }
 
-.about-tl-item:nth-child(4) .about-tl-meta i {
+.about-tl-item:nth-child(6n + 4) .about-tl-meta i {
   color: #059669;
 }
 
-.about-tl-item:nth-child(5) .about-tl-card {
+.about-tl-item:nth-child(6n + 5) .about-tl-card {
   background: linear-gradient(160deg, #ffffff 0%, #eef2ff 100%);
   box-shadow:
     inset 0 4px 0 #4f46e5,
@@ -8271,17 +8271,17 @@ body.gis-fs-lock {
     0 2px 6px rgba(2, 8, 28, 0.12);
 }
 
-.about-tl-item:nth-child(5) .about-tl-year {
+.about-tl-item:nth-child(6n + 5) .about-tl-year {
   background: #e0e7ff;
   color: #3730a3;
   border: 1px solid #a5b4fc;
 }
 
-.about-tl-item:nth-child(5) .about-tl-meta i {
+.about-tl-item:nth-child(6n + 5) .about-tl-meta i {
   color: #4f46e5;
 }
 
-.about-tl-item:nth-child(6) .about-tl-card {
+.about-tl-item:nth-child(6n + 6) .about-tl-card {
   background: linear-gradient(160deg, #ffffff 0%, #ecfeff 100%);
   box-shadow:
     inset 0 4px 0 #0891b2,
@@ -8289,13 +8289,13 @@ body.gis-fs-lock {
     0 2px 6px rgba(2, 8, 28, 0.12);
 }
 
-.about-tl-item:nth-child(6) .about-tl-year {
+.about-tl-item:nth-child(6n + 6) .about-tl-year {
   background: #cffafe;
   color: #155e75;
   border: 1px solid #67e8f9;
 }
 
-.about-tl-item:nth-child(6) .about-tl-meta i {
+.about-tl-item:nth-child(6n + 6) .about-tl-meta i {
   color: #0891b2;
 }
 
