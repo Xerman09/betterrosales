@@ -561,6 +561,327 @@
     });
   }
 
+  /* ------------------------------------------------------------------------
+     Phase 1.2: Interactive Leaflet Map & Project Detail Drawer
+     ------------------------------------------------------------------------ */
+  function markerColorForGroup(group) {
+    switch (group) {
+      case 'house_only': return '#7c3aed';
+      case 'nep_only': return '#dc2626';
+      case 'increased': return '#059669';
+      case 'decreased': return '#d97706';
+      case 'scope_review': return '#0284c7';
+      default: return '#0032a0';
+    }
+  }
+
+  function ensureLeafletMap() {
+    const mapEl = document.getElementById('bp-leaflet-map');
+    if (!mapEl) return null;
+    if (!window.L) {
+      clearNode(mapEl);
+      mapEl.appendChild(
+        el('div', { className: 'bp-loading-card' }, [
+          'Map library unavailable. ',
+          el('a', {
+            href: 'https://www.openstreetmap.org/?mlat=15.8944&mlon=120.6328#map=12/15.8944/120.6328',
+            target: '_blank',
+            rel: 'noopener noreferrer',
+            textContent: 'Open Rosales in OpenStreetMap',
+          }),
+        ])
+      );
+      return null;
+    }
+    if (!state.leafletMap) {
+      state.leafletMap = window.L.map(mapEl, { scrollWheelZoom: true }).setView(ROSALES_CENTER, 12);
+      window.L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 18,
+        attribution: '&copy; OpenStreetMap contributors',
+      }).addTo(state.leafletMap);
+      state.leafletLayer = window.L.layerGroup().addTo(state.leafletMap);
+    }
+    window.setTimeout(function () {
+      if (state.leafletMap) state.leafletMap.invalidateSize();
+    }, 80);
+    return state.leafletMap;
+  }
+
+  async function loadMapProjects() {
+    const mapList = document.getElementById('bp-map-list');
+    const countBadge = document.getElementById('bp-map-count');
+    const map = ensureLeafletMap();
+
+    if (state.mapLoadedScope === state.scope && state.mapRows.length >= 0 && state.mapLoadedScope !== null) {
+      if (map) map.invalidateSize();
+      return;
+    }
+
+    if (mapList) {
+      clearNode(mapList);
+      mapList.appendChild(
+        el('div', { className: 'bp-loading-cell' }, [
+          el('span', { className: 'bp-spinner', 'aria-hidden': 'true' }),
+          'Loading geotagged projects…',
+        ])
+      );
+    }
+
+    try {
+      const url = buildProjectsUrl({ hasCoordinates: true, limit: 200, offset: 0 });
+      const json = await fetchJSON(url, 15000);
+      const rows = (json && json.data && Array.isArray(json.data.rows)) ? json.data.rows : [];
+      state.mapRows = rows.filter(function (r) {
+        return typeof r.lat === 'number' && typeof r.lon === 'number' && Number.isFinite(r.lat) && Number.isFinite(r.lon);
+      });
+      state.mapLoadedScope = state.scope;
+
+      if (countBadge) {
+        countBadge.textContent = state.mapRows.length + (state.mapRows.length === 1 ? ' pin' : ' pins');
+      }
+      if (state.leafletLayer) state.leafletLayer.clearLayers();
+      if (mapList) clearNode(mapList);
+
+      if (!state.mapRows.length) {
+        if (mapList) {
+          mapList.appendChild(
+            el('div', {
+              className: 'bp-loading-cell',
+              textContent: 'No geotagged projects returned for this scope.',
+            })
+          );
+        }
+        if (map) map.setView(ROSALES_CENTER, 12);
+        return;
+      }
+
+      const bounds = [];
+      state.mapRows.forEach(function (row) {
+        const latlng = [row.lat, row.lon];
+        bounds.push(latlng);
+        const house = row.hgab3_php !== undefined && row.hgab3_php !== null ? row.hgab3_php : row.house_php;
+        const amountLabel = house ? formatCompactPHP(house) : formatCompactPHP(row.nep_php);
+
+        let marker = null;
+        if (map && state.leafletLayer && window.L) {
+          marker = window.L.circleMarker(latlng, {
+            radius: 8,
+            fillColor: markerColorForGroup(row.bridge_group),
+            color: '#ffffff',
+            weight: 2,
+            opacity: 1,
+            fillOpacity: 0.9,
+          }).addTo(state.leafletLayer);
+
+          const popupEl = el('div', null, [
+            el('strong', { textContent: row.title || 'DPWH Project' }),
+            el('div', { textContent: (row.status_label || 'FY 2027') + ' · ' + amountLabel }),
+            el('button', {
+              type: 'button',
+              className: 'bp-btn bp-btn--primary',
+              style: 'margin-top:6px;padding:4px 8px;font-size:12px;',
+              textContent: 'Inspect Details',
+              onClick: function () { openProjectDetail(row); },
+            }),
+          ]);
+          marker.bindPopup(popupEl);
+        }
+
+        if (mapList) {
+          const item = el('button', {
+            type: 'button',
+            className: 'bp-map-item',
+            role: 'listitem',
+            onClick: function () {
+              if (map) {
+                map.setView(latlng, 14, { animate: true });
+                if (marker) marker.openPopup();
+              }
+              openProjectDetail(row);
+            },
+          }, [
+            el('span', { className: 'bp-map-item-title', textContent: row.title || 'Untitled Project' }),
+            el('span', { className: 'bp-map-item-meta' }, [
+              el('span', { textContent: row.status_label || row.bridge_group || 'FY 2027' }),
+              el('strong', { textContent: amountLabel }),
+            ]),
+          ]);
+          mapList.appendChild(item);
+        }
+      });
+
+      if (map && bounds.length) {
+        map.fitBounds(bounds, { padding: [36, 36], maxZoom: 14 });
+      }
+    } catch (err) {
+      if (mapList) {
+        clearNode(mapList);
+        mapList.appendChild(
+          el('div', {
+            className: 'bp-loading-cell',
+            textContent: 'Could not load map pins (' + (err && err.message ? err.message : 'Network error') + ').',
+          })
+        );
+      }
+    }
+  }
+
+  function closeProjectDetail() {
+    const drawer = document.getElementById('bp-detail-drawer');
+    const backdrop = document.getElementById('bp-detail-backdrop');
+    if (drawer) drawer.hidden = true;
+    if (backdrop) backdrop.hidden = true;
+  }
+
+  function renderDrawerContent(data, isLoading) {
+    const body = document.getElementById('bp-drawer-body');
+    const titleEl = document.getElementById('bp-drawer-title');
+    const statusEl = document.getElementById('bp-drawer-status');
+    if (!body) return;
+    clearNode(body);
+
+    if (titleEl) titleEl.textContent = data.title || 'FY 2027 Project Details';
+    if (statusEl) {
+      statusEl.className = 'bp-badge ' + badgeClassForGroup(data.bridge_group);
+      statusEl.textContent = data.status_label || data.group_label || 'FY 2027 Project';
+    }
+
+    const nep = data.nep_php;
+    const house = data.hgab3_php !== undefined && data.hgab3_php !== null ? data.hgab3_php : data.house_php;
+    const delta = typeof data.delta_php === 'number' ? data.delta_php : ((house || 0) - (nep || 0));
+
+    body.appendChild(
+      el('div', { className: 'bp-drawer-amounts' }, [
+        el('div', { className: 'bp-drawer-amount-box' }, [
+          el('span', { textContent: 'NEP FY 2027' }),
+          el('strong', { textContent: formatPHP(nep) }),
+        ]),
+        el('div', { className: 'bp-drawer-amount-box' }, [
+          el('span', { textContent: 'House Bill 10858' }),
+          el('strong', { textContent: formatPHP(house) }),
+        ]),
+        el('div', { className: 'bp-drawer-amount-box' }, [
+          el('span', { textContent: 'Delta' }),
+          el('strong', {
+            className: delta > 0 ? 'bp-delta-pos' : (delta < 0 ? 'bp-delta-neg' : 'bp-delta-zero'),
+            textContent: (delta > 0 ? '+' : (delta < 0 ? '-' : '')) + formatPHP(Math.abs(delta)),
+          }),
+        ]),
+      ])
+    );
+
+    const metaPairs = [
+      ['Implementing Office', data.office || 'DPWH'],
+      ['Region', data.region || 'Region I'],
+      ['Program', data.program || '—'],
+      ['PAP / Sub-Program', data.pap || '—'],
+      ['Comparison Group', data.group_label || data.bridge_group || '—'],
+      ['Record ID', data.id || '—'],
+    ];
+
+    const dl = el('dl', { className: 'bp-drawer-meta-list' });
+    metaPairs.forEach(function (pair) {
+      dl.appendChild(
+        el('div', { className: 'bp-drawer-meta-item' }, [
+          el('dt', { textContent: pair[0] }),
+          el('dd', { textContent: pair[1] }),
+        ])
+      );
+    });
+    body.appendChild(dl);
+
+    if (typeof data.lat === 'number' && typeof data.lon === 'number') {
+      const gmaps = safeExternalUrl('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(data.lat + ',' + data.lon));
+      body.appendChild(
+        el('div', { className: 'bp-callout bp-callout--info' }, [
+          el('i', { className: 'bi bi-geo-alt-fill', 'aria-hidden': 'true' }),
+          el('div', null, [
+            el('strong', { textContent: 'GPS Coordinates: ' }),
+            document.createTextNode(data.lat.toFixed(5) + ', ' + data.lon.toFixed(5) + ' '),
+            gmaps ? el('a', { href: gmaps, target: '_blank', rel: 'noopener noreferrer', textContent: '(Open in Google Maps)' }) : null,
+          ]),
+        ])
+      );
+    }
+
+    if (isLoading) {
+      body.appendChild(
+        el('div', { className: 'bp-loading-cell' }, [
+          el('span', { className: 'bp-spinner', 'aria-hidden': 'true' }),
+          'Fetching verified PDF page citations…',
+        ])
+      );
+      return;
+    }
+
+    const linksWrap = el('div', { className: 'bp-drawer-links' });
+    const pdf = data.pdf_url || {};
+    const linkDefs = [
+      { url: pdf.nep, label: 'Official NEP FY 2027 PDF' + (data.nep_page ? ' (Page ' + data.nep_page + ')' : '') },
+      { url: pdf.hgab3, label: 'House Bill 10858 — 3rd Reading PDF' + (data.hgab3_page ? ' (Page ' + data.hgab3_page + ')' : '') },
+      { url: pdf.hgab2 && pdf.hgab2 !== pdf.hgab3 ? pdf.hgab2 : null, label: 'House Bill 10858 — 2nd Reading PDF' + (data.hgab2_page ? ' (Page ' + data.hgab2_page + ')' : '') },
+      { url: data.url, label: 'View Record on BetterGov.ph' },
+    ];
+
+    linkDefs.forEach(function (item) {
+      const safe = safeExternalUrl(item.url);
+      if (!safe) return;
+      linksWrap.appendChild(
+        el('a', {
+          href: safe,
+          target: '_blank',
+          rel: 'noopener noreferrer',
+          className: 'bp-btn bp-btn--ghost',
+        }, [
+          el('i', { className: 'bi bi-file-earmark-pdf', 'aria-hidden': 'true' }),
+          item.label,
+          el('i', { className: 'bi bi-box-arrow-up-right', 'aria-hidden': 'true' }),
+        ])
+      );
+    });
+
+    if (linksWrap.childNodes.length) {
+      body.appendChild(el('h3', { style: 'margin:0;font-size:0.92rem;color:#0f172a;', textContent: 'Official Source Documents' }));
+      body.appendChild(linksWrap);
+    }
+  }
+
+  async function openProjectDetail(row) {
+    const drawer = document.getElementById('bp-detail-drawer');
+    const backdrop = document.getElementById('bp-detail-backdrop');
+    if (drawer) drawer.hidden = false;
+    if (backdrop) backdrop.hidden = false;
+
+    renderDrawerContent(row, true);
+
+    if (!row || !row.id) {
+      renderDrawerContent(row || {}, false);
+      return;
+    }
+
+    try {
+      const url = API_BASE + '/hgab/2027/datasets/dpwh/projects/' + encodeURIComponent(row.id);
+      const json = await fetchJSON(url, 15000);
+      const detail = (json && json.data) ? json.data : row;
+      renderDrawerContent(detail, false);
+    } catch (_) {
+      renderDrawerContent(row, false);
+    }
+  }
+
+  function initDrawer() {
+    const closeBtn = document.getElementById('bp-drawer-close');
+    const backdrop = document.getElementById('bp-detail-backdrop');
+    if (closeBtn) closeBtn.addEventListener('click', closeProjectDetail);
+    if (backdrop) backdrop.addEventListener('click', closeProjectDetail);
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeProjectDetail();
+    });
+  }
+
+  window.__bpLoadMap = loadMapProjects;
+  window.__bpOpenProjectDetail = openProjectDetail;
+
   /* Expose shared helpers/state for subsequent modular extensions */
   window.__bp = {
     API_BASE: API_BASE,
@@ -583,6 +904,7 @@
   document.addEventListener('DOMContentLoaded', function () {
     initTabs();
     initProjectsControls();
+    initDrawer();
     updateScopeNotice();
     loadProjects();
   });
