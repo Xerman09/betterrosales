@@ -26,6 +26,7 @@ const dirs = [
   'accessibility',
   'assets',
   'budget',
+  'budget-portal',
   'contact',
   'data',
   'faq',

@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8777S9SP9X"></script>
+  <script defer src="../assets/js/gtag-init.js"></script>
+  <title>Rosales Budget Transparency Portal (2020–2027) | BetterRosales</title>
+  <meta name="description"
+    content="Explore live FY 2027 NEP vs. House Bill 10858 DPWH projects, GAA 2020–2026 allocations, and verified LGU Rosales municipal budgets in Pangasinan." />
+  <meta name="author" content="BetterRosales Team" />
+  <meta name="keywords"
+    content="Rosales budget transparency portal, FY 2027 NEP, House Bill 10858, DPWH Pangasinan 3rd DEO, GAA 2020-2026, LGU Rosales budget, BetterGov Budget API" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow" />
+  <link rel="canonical" href="https://betterrosales.org/budget-portal/" />
+
+  <!-- Multilingual Alternates (Hreflang) -->
+  <link rel="alternate" hreflang="en" href="https://betterrosales.org/budget-portal/" />
+  <link rel="alternate" hreflang="fil" href="https://betterrosales.org/budget-portal/?lang=fil" />
+  <link rel="alternate" hreflang="ilo" href="https://betterrosales.org/budget-portal/?lang=ilo" />
+  <link rel="alternate" hreflang="x-default" href="https://betterrosales.org/budget-portal/" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://betterrosales.org/budget-portal/" />
+  <meta property="og:title" content="Rosales Budget Transparency Portal (2020–2027) | BetterRosales" />
+  <meta property="og:description"
+    content="Explore live FY 2027 NEP vs. House Bill 10858 DPWH projects, GAA 2020–2026 allocations, and verified LGU Rosales municipal budgets in Pangasinan." />
+  <meta property="og:image" content="https://betterrosales.org/assets/images/banners/opengraph.png" />
+  <meta property="og:image:secure_url" content="https://betterrosales.org/assets/images/banners/opengraph.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="Rosales Budget Transparency Portal (2020–2027) — BetterRosales" />
+  <meta property="og:locale" content="en_PH" />
+  <meta property="og:locale:alternate" content="tl_PH" />
+  <meta property="og:site_name" content="BetterRosales.org" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://betterrosales.org/budget-portal/" />
+  <meta name="twitter:title" content="Rosales Budget Transparency Portal (2020–2027) | BetterRosales" />
+  <meta name="twitter:description"
+    content="Explore live FY 2027 NEP vs. House Bill 10858 DPWH projects, GAA 2020–2026 allocations, and verified LGU Rosales municipal budgets in Pangasinan." />
+  <meta name="twitter:image" content="https://betterrosales.org/assets/images/banners/opengraph.png" />
+  <meta name="twitter:image:alt" content="Rosales Budget Transparency Portal (2020–2027) — BetterRosales" />
+
+  <!-- Local Geo & PWA Meta -->
+  <meta name="geo.region" content="PH-PAN" />
+  <meta name="geo.placename" content="Rosales, Pangasinan" />
+  <meta name="geo.position" content="15.8944;120.6328" />
+  <meta name="ICBM" content="15.8944, 120.6328" />
+  <meta name="theme-color" content="#0032a0" />
+  <meta name="msapplication-TileColor" content="#0032a0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="BetterRosales" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+
+  <!-- Structured Data (Schema.org JSON-LD) -->
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://betterrosales.org/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Budget & Financial Transparency",
+                "item": "https://betterrosales.org/budget/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Budget Transparency Portal (2020–2027)",
+                "item": "https://betterrosales.org/budget-portal/"
+              }
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://betterrosales.org/budget-portal/#webpage",
+            "url": "https://betterrosales.org/budget-portal/",
+            "name": "Rosales Budget Transparency Portal (2020–2027) | BetterRosales",
+            "description": "Explore live FY 2027 NEP vs. House Bill 10858 DPWH projects, GAA 2020–2026 allocations, and verified LGU Rosales municipal budgets in Pangasinan.",
+            "isPartOf": {
+              "@id": "https://betterrosales.org/#website"
+            },
+            "about": {
+              "@id": "https://betterrosales.org/#organization"
+            },
+            "inLanguage": "en-PH"
+          }
+        ]
+      }
+    </script>
+
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="../assets/images/logo/favicon.ico" />
+  <link rel="apple-touch-icon" href="../assets/images/logo/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
+  <link rel="preconnect" href="https://unpkg.com" />
+  <link rel="dns-prefetch" href="https://unpkg.com" />
+  <link rel="preconnect" href="https://budget.bettergov.ph" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    integrity="sha384-4LISF5TTJX/fLmGSxO53rV4miRxdg84mZsxmO8Rx5jGtp/LbrixFETvWa5a6sESd" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/responsive.css" />
+  <link rel="stylesheet" href="../assets/css/accessibility.css" />
+  <link rel="stylesheet" href="../assets/css/footer.css" />
+  <link rel="stylesheet" href="../assets/css/ui-enhancements.css" />
+  <link rel="stylesheet" href="../assets/css/budget-portal.css" />
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="budget-skip-to-main-content">Skip to main content</a>
+  <!-- Hotline Bar -->
+  <div class="hotline-bar" role="region" aria-label="Emergency Hotlines">
+    <div class="container">
+      <div class="hotline-inner">
+        <div class="hotline-label">
+          <i class="bi bi-shield-exclamation" aria-hidden="true"></i>
+          <span>Emergency Hotlines</span>
+        </div>
+        <div class="hotline-carousel-viewport">
+          <div class="hotline-track">
+            <!-- Set 1 -->
+            <a href="tel:09985985140" class="hotline-item">
+              <i class="bi bi-shield-fill" aria-hidden="true"></i>
+              <span>Police: 0998 598 5140</span>
+            </a>
+            <a href="tel:0755820995" class="hotline-item">
+              <i class="bi bi-fire" aria-hidden="true"></i>
+              <span>BFP Fire: (075) 582-0995</span>
+            </a>
+            <a href="tel:0755824920" class="hotline-item">
+              <i class="bi bi-building" aria-hidden="true"></i>
+              <span>Hall: (075) 582-4920</span>
+            </a>
+            <a href="tel:0755296863" class="hotline-item">
+              <i class="bi bi-hospital" aria-hidden="true"></i>
+              <span>Hospital: (075) 529-6863</span>
+            </a>
+            <a href="tel:09189345754" class="hotline-item">
+              <i class="bi bi-cone-striped" aria-hidden="true"></i>
+              <span>PDRRMO: 0918 934 5754</span>
+            </a>
+            <a href="tel:911" class="hotline-item hotline-item--emergency">
+              <i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i>
+              <span>Emergency: 911</span>
+            </a>
+            <!-- Set 2 -->
+            <a href="tel:09985985140" class="hotline-item" aria-hidden="true" tabindex="-1">
+              <i class="bi bi-shield-fill" aria-hidden="true"></i>
+              <span>Police: 0998 598 5140</span>
+            </a>
+            <a href="tel:0755820995" class="hotline-item" aria-hidden="true" tabindex="-1">
+              <i class="bi bi-fire" aria-hidden="true"></i>
+              <span>BFP Fire: (075) 582-0995</span>
+            </a>
+            <a href="tel:0755824920" class="hotline-item" aria-hidden="true" tabindex="-1">
+              <i class="bi bi-building" aria-hidden="true"></i>
+              <span>Hall: (075) 582-4920</span>
+            </a>
+            <a href="tel:0755296863" class="hotline-item" aria-hidden="true" tabindex="-1">
+              <i class="bi bi-hospital" aria-hidden="true"></i>
+              <span>Hospital: (075) 529-6863</span>
+            </a>
+            <a href="tel:09189345754" class="hotline-item" aria-hidden="true" tabindex="-1">
+              <i class="bi bi-cone-striped" aria-hidden="true"></i>
+              <span>PDRRMO: 0918 934 5754</span>
+            </a>
+            <a href="tel:911" class="hotline-item hotline-item--emergency" aria-hidden="true" tabindex="-1">
+              <i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i>
+              <span>Emergency: 911</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo-container">
+        <a href="../" aria-label="BetterRosales — LGU Rosales Civic Portal Home">
+          <img src="../assets/images/logo/better-rosales-logo.svg" alt="Better Rosales Logo" class="logo-img"
+            width="133" height="48" decoding="async" />
+        </a>
+      </div>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="../" data-i18n="nav-home">Home</a></li>
+          <li><a href="../about/">About</a></li>
+          <li class="has-dropdown">
+            <a href="../services/" data-i18n="nav-services" aria-haspopup="true" aria-expanded="false">Services</a>
+            <ul class="dropdown-menu">
+              <li><a href="../services/certificates.html">Certificates</a></li>
+              <li><a href="../services/business.html">Business</a></li>
+              <li><a href="../services/tax-payments.html">Tax Payments</a></li>
+              <li><a href="../services/social-services.html">Social Services</a></li>
+              <li><a href="../services/health.html">Health</a></li>
+              <li><a href="../services/agriculture.html">Agriculture</a></li>
+              <li><a href="../services/infrastructure.html">Infrastructure</a></li>
+              <li><a href="../services/education.html">Education</a></li>
+              <li><a href="../services/public-safety.html">Public Safety</a></li>
+              <li><a href="../services/environment.html">Environment</a></li>
+            </ul>
+          </li>
+          <li><a href="../government/" data-i18n="nav-government">Government</a></li>
+          <li><a href="../tourism/">Tourism</a></li>
+          <li><a href="../statistics/" data-i18n="nav-statistics">Statistics</a></li>
+          <li class="has-dropdown">
+            <a href="../legislative/" data-i18n="nav-legislative" aria-haspopup="true" aria-expanded="false">Legislative</a>
+            <ul class="dropdown-menu">
+              <li><a href="../legislative/ordinance-framework.html">Ordinance Framework</a></li>
+              <li><a href="../legislative/resolution-framework.html">Resolution Framework</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="../budget/" data-i18n="nav-transparency" class="active" aria-haspopup="true" aria-expanded="false">Transparency</a>
+            <ul class="dropdown-menu">
+              <li><a href="./" class="active">Live Budget Portal (2020–2027)</a></li>
+              <li><a href="../budget/#ari-dependencies">ARI and Dependencies</a></li>
+              <li><a href="../budget/#receipts-expenditures">Receipts and Expenditures</a></li>
+              <li><a href="../budget/#drrm-funds">DRRM Funds</a></li>
+              <li><a href="../budget/#sef-funds">Special Education Funds</a></li>
+              <li><a href="../budget/#procurement">Procurement</a></li>
+              <li><a href="../budget/#dpwh-projects">DPWH Projects</a></li>
+            </ul>
+          </li>
+          <li><a href="../contact/" data-i18n="nav-contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-selector">
+          <button type="button" class="btn btn-secondary btn-sm lang-btn" data-lang="en">EN</button>
+          <button type="button" class="btn btn-secondary btn-sm lang-btn" data-lang="fil">FIL</button>
+          <button type="button" class="btn btn-secondary btn-sm lang-btn" data-lang="ilo">ILO</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="info-bar" role="complementary" aria-label="Real-time information">
+    <div class="container">
+      <div class="info-bar-inner">
+        <div class="info-bar-item info-bar-rates" aria-label="Exchange rates">
+          <i class="bi bi-currency-exchange" aria-hidden="true"></i>
+          <span class="rate-rotator"><span class="rate-display">1 USD = ₱ --</span></span>
+        </div>
+        <div class="info-bar-item info-bar-weather" aria-label="Current weather in Rosales">
+          <i class="bi bi-thermometer-half" aria-hidden="true"></i>
+          <span class="weather-location">Rosales</span>
+          <span class="weather-temp">--°C</span>
+        </div>
+        <div class="info-bar-item info-bar-datetime" aria-label="Philippine Date and Time">
+          <i class="bi bi-calendar3" aria-hidden="true"></i>
+          <span class="date-value">--- --, ----</span>
+          <span class="datetime-separator">•</span>
+          <i class="bi bi-clock" aria-hidden="true"></i>
+          <span class="time-value">--:-- --</span>
+          <span class="time-label">PHT</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content" class="bp-main">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="../" data-i18n="budget-home">Home</a>
+        <span>/</span>
+        <a href="../budget/">Budget &amp; Transparency</a>
+        <span>/</span>
+        <span aria-current="page" data-i18n="bp-breadcrumb">Budget Portal (2020–2027)</span>
+      </nav>
+    </div>
+
+    <!-- Portal Hero & Quick Links -->
+    <section class="bp-hero" aria-labelledby="bp-hero-heading">
+      <div class="container">
+        <div class="bp-hero-inner">
+          <div class="bp-hero-copy">
+            <span class="bp-hero-eyebrow">
+              <i class="bi bi-bank2" aria-hidden="true"></i>
+              <span>BetterGov.ph Live Budget API · Region I · Pangasinan 6th District</span>
+            </span>
+            <h1 id="bp-hero-heading" data-i18n="bp-title">Municipality of Rosales — Budget &amp; Projects Transparency Portal (2020–2027)</h1>
+            <p class="bp-hero-subtitle" data-i18n="bp-subtitle">
+              Live national &amp; DPWH allocations (NEP FY 2027, House Bill 10858, GAA 2020–2026) via the BetterGov.ph Budget API, paired with verified LGU Rosales annual budgets.
+            </p>
+          </div>
+          <div class="bp-hero-actions" aria-label="External and local budget links">
+            <a href="https://budget.bettergov.ph/hgab/2027/overview" target="_blank" rel="noopener noreferrer" class="bp-quick-link bp-quick-link--primary">
+              <i class="bi bi-globe2" aria-hidden="true"></i>
+              <span>National Picture</span>
+              <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+            </a>
+            <a href="https://budget.bettergov.ph/docs" target="_blank" rel="noopener noreferrer" class="bp-quick-link">
+              <i class="bi bi-code-square" aria-hidden="true"></i>
+              <span>Budget API Docs</span>
+              <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+            </a>
+            <a href="../budget/" class="bp-quick-link">
+              <i class="bi bi-file-earmark-bar-graph" aria-hidden="true"></i>
+              <span>LGU Budget Overview</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sticky 5-Tab Navigation -->
+    <div class="bp-tabs-bar">
+      <div class="container">
+        <div class="bp-tablist" role="tablist" aria-label="Budget transparency sections">
+          <button type="button" role="tab" id="bp-tab-btn-projects" class="bp-tab-btn is-active"
+            aria-selected="true" aria-controls="bp-tab-projects" data-tab="projects">
+            <i class="bi bi-list-columns-reverse" aria-hidden="true"></i>
+            <span data-i18n="bp-tab-projects">2027 Projects</span>
+          </button>
+          <button type="button" role="tab" id="bp-tab-btn-charts" class="bp-tab-btn"
+            aria-selected="false" aria-controls="bp-tab-charts" data-tab="charts" tabindex="-1">
+            <i class="bi bi-bar-chart-line" aria-hidden="true"></i>
+            <span data-i18n="bp-tab-charts">Charts</span>
+          </button>
+          <button type="button" role="tab" id="bp-tab-btn-offices" class="bp-tab-btn"
+            aria-selected="false" aria-controls="bp-tab-offices" data-tab="offices" tabindex="-1">
+            <i class="bi bi-building-gear" aria-hidden="true"></i>
+            <span data-i18n="bp-tab-offices">Offices &amp; Districts</span>
+          </button>
+          <button type="button" role="tab" id="bp-tab-btn-gaa" class="bp-tab-btn"
+            aria-selected="false" aria-controls="bp-tab-gaa" data-tab="gaa" tabindex="-1">
+            <i class="bi bi-calendar-range" aria-hidden="true"></i>
+            <span data-i18n="bp-tab-gaa">Budgets 2020–2026</span>
+          </button>
+          <button type="button" role="tab" id="bp-tab-btn-about" class="bp-tab-btn"
+            aria-selected="false" aria-controls="bp-tab-about" data-tab="about" tabindex="-1">
+            <i class="bi bi-info-circle" aria-hidden="true"></i>
+            <span data-i18n="bp-tab-about">About the Data</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container bp-content-wrap">
+      <!-- TAB 1: 2027 PROJECTS -->
+      <section id="bp-tab-projects" class="bp-tab-panel is-active" role="tabpanel" aria-labelledby="bp-tab-btn-projects">
+        <!-- Scope Switcher & Tier B Notice -->
+        <div class="bp-scope-bar">
+          <div class="bp-scope-group" role="group" aria-label="Project dataset scope">
+            <button type="button" class="bp-scope-btn is-active" data-scope="rosales" aria-pressed="true">
+              <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
+              <span data-i18n="bp-scope-rosales">Rosales Only (Title Match)</span>
+            </button>
+            <button type="button" class="bp-scope-btn" data-scope="deo" aria-pressed="false">
+              <i class="bi bi-diagram-3-fill" aria-hidden="true"></i>
+              <span data-i18n="bp-scope-deo">Pangasinan 3rd DEO (Shared District Office)</span>
+            </button>
+          </div>
+          <div class="bp-scope-meta" id="bp-scope-status">
+            <i class="bi bi-broadcast" aria-hidden="true"></i>
+            <span>Live from budget.bettergov.ph · NEP FY 2027 vs. House Bill 10858</span>
+          </div>
+        </div>
+
+        <div class="bp-callout bp-callout--info" id="bp-scope-notice" role="note">
+          <i class="bi bi-info-circle-fill" aria-hidden="true"></i>
+          <div>
+            <strong>Scope &amp; Disambiguation:</strong>
+            <span id="bp-scope-notice-text">
+              Showing DPWH FY 2027 project lines in Region I whose titles mention <strong>Rosales</strong> (<code>q=Rosales&amp;region=I</code>). NEP and House Bill 10858 are two versions of one budget—compare them, never add them.
+            </span>
+          </div>
+        </div>
+
+        <!-- KPI Summary Strip -->
+        <div class="bp-kpi-grid" aria-label="FY 2027 summary metrics">
+          <article class="bp-kpi-card">
+            <span class="bp-kpi-label" data-i18n="bp-kpi-matched">Total Matched Projects</span>
+            <strong class="bp-kpi-value" id="bp-kpi-total">—</strong>
+            <span class="bp-kpi-sub" id="bp-kpi-total-sub">Loading live dataset…</span>
+          </article>
+          <article class="bp-kpi-card">
+            <span class="bp-kpi-label" data-i18n="bp-kpi-nep">Total NEP FY 2027</span>
+            <strong class="bp-kpi-value" id="bp-kpi-nep">—</strong>
+            <span class="bp-kpi-sub" id="bp-kpi-nep-sub">President's proposed budget</span>
+          </article>
+          <article class="bp-kpi-card">
+            <span class="bp-kpi-label" data-i18n="bp-kpi-house">Total House Bill 10858</span>
+            <strong class="bp-kpi-value" id="bp-kpi-house">—</strong>
+            <span class="bp-kpi-sub" id="bp-kpi-house-sub">HGAB 3rd Reading</span>
+          </article>
+          <article class="bp-kpi-card">
+            <span class="bp-kpi-label" data-i18n="bp-kpi-delta">Net Change (House vs. NEP)</span>
+            <strong class="bp-kpi-value" id="bp-kpi-delta">—</strong>
+            <span class="bp-kpi-sub" id="bp-kpi-delta-sub">Difference across matched rows</span>
+          </article>
+        </div>
+
+        <!-- Filter & Search Toolbar -->
+        <div class="bp-toolbar">
+          <div class="bp-search-wrap">
+            <i class="bi bi-search" aria-hidden="true"></i>
+            <input type="search" id="bp-search-input" class="bp-search-input"
+              placeholder="Filter projects by road, barangay, program, or office…"
+              aria-label="Filter FY 2027 projects" />
+            <button type="button" id="bp-search-clear" class="bp-search-clear" aria-label="Clear search" hidden>
+              <i class="bi bi-x-lg" aria-hidden="true"></i>
+            </button>
+          </div>
+          <div class="bp-view-toggle" role="group" aria-label="Display mode">
+            <button type="button" class="bp-view-btn is-active" data-view="list" aria-pressed="true">
+              <i class="bi bi-table" aria-hidden="true"></i>
+              <span>List</span>
+            </button>
+            <button type="button" class="bp-view-btn" data-view="map" aria-pressed="false">
+              <i class="bi bi-map" aria-hidden="true"></i>
+              <span>Map</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Status / Group Filter Pills -->
+        <div class="bp-filter-pills" role="group" aria-label="Filter by budget change status" id="bp-group-pills">
+          <button type="button" class="bp-pill is-active" data-group="">All</button>
+          <button type="button" class="bp-pill" data-group="house_only">House Only</button>
+          <button type="button" class="bp-pill" data-group="nep_only">NEP Only</button>
+          <button type="button" class="bp-pill" data-group="increased">Increased</button>
+          <button type="button" class="bp-pill" data-group="decreased">Decreased</button>
+          <button type="button" class="bp-pill" data-group="unchanged">Unchanged</button>
+          <button type="button" class="bp-pill" data-group="scope_review">Scope Review</button>
+        </div>
+
+        <!-- Resilient Error State -->
+        <div id="bp-projects-error" class="bp-error-card" role="alert" hidden>
+          <div class="bp-error-icon"><i class="bi bi-cloud-slash" aria-hidden="true"></i></div>
+          <div class="bp-error-body">
+            <h3>Could not load projects</h3>
+            <p id="bp-projects-error-msg">The BetterGov.ph Budget API could not be reached right now.</p>
+            <div class="bp-error-actions">
+              <button type="button" id="bp-projects-retry" class="bp-btn bp-btn--primary">
+                <i class="bi bi-arrow-clockwise" aria-hidden="true"></i> Try Again
+              </button>
+              <a href="https://budget.bettergov.ph/hgab/2027/overview" target="_blank" rel="noopener noreferrer" class="bp-btn bp-btn--ghost">
+                Open BetterGov.ph Overview <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- List View -->
+        <div id="bp-projects-list-view">
+          <div class="bp-table-card">
+            <div class="bp-table-meta">
+              <span id="bp-results-count">Loading FY 2027 projects…</span>
+              <span class="bp-table-hint">Click any project to inspect NEP vs. House PDF sources</span>
+            </div>
+            <div class="bp-table-scroll">
+              <table class="bp-table" aria-describedby="bp-results-count">
+                <thead>
+                  <tr>
+                    <th scope="col">Project Title &amp; Program</th>
+                    <th scope="col">Office</th>
+                    <th scope="col">Status</th>
+                    <th scope="col" class="bp-num">NEP FY 2027</th>
+                    <th scope="col" class="bp-num">House Bill 10858</th>
+                    <th scope="col" class="bp-num">Delta</th>
+                  </tr>
+                </thead>
+                <tbody id="bp-projects-tbody">
+                  <tr>
+                    <td colspan="6" class="bp-loading-cell">
+                      <span class="bp-spinner" aria-hidden="true"></span>
+                      Fetching live FY 2027 projects from BetterGov.ph…
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Pagination -->
+          <div class="bp-pagination" id="bp-pagination" aria-label="Projects pagination">
+            <button type="button" id="bp-page-prev" class="bp-btn bp-btn--ghost" disabled>
+              <i class="bi bi-chevron-left" aria-hidden="true"></i> Previous
+            </button>
+            <span id="bp-page-info" class="bp-page-info">Page 1</span>
+            <button type="button" id="bp-page-next" class="bp-btn bp-btn--ghost" disabled>
+              Next <i class="bi bi-chevron-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Map View -->
+        <div id="bp-projects-map-view" class="bp-map-split" hidden>
+          <div class="bp-map-sidebar">
+            <div class="bp-map-sidebar-head">
+              <h3><i class="bi bi-pin-map-fill" aria-hidden="true"></i> Mapped Projects</h3>
+              <span id="bp-map-count" class="bp-badge bp-badge--neutral">0 pins</span>
+            </div>
+            <p class="bp-map-sidebar-note">
+              Only projects with verified GPS coordinates (<code>has_coordinates=1</code>) appear on the map. Click a pin or list item to inspect details.
+            </p>
+            <div id="bp-map-list" class="bp-map-list" role="list"></div>
+          </div>
+          <div class="bp-map-stage">
+            <div id="bp-leaflet-map" class="bp-leaflet-map" aria-label="Interactive map of FY 2027 Rosales DPWH projects"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: CHARTS -->
+      <section id="bp-tab-charts" class="bp-tab-panel" role="tabpanel" aria-labelledby="bp-tab-btn-charts" hidden>
+        <div class="bp-section-head">
+          <div>
+            <h2>FY 2027 Budget Comparison &amp; Breakdown</h2>
+            <p id="bp-charts-subtitle">Computed live from the active FY 2027 dataset (Rosales Only — Region I).</p>
+          </div>
+          <span class="bp-badge bp-badge--info" id="bp-charts-scope-badge">Rosales Only</span>
+        </div>
+
+        <div class="bp-charts-grid">
+          <article class="bp-card bp-chart-card">
+            <div class="bp-card-head">
+              <h3>NEP FY 2027 vs. House Bill 10858 Totals</h3>
+              <p>Total proposed vs. House 3rd Reading amounts across all matched projects (non-additive versions).</p>
+            </div>
+            <div class="bp-chart-canvas-wrap bp-chart-canvas-wrap--sm">
+              <canvas id="bp-chart-totals" aria-label="NEP FY 2027 vs House Bill 10858 total comparison chart"></canvas>
+            </div>
+            <div id="bp-chart-totals-summary" class="bp-chart-footnote"></div>
+          </article>
+
+          <article class="bp-card bp-chart-card">
+            <div class="bp-card-head">
+              <h3>Projects &amp; Allocation by Change Group</h3>
+              <p>Distribution of matched rows across House Only, NEP Only, Increased, Decreased, Unchanged, and Scope Review.</p>
+            </div>
+            <div class="bp-chart-canvas-wrap bp-chart-canvas-wrap--sm">
+              <canvas id="bp-chart-groups" aria-label="FY 2027 change group distribution chart"></canvas>
+            </div>
+            <div id="bp-chart-groups-summary" class="bp-chart-footnote"></div>
+          </article>
+
+          <article class="bp-card bp-chart-card bp-chart-card--full">
+            <div class="bp-card-head">
+              <h3>Top 10 Projects by Allocation (FY 2027)</h3>
+              <p>Largest matched DPWH project allocations ranked by House Bill 10858 (or NEP when NEP-only).</p>
+            </div>
+            <div class="bp-chart-canvas-wrap bp-chart-canvas-wrap--lg">
+              <canvas id="bp-chart-top10" aria-label="Top 10 FY 2027 projects by allocation"></canvas>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- TAB 3: OFFICES & DISTRICTS -->
+      <section id="bp-tab-offices" class="bp-tab-panel" role="tabpanel" aria-labelledby="bp-tab-btn-offices" hidden>
+        <div class="bp-section-head">
+          <div>
+            <h2>Offices &amp; Legislative Districts — Pangasinan (Region I)</h2>
+            <p>Live district and DPWH District Engineering Office (DEO) attribution from the BetterGov.ph Budget API.</p>
+          </div>
+        </div>
+
+        <!-- Tier B Shared-Office Attribution Callout -->
+        <article class="bp-card bp-tier-b-card">
+          <div class="bp-tier-b-body">
+            <div class="bp-tier-b-head">
+              <span class="bp-badge bp-badge--warning">
+                <i class="bi bi-exclamation-triangle-fill" aria-hidden="true"></i>
+                Tier B Attribution · Shared District Office
+              </span>
+              <h3>DPWH Pangasinan 3rd District Engineering Office (Headquartered in Tumana, Rosales)</h3>
+            </div>
+            <p>
+              Rosales belongs to the <strong>6th Legislative District of Pangasinan</strong>. Although the <strong>DPWH Pangasinan 3rd DEO</strong> is physically located in <strong>Barangay Tumana, Rosales</strong>, its jurisdiction spans multiple municipalities across Pangasinan's <strong>5th and 6th Legislative Districts</strong>. Whole-office totals are shared and not split by municipality—avoid mistaking neighboring-town DEO projects for Rosales-only allocations.
+            </p>
+          </div>
+          <div class="bp-tier-b-actions">
+            <button type="button" id="bp-switch-to-deo-btn" class="bp-btn bp-btn--primary">
+              <i class="bi bi-diagram-3" aria-hidden="true"></i>
+              View Pangasinan 3rd DEO in 2027 Tab
+            </button>
+          </div>
+        </article>
+
+        <div id="bp-offices-error" class="bp-error-card" role="alert" hidden>
+          <div class="bp-error-icon"><i class="bi bi-cloud-slash" aria-hidden="true"></i></div>
+          <div class="bp-error-body">
+            <h3>Could not load Pangasinan districts</h3>
+            <p id="bp-offices-error-msg">Unable to fetch district attribution data right now.</p>
+            <div class="bp-error-actions">
+              <button type="button" id="bp-offices-retry" class="bp-btn bp-btn--primary">
+                <i class="bi bi-arrow-clockwise" aria-hidden="true"></i> Try Again
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="bp-districts-grid" class="bp-districts-grid" aria-live="polite">
+          <div class="bp-loading-card">
+            <span class="bp-spinner" aria-hidden="true"></span>
+            Loading Pangasinan districts &amp; DEO records…
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: BUDGETS 2020–2026 -->
+      <section id="bp-tab-gaa" class="bp-tab-panel" role="tabpanel" aria-labelledby="bp-tab-btn-gaa" hidden>
+        <!-- Section A: Verified LGU Rosales Municipal Budgets -->
+        <div class="bp-section-head">
+          <div>
+            <h2>Verified LGU Rosales Municipal Budgets</h2>
+            <p>Authoritative municipal appropriations declared operative by the Sangguniang Panlalawigan of Pangasinan.</p>
+          </div>
+          <a href="../budget/" class="bp-btn bp-btn--ghost">
+            Full LGU Budget Breakdown <i class="bi bi-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="bp-lgu-grid">
+          <article class="bp-lgu-card bp-lgu-card--featured">
+            <span class="bp-badge bp-badge--primary">FY 2026 · Annual Budget</span>
+            <strong class="bp-lgu-amount">₱394,277,410.97</strong>
+            <p class="bp-lgu-source">
+              <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
+              Pangasinan SP Res. No. 379-2026
+            </p>
+          </article>
+          <article class="bp-lgu-card">
+            <span class="bp-badge bp-badge--info">FY 2026 · Supplemental Budget No. 03</span>
+            <strong class="bp-lgu-amount">₱11,000,000.00</strong>
+            <p class="bp-lgu-source">
+              <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
+              Pangasinan SP Res. No. 1134-2026
+            </p>
+          </article>
+          <article class="bp-lgu-card">
+            <span class="bp-badge bp-badge--neutral">FY 2020 · Annual Budget</span>
+            <strong class="bp-lgu-amount">₱249,718,576.00</strong>
+            <p class="bp-lgu-source">
+              <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
+              Pangasinan SP Res. No. 261-2020
+            </p>
+          </article>
+        </div>
+
+        <div class="bp-context-strip" aria-label="Rosales municipal profile context">
+          <span><i class="bi bi-people-fill" aria-hidden="true"></i> <strong>66,711</strong> Population (PSA 2020)</span>
+          <span><i class="bi bi-bounding-box" aria-hidden="true"></i> <strong>66.39 km²</strong> · <strong>37 Barangays</strong></span>
+          <span><i class="bi bi-person-badge-fill" aria-hidden="true"></i> Mayor <strong>Hon. William "Liam" S. Cezar</strong> · Vice Mayor <strong>Hon. John Isaac Kho</strong></span>
+        </div>
+
+        <!-- Section B: Enacted National GAA 2020–2026 -->
+        <div class="bp-section-head bp-section-head--spaced">
+          <div>
+            <h2>Enacted National GAA (2020–2026) Mentioning Rosales</h2>
+            <p>Live General Appropriations Act program search via <code>/api/v1/gaa/departments/{id}/programs</code> using strict keyset cursor pagination.</p>
+          </div>
+        </div>
+
+        <div class="bp-gaa-controls">
+          <div class="bp-field">
+            <label for="bp-gaa-dept">National Department</label>
+            <select id="bp-gaa-dept" class="bp-select">
+              <option value="18">18 — Department of Public Works and Highways (DPWH)</option>
+            </select>
+          </div>
+          <div class="bp-field">
+            <label for="bp-gaa-year">Fiscal Year</label>
+            <select id="bp-gaa-year" class="bp-select">
+              <option value="">All Years (2020–2026)</option>
+              <option value="2026" selected>FY 2026</option>
+              <option value="2025">FY 2025</option>
+              <option value="2024">FY 2024</option>
+              <option value="2023">FY 2023</option>
+              <option value="2022">FY 2022</option>
+              <option value="2021">FY 2021</option>
+              <option value="2020">FY 2020</option>
+            </select>
+          </div>
+          <div class="bp-field bp-field--grow">
+            <label for="bp-gaa-query">Search Keyword</label>
+            <div class="bp-gaa-search-row">
+              <input type="search" id="bp-gaa-query" class="bp-search-input bp-search-input--compact" value="Rosales" aria-label="GAA search keyword" />
+              <button type="button" id="bp-gaa-search-btn" class="bp-btn bp-btn--primary">
+                <i class="bi bi-search" aria-hidden="true"></i> Search
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bp-gaa-summary" id="bp-gaa-summary">
+          <div class="bp-gaa-stat">
+            <span class="bp-kpi-label">Matched Program Families</span>
+            <strong id="bp-gaa-matched">—</strong>
+          </div>
+          <div class="bp-gaa-stat">
+            <span class="bp-kpi-label">Matched Enacted Total</span>
+            <strong id="bp-gaa-amount">—</strong>
+          </div>
+          <div class="bp-gaa-stat">
+            <span class="bp-kpi-label">Loaded Rows</span>
+            <strong id="bp-gaa-loaded">0</strong>
+          </div>
+        </div>
+
+        <div id="bp-gaa-error" class="bp-error-card" role="alert" hidden>
+          <div class="bp-error-icon"><i class="bi bi-cloud-slash" aria-hidden="true"></i></div>
+          <div class="bp-error-body">
+            <h3>Could not load GAA records</h3>
+            <p id="bp-gaa-error-msg">Unable to query the BetterGov.ph GAA endpoint right now.</p>
+            <div class="bp-error-actions">
+              <button type="button" id="bp-gaa-retry" class="bp-btn bp-btn--primary">
+                <i class="bi bi-arrow-clockwise" aria-hidden="true"></i> Try Again
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bp-table-card">
+          <div class="bp-table-scroll">
+            <table class="bp-table">
+              <thead>
+                <tr>
+                  <th scope="col">Program / Project Description</th>
+                  <th scope="col">Active Years</th>
+                  <th scope="col" class="bp-num">Selected / Cumulative Amount</th>
+                </tr>
+              </thead>
+              <tbody id="bp-gaa-tbody">
+                <tr>
+                  <td colspan="3" class="bp-loading-cell">Select this tab to load live GAA 2020–2026 records…</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="bp-gaa-footer">
+          <button type="button" id="bp-gaa-load-more" class="bp-btn bp-btn--ghost" hidden>
+            <i class="bi bi-plus-circle" aria-hidden="true"></i> Load More Results
+          </button>
+        </div>
+      </section>
+
+      <!-- TAB 5: ABOUT THE DATA -->
+      <section id="bp-tab-about" class="bp-tab-panel" role="tabpanel" aria-labelledby="bp-tab-btn-about" hidden>
+        <div class="bp-section-head">
+          <div>
+            <h2>About the Data &amp; Methodology</h2>
+            <p>How this portal sources, structures, and disambiguates Rosales municipal and national public budget records.</p>
+          </div>
+        </div>
+
+        <div class="bp-about-grid">
+          <article class="bp-card">
+            <h3><i class="bi bi-database-check" aria-hidden="true"></i> Authoritative Data Provenance</h3>
+            <ul class="bp-clean-list">
+              <li><strong>NEP FY 2027 &amp; House Bill 10858 (HGAB 2027):</strong> Fetched live from the open BetterGov.ph Budget API (<code>https://budget.bettergov.ph/api/v1</code>), comparing the President's National Expenditure Program against the House General Appropriations Bill (3rd Reading).</li>
+              <li><strong>Enacted National Budgets (GAA 2020–2026):</strong> Fetched live from <code>/api/v1/gaa/departments</code> and department program endpoints using cursor-based pagination.</li>
+              <li><strong>LGU Rosales Municipal Budgets:</strong> Grounded in Sangguniang Panlalawigan of Pangasinan resolutions (SP Res. No. 379-2026 for FY 2026 Annual Budget of ₱394,277,410.97; SP Res. No. 1134-2026 for Supplemental Budget No. 03 of ₱11,000,000.00; SP Res. No. 261-2020 for FY 2020 Annual Budget of ₱249,718,576.00).</li>
+              <li><strong>Municipal Context:</strong> Population (66,711), area (66.39 km²), and 37 barangays sourced from PSA 2020 Census, DILG, and MPDC Rosales.</li>
+            </ul>
+          </article>
+
+          <article class="bp-card">
+            <h3><i class="bi bi-exclamation-diamond" aria-hidden="true"></i> Known API Limitations &amp; Guardrails</h3>
+            <ul class="bp-clean-list">
+              <li><strong>No PSGC Endpoint Filter Yet:</strong> The BetterGov.ph Budget API does not yet expose a direct <code>?psgc=0105533000</code> municipality filter. Defaulting Tab 1 to <code>q=Rosales&amp;region=I</code> isolates Region I records mentioning Rosales, though boundary road corridors may span neighboring towns.</li>
+              <li><strong>Shared DEO Attribution (Tier B):</strong> DPWH Pangasinan 3rd District Engineering Office is headquartered in Tumana, Rosales, but serves municipalities across Pangasinan's 5th &amp; 6th Legislative Districts. Toggle between <em>Rosales Only</em> and <em>Pangasinan 3rd DEO</em> intentionally.</li>
+              <li><strong>GAA Namesake Matches:</strong> National GAA keyword searches for <code>Rosales</code> may occasionally include streets or facilities outside Pangasinan (e.g., J. Rosales Avenue in Butuan City). Always verify the location text inside each project title.</li>
+              <li><strong>Non-Additive Budget Versions &amp; No Allegations:</strong> NEP FY 2027 and House Bill 10858 are two stages of one fiscal year—compare them, never add them. Provisional change classifications do not imply irregularity.</li>
+            </ul>
+          </article>
+
+          <article class="bp-card bp-card--full">
+            <h3><i class="bi bi-people" aria-hidden="true"></i> Open Source &amp; Citizen Corrections</h3>
+            <p>
+              BetterRosales.org is a volunteer-built, ₱0-cost civic portal inspired by the open-source BetterGov.ph transparency initiative. Found a misattributed project, broken PDF link, or updated municipal ordinance? Let us know so we can verify and document it.
+            </p>
+            <div class="bp-about-links">
+              <a href="https://budget.bettergov.ph/hgab/2027/methodology" target="_blank" rel="noopener noreferrer" class="bp-btn bp-btn--ghost">
+                BetterGov Methodology <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+              </a>
+              <a href="https://github.com/bettergovph/transparency-portal" target="_blank" rel="noopener noreferrer" class="bp-btn bp-btn--ghost">
+                bettergovph/transparency-portal <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+              </a>
+              <a href="mailto:volunteer@betterrosales.org" class="bp-btn bp-btn--primary">
+                <i class="bi bi-envelope" aria-hidden="true"></i> Report Correction (volunteer@betterrosales.org)
+              </a>
+              <a href="../contact/" class="bp-btn bp-btn--ghost">
+                Contact &amp; Feedback Form
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Slide-Over Project Detail Drawer -->
+  <div id="bp-detail-backdrop" class="bp-drawer-backdrop" hidden></div>
+  <aside id="bp-detail-drawer" class="bp-drawer" role="dialog" aria-modal="true" aria-labelledby="bp-drawer-title" hidden>
+    <div class="bp-drawer-header">
+      <div>
+        <span class="bp-badge bp-badge--info" id="bp-drawer-status">FY 2027 Project</span>
+        <h2 id="bp-drawer-title">Project Details</h2>
+      </div>
+      <button type="button" id="bp-drawer-close" class="bp-drawer-close" aria-label="Close project details">
+        <i class="bi bi-x-lg" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div id="bp-drawer-body" class="bp-drawer-body"></div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main-new">
+        <div class="footer-brand">
+          <img src="../assets/images/logo/better-rosales-logo-white.svg" alt="Better Rosales logo" class="footer-logo"
+            width="156" height="56" decoding="async" loading="lazy" />
+          <p class="footer-tagline" data-i18n="budget-empowering-the-people-of-solano-with-transparent">
+            Empowering the people of Rosales with transparent access to the services, programs, and
+            public funds of LGU Rosales.
+          </p>
+          <div class="footer-social-new">
+            <a href="https://www.facebook.com/betterrosales.org" class="footer-social-btn" target="_blank"
+              rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.linkedin.com/company/betterrosales/" class="footer-social-btn" target="_blank"
+              rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://discord.com/invite/qeSu7RJkjQ" class="footer-social-btn" target="_blank"
+              rel="noopener noreferrer" aria-label="Discord"><i class="bi bi-discord"></i></a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4 data-i18n="budget-quick-links">Quick Links</h4>
+          <ul class="footer-links-new">
+            <li><a href="../legislative/">Ordinances &amp; Resolutions</a></li>
+            <li><a href="../sitemap/" data-i18n="budget-sitemap">Sitemap</a></li>
+            <li><a href="../services/">Citizen's Charter</a></li>
+            <li><a href="../terms/" data-i18n="budget-terms-of-use">Terms of Use</a></li>
+            <li><a href="../privacy/" data-i18n="budget-privacy-policy">Privacy Policy</a></li>
+            <li><a href="../accessibility/" data-i18n="budget-accessibility">Accessibility</a></li>
+            <li><a href="../faq/">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4 data-i18n="budget-resources">Resources</h4>
+          <ul class="footer-links-new">
+            <li><a href="https://budget.bettergov.ph/hgab/2027/overview" target="_blank" rel="noopener noreferrer">BetterGov Budget Portal</a></li>
+            <li><a href="https://data.gov.ph" target="_blank" rel="noopener noreferrer">Open Data Philippines</a></li>
+            <li><a href="https://www.foi.gov.ph/" target="_blank" rel="noopener noreferrer">Freedom of Information</a></li>
+            <li><a href="https://www.facebook.com/lgurosales" target="_blank" rel="noopener noreferrer">Official LGU Rosales Portal</a></li>
+            <li><a href="https://pangasinan.gov.ph/" target="_blank" rel="noopener noreferrer" data-i18n="budget-sangguniang-bayan">Sangguniang Bayan</a></li>
+            <li><a href="https://blgf.gov.ph/" target="_blank" rel="noopener noreferrer" data-i18n="budget-blgf-portal">BLGF Portal</a></li>
+            <li><a href="https://cmci.dti.gov.ph/" target="_blank" rel="noopener noreferrer" data-i18n="budget-cmci-dti-portal">CMCI DTI Portal</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <div class="footer-cost" role="status" aria-label="Cost to the People of Rosales: Zero Pesos">
+            Cost to the People of Rosales = <span class="footer-cost-value">₱0</span>
+          </div>
+          <a href="mailto:volunteer@betterrosales.org" class="footer-contribute"><i class="bi bi-envelope-heart"></i>
+            <span data-i18n="budget-volunteer-with-us">Volunteer with us</span></a>
+          <a href="https://github.com/Xerman09/betterrosales" class="footer-contribute" target="_blank"
+            rel="noopener noreferrer"><i class="bi bi-github"></i>
+            <span data-i18n="budget-contribute-code-with-us">Contribute code with us</span></a>
+          <div class="footer-partners">
+            <a href="https://abakada.org" target="_blank" rel="noopener noreferrer" aria-label="Abakada.org"><img
+                src="../assets/images/logo/abakada-footer.svg" alt="Abakada.org" class="footer-partner-logo" width="120"
+                height="28" loading="lazy" decoding="async" /></a>
+            <a href="https://hivcareph.org/" target="_blank" rel="noopener noreferrer"
+              aria-label="HIV Care Philippines"><img src="../assets/images/logo/hiv-care-logo-footer.svg"
+                alt="HIV Care Philippines" class="footer-partner-logo" width="120" height="28" loading="lazy"
+                decoding="async" /></a>
+            <a href="https://bettergov.ph" target="_blank" rel="noopener noreferrer" aria-label="BetterGov.ph"><img
+                src="../assets/images/logo/bettergov-footer.svg" alt="BetterGov.ph" class="footer-partner-logo"
+                width="120" height="28" loading="lazy" decoding="async" /></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom-new">
+        <div class="footer-copyright">
+          <span class="footer-copyright-text">&copy; 2026 BetterRosales.org</span>
+          <span class="footer-copyright-license">MIT | CC BY 4.0</span>
+          <span class="footer-copyright-disclaimer">All public information sourced from official government portals.</span>
+          <span class="footer-version"><i class="bi bi-boxes"></i> Ver. 1.1.19</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"
+    integrity="sha384-9nhczxUqK87bcKHh20fSQcTGD4qq5GhayNYSYWqwBkINBhOfQLg/P5HG5lF1urn4"
+    crossorigin="anonymous"></script>
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH"
+    crossorigin="anonymous"></script>
+  <script defer src="../assets/js/translations.js"></script>
+  <script defer src="../assets/js/info-bar.js"></script>
+  <script defer src="../assets/js/main.js"></script>
+  <script defer src="../assets/js/version.js"></script>
+  <script defer src="../assets/js/budget-portal.js"></script>
+</body>
+
+</html>
