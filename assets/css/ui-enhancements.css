@@ -8462,16 +8462,14 @@ body.gis-fs-lock {
 }
 
 /* ==========================================================================
-   Notable People of Rosales — Museum Gallery Exhibition (about/index.html)
+   Notable People of Rosales — Portrait Overlay Cards (about/index.html)
    ========================================================================== */
 .about-notable-section {
   position: relative;
   padding: 64px 0 72px;
-  background:
-    radial-gradient(ellipse 68% 34% at 50% 0%, rgba(255, 253, 245, 0.92), transparent 72%),
-    linear-gradient(180deg, #f5f1e8 0%, #ede6d8 100%);
-  border-top: 1px solid #dfd5c0;
-  border-bottom: 1px solid #dfd5c0;
+  background: linear-gradient(180deg, #eef2f7 0%, #f8fafc 100%);
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
 }
 
 .about-notable-header {
@@ -8479,353 +8477,170 @@ body.gis-fs-lock {
   margin-bottom: 30px;
 }
 
-.about-notable-header .about-rosales-eyebrow {
-  background: #fbf5e6;
-  border: 1px solid #d4b97c;
-  color: #7c5815;
-}
-
 .about-notable-header h2 {
   margin: 0 0 8px;
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: clamp(1.55rem, 2.5vw, 2rem);
-  font-weight: 700;
-  letter-spacing: -0.01em;
-  color: #1c1917;
+  color: #0f172a;
 }
 
 .about-notable-header p {
   margin: 0;
-  color: #44403c;
-  font-size: 0.94rem;
-  line-height: 1.62;
+  color: #475569;
+  font-size: 0.95rem;
+  line-height: 1.6;
 }
 
-/* Centerpiece Museum Alcove Spotlight (Exhibit 01) */
-.about-notable-spotlight {
-  position: relative;
+.about-notable-portrait-grid {
   display: grid;
-  grid-template-columns: 196px minmax(0, 1fr);
-  gap: 28px;
-  align-items: center;
-  padding: 32px 34px;
-  margin-bottom: 26px;
-  border-radius: 14px;
-  background:
-    radial-gradient(ellipse 52% 48% at 50% 0%, rgba(242, 201, 29, 0.16), transparent 72%),
-    linear-gradient(145deg, #161b26 0%, #1c253b 55%, #111827 100%);
-  border: 1px solid #b49248;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.about-notable-portrait-card {
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 30px;
+  border: 1px solid rgba(226, 232, 240, 0.95);
   box-shadow:
-    inset 0 0 0 7px rgba(17, 24, 39, 0.88),
-    inset 0 0 0 8px rgba(212, 175, 55, 0.42),
-    0 22px 44px rgba(28, 25, 23, 0.22);
-  color: #fafaf9;
+    0 18px 40px rgba(15, 23, 42, 0.09),
+    0 2px 6px rgba(15, 23, 42, 0.04);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
 }
 
-.about-notable-spotlight-badge {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 20px 16px;
-  border-radius: 12px;
-  background: rgba(255, 251, 235, 0.05);
-  border: 1px solid rgba(212, 175, 55, 0.34);
+.about-notable-portrait-card:hover {
+  transform: translateY(-5px);
+  box-shadow:
+    0 24px 50px rgba(15, 23, 42, 0.15),
+    0 4px 10px rgba(15, 23, 42, 0.06);
 }
 
-.about-notable-catalog {
-  font-size: 0.64rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.18em;
-  color: #e5c676;
-}
-
-.about-notable-spotlight-years {
-  font-size: 0.78rem;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-  color: #e7e5e4;
-  letter-spacing: 0.06em;
-}
-
-.about-notable-spotlight-body {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.about-notable-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.about-notable-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 4px 11px;
-  border-radius: 4px;
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
-.about-notable-pill--gold {
-  background: linear-gradient(135deg, #e5c158 0%, #c69a34 100%);
-  color: #1c1917;
-}
-
-.about-notable-pill--subtle {
-  background: rgba(255, 255, 255, 0.08);
-  color: #e7e5e4;
-  border: 1px solid rgba(212, 175, 55, 0.28);
-}
-
-.about-notable-spotlight-body h3 {
-  margin: 0;
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: 1.45rem;
-  font-weight: 700;
-  color: #fffdf7;
-  letter-spacing: -0.01em;
-}
-
-.about-notable-spotlight-body p {
-  margin: 0;
-  font-size: 0.92rem;
-  line-height: 1.68;
-  color: rgba(245, 245, 244, 0.88);
-}
-
-.about-notable-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px 20px;
-  margin-top: 6px;
-  padding: 10px 14px;
-  border-radius: 6px;
-  background: rgba(0, 0, 0, 0.34);
-  border: 1px solid rgba(212, 175, 55, 0.34);
-  font-size: 0.79rem;
-  font-weight: 600;
-  color: #f3e2b3;
-}
-
-.about-notable-meta span {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-}
-
-.about-notable-meta i {
-  color: #e5c158;
-}
-
-/* Framed Museum Gallery Cards (Exhibits 02–05) */
-.about-notable-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 22px;
-}
-
-.about-notable-card {
+.about-notable-frame {
   position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  min-height: 410px;
+  background: #e2e8f0;
+}
+
+.about-notable-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.about-notable-portrait-card:hover .about-notable-frame img {
+  transform: scale(1.03);
+}
+
+.about-notable-overlay {
+  position: absolute;
+  inset: 0;
   display: flex;
   flex-direction: column;
-  background: linear-gradient(180deg, #fffdf8 0%, #f9f4e8 100%);
-  border: 1px solid #cbbda0;
-  border-radius: 12px;
-  padding: 24px 24px 22px;
-  box-shadow:
-    inset 0 0 0 6px #fffdf9,
-    inset 0 0 0 7px #e5dac2,
-    0 12px 28px rgba(34, 27, 16, 0.08);
-  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  justify-content: flex-end;
+  padding: 20px 18px 18px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0) 44%,
+    rgba(255, 255, 255, 0.68) 62%,
+    rgba(255, 255, 255, 0.95) 76%,
+    rgba(255, 255, 255, 0.99) 100%
+  );
 }
 
-.about-notable-card:hover {
-  transform: translateY(-4px);
-  border-color: #b49248;
-  box-shadow:
-    inset 0 0 0 6px #fffdf9,
-    inset 0 0 0 7px #d6be86,
-    0 18px 36px rgba(34, 27, 16, 0.14);
+.about-notable-overlay h3 {
+  margin: 0 0 6px;
+  font-size: 1.24rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #111827;
+  line-height: 1.2;
 }
 
-.about-notable-plaque-top {
+.about-notable-overlay p {
+  margin: 0 0 14px;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: #374151;
+}
+
+.about-notable-bottom {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding-bottom: 12px;
-  margin-bottom: 14px;
-  border-bottom: 1px solid #e7decb;
+  flex-wrap: wrap;
 }
 
-.about-notable-exhibit-no {
-  font-size: 0.65rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
-  color: #8a6b2e;
-  white-space: nowrap;
-}
-
-.about-notable-card-head {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  margin-bottom: 12px;
-}
-
-.about-notable-monogram {
-  width: 56px;
-  height: 62px;
-  border-radius: 28px 28px 8px 8px;
+.about-notable-stats {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: 1.12rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  flex-shrink: 0;
-  border: 2px solid #c5a059;
-  box-shadow:
-    inset 0 0 0 3px rgba(255, 253, 248, 0.85),
-    0 6px 14px rgba(34, 27, 16, 0.14);
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
-.about-notable-monogram--gold {
-  width: 72px;
-  height: 80px;
-  border-radius: 36px 36px 10px 10px;
-  font-size: 1.38rem;
-  background: linear-gradient(145deg, #f3d77c 0%, #c89b33 100%);
-  color: #1c1917;
-  border-color: #fde68a;
-  box-shadow:
-    inset 0 0 0 3px rgba(28, 25, 23, 0.25),
-    0 10px 24px rgba(212, 175, 55, 0.32);
-}
-
-.about-notable-monogram--rose {
-  background: linear-gradient(145deg, #6b1d2f 0%, #4a121f 100%);
-  color: #f9e6c3;
-}
-
-.about-notable-monogram--blue {
-  background: linear-gradient(145deg, #1b3668 0%, #0f2042 100%);
-  color: #f9e6c3;
-}
-
-.about-notable-monogram--emerald {
-  background: linear-gradient(145deg, #194d3b 0%, #0f3025 100%);
-  color: #f9e6c3;
-}
-
-.about-notable-monogram--indigo {
-  background: linear-gradient(145deg, #312e66 0%, #1e1b44 100%);
-  color: #f9e6c3;
-}
-
-.about-notable-identity {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  min-width: 0;
-}
-
-.about-notable-cat {
+.about-notable-stat {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  font-size: 0.68rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.09em;
-  color: #7c5815;
-}
-
-.about-notable-identity h3 {
-  margin: 0;
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: 1.18rem;
+  font-size: 0.78rem;
   font-weight: 700;
-  color: #1c1917;
-  line-height: 1.25;
-}
-
-.about-notable-years {
-  font-size: 0.8rem;
-  font-weight: 600;
   font-variant-numeric: tabular-nums;
-  color: #57534e;
-  letter-spacing: 0.02em;
+  color: #1f2937;
 }
 
-.about-notable-card p {
-  margin: 0 0 16px;
-  font-size: 0.88rem;
-  line-height: 1.65;
-  color: #44403c;
+.about-notable-stat i {
+  color: #4b5563;
+  font-size: 0.85rem;
 }
 
-/* Engraved Ebony & Brushed-Gold Museum Plaque Footer */
-.about-notable-card-foot {
-  margin-top: auto;
-  display: flex;
+.about-notable-cta {
+  display: inline-flex;
   align-items: center;
-  gap: 9px;
-  padding: 9px 13px;
-  border-radius: 6px;
-  background: linear-gradient(135deg, #231f1c 0%, #171412 100%);
-  border: 1px solid #b49248;
-  box-shadow: inset 0 1px 0 rgba(255, 232, 163, 0.16);
+  justify-content: center;
+  padding: 7px 15px;
+  border-radius: 999px;
+  background: #0032a0;
+  color: #ffffff !important;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 50, 160, 0.25);
+  transition: background 0.16s ease, transform 0.16s ease;
+}
+
+.about-notable-cta:hover {
+  background: #002170;
+  transform: translateY(-1px);
+}
+
+.about-notable-credit {
+  margin: 18px 0 0;
   font-size: 0.76rem;
-  font-weight: 600;
-  letter-spacing: 0.015em;
-  color: #f5e6c4;
+  color: #64748b;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 
-.about-notable-card-foot i {
-  color: #e5c158;
-  flex-shrink: 0;
-}
-
-@media (max-width: 840px) {
-  .about-notable-spotlight {
-    grid-template-columns: 1fr;
-    gap: 18px;
-    padding: 24px 22px;
-  }
-
-  .about-notable-spotlight-badge {
-    flex-direction: row;
-    justify-content: flex-start;
-    gap: 14px;
-    padding: 12px 14px;
-  }
-
-  .about-notable-monogram--gold {
-    width: 52px;
-    height: 58px;
-    border-radius: 26px 26px 8px 8px;
-    font-size: 1.05rem;
+@media (max-width: 1040px) {
+  .about-notable-portrait-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 640px) {
   .about-notable-section {
     padding: 48px 0 56px;
   }
 
-  .about-notable-grid {
+  .about-notable-portrait-grid {
     grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
   }
 }
 
