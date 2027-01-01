@@ -1230,10 +1230,211 @@
     }
   }
 
+  /* ------------------------------------------------------------------------
+     Phase 2.3: Tab 4 Enacted National GAA 2020–2026 (Keyset Cursor Pagination)
+     ------------------------------------------------------------------------ */
+  async function loadGaaDepartments() {
+    if (state.gaaDeptsLoaded) return;
+    const select = document.getElementById('bp-gaa-dept');
+    if (!select) return;
+    try {
+      const json = await fetchJSON(API_BASE + '/gaa/departments', 15000);
+      const depts = (json && Array.isArray(json.data)) ? json.data : [];
+      if (!depts.length) return;
+      const currentVal = select.value || '18';
+      clearNode(select);
+      depts.forEach(function (d) {
+        const opt = el('option', {
+          value: String(d.id),
+          textContent: String(d.id) + ' — ' + (d.description || d.slug || 'Department'),
+        });
+        if (String(d.id) === currentVal) opt.selected = true;
+        select.appendChild(opt);
+      });
+      state.gaaDeptsLoaded = true;
+    } catch (_) {
+      // Keep default DPWH (18) option if departments endpoint temporarily fails
+    }
+  }
+
+  function renderGaaTable() {
+    const tbody = document.getElementById('bp-gaa-tbody');
+    const loadedEl = document.getElementById('bp-gaa-loaded');
+    const loadMoreBtn = document.getElementById('bp-gaa-load-more');
+    const yearSelect = document.getElementById('bp-gaa-year');
+    const selectedYear = yearSelect ? yearSelect.value : '';
+
+    if (loadedEl) loadedEl.textContent = state.gaaRows.length.toLocaleString('en-PH');
+    if (loadMoreBtn) loadMoreBtn.hidden = !state.gaaNextCursor;
+    if (!tbody) return;
+    clearNode(tbody);
+
+    if (!state.gaaRows.length) {
+      tbody.appendChild(
+        el('tr', null, [
+          el('td', { colspan: '3', className: 'bp-loading-cell', textContent: 'No GAA 2020–2026 program families matched your current filter.' }),
+        ])
+      );
+      return;
+    }
+
+    state.gaaRows.forEach(function (item) {
+      const yearsObj = item.years || {};
+      const activeYearKeys = Object.keys(yearsObj)
+        .filter(function (y) { return yearsObj[y] && Number(yearsObj[y].amount) > 0; })
+        .sort();
+
+      let displayAmount = 0;
+      if (selectedYear && yearsObj[selectedYear]) {
+        displayAmount = Number(yearsObj[selectedYear].amount || 0);
+      } else {
+        activeYearKeys.forEach(function (y) {
+          displayAmount += Number(yearsObj[y].amount || 0);
+        });
+      }
+
+      const yearBadges = activeYearKeys.map(function (y) {
+        const isSel = selectedYear && y === selectedYear;
+        return el('span', {
+          className: 'bp-badge ' + (isSel ? 'bp-badge--primary' : 'bp-badge--neutral'),
+          style: 'margin:0 4px 4px 0;',
+          textContent: y + ': ' + formatCompactPHP(yearsObj[y].amount),
+        });
+      });
+
+      tbody.appendChild(
+        el('tr', null, [
+          el('td', null, [
+            el('div', { className: 'bp-project-title', textContent: item.name || 'Unnamed GAA Program' }),
+            el('div', {
+              className: 'bp-project-sub',
+              textContent: 'Dept ' + (item.department_id || '—') + ' · Agency ' + (item.agency_id || '—') + ' · ' + activeYearKeys.length + (activeYearKeys.length === 1 ? ' active year' : ' active years'),
+            }),
+          ]),
+          el('td', null, yearBadges.length ? yearBadges : [el('span', { className: 'bp-delta-zero', textContent: '—' })]),
+          el('td', { className: 'bp-num', textContent: formatPHP(displayAmount) }),
+        ])
+      );
+    });
+  }
+
+  async function loadGaaPrograms(append) {
+    if (state.gaaLoading) return;
+    const deptEl = document.getElementById('bp-gaa-dept');
+    const yearEl = document.getElementById('bp-gaa-year');
+    const queryEl = document.getElementById('bp-gaa-query');
+    const matchedEl = document.getElementById('bp-gaa-matched');
+    const amountEl = document.getElementById('bp-gaa-amount');
+    const tbody = document.getElementById('bp-gaa-tbody');
+    const errBox = document.getElementById('bp-gaa-error');
+    const errMsg = document.getElementById('bp-gaa-error-msg');
+    const loadMoreBtn = document.getElementById('bp-gaa-load-more');
+
+    const deptId = deptEl ? deptEl.value : '18';
+    const year = yearEl ? yearEl.value : '';
+    const q = queryEl ? queryEl.value.trim() : 'Rosales';
+
+    // CRITICAL: Always reset cursor & rows when starting a fresh query / filter change
+    if (!append) {
+      state.gaaNextCursor = null;
+      state.gaaRows = [];
+      if (tbody) {
+        clearNode(tbody);
+        tbody.appendChild(
+          el('tr', null, [
+            el('td', { colspan: '3', className: 'bp-loading-cell' }, [
+              el('span', { className: 'bp-spinner', 'aria-hidden': 'true' }),
+              'Searching enacted GAA 2020–2026 records…',
+            ]),
+          ])
+        );
+      }
+    } else if (loadMoreBtn) {
+      loadMoreBtn.disabled = true;
+    }
+
+    if (errBox) errBox.hidden = true;
+    state.gaaLoading = true;
+
+    try {
+      const params = new URLSearchParams();
+      if (q) params.set('q', q);
+      if (year) params.set('year', year);
+      params.set('limit', '100');
+      if (append && state.gaaNextCursor) {
+        params.set('cursor', state.gaaNextCursor);
+      }
+
+      const url = API_BASE + '/gaa/departments/' + encodeURIComponent(deptId) + '/programs?' + params.toString();
+      const json = await fetchJSON(url, 15000);
+      const meta = (json && json.meta) ? json.meta : {};
+      const rows = (json && Array.isArray(json.data)) ? json.data : [];
+
+      if (matchedEl) {
+        matchedEl.textContent = meta.matched !== undefined ? Number(meta.matched).toLocaleString('en-PH') : String(rows.length);
+      }
+      if (amountEl) {
+        amountEl.textContent = meta.matched_amount !== undefined ? formatCompactPHP(meta.matched_amount) : '—';
+      }
+
+      state.gaaRows = append ? state.gaaRows.concat(rows) : rows;
+      state.gaaNextCursor = json && json.next_cursor ? json.next_cursor : null;
+      state.gaaLoaded = true;
+      renderGaaTable();
+    } catch (err) {
+      if (errBox) errBox.hidden = false;
+      if (errMsg) {
+        errMsg.textContent = 'Unable to load GAA programs (' + (err && err.message ? err.message : 'Network error') + ').';
+      }
+      if (!append && tbody) {
+        clearNode(tbody);
+        tbody.appendChild(
+          el('tr', null, [
+            el('td', { colspan: '3', className: 'bp-loading-cell', textContent: 'Could not load GAA data. Use "Try Again" above.' }),
+          ])
+        );
+      }
+    } finally {
+      state.gaaLoading = false;
+      if (loadMoreBtn) loadMoreBtn.disabled = false;
+    }
+  }
+
+  function initGaaTab() {
+    loadGaaDepartments();
+    if (!state.gaaLoaded) {
+      loadGaaPrograms(false);
+    }
+  }
+
+  function initGaaControls() {
+    const deptEl = document.getElementById('bp-gaa-dept');
+    const yearEl = document.getElementById('bp-gaa-year');
+    const queryEl = document.getElementById('bp-gaa-query');
+    const searchBtn = document.getElementById('bp-gaa-search-btn');
+    const loadMoreBtn = document.getElementById('bp-gaa-load-more');
+    const retryBtn = document.getElementById('bp-gaa-retry');
+
+    if (deptEl) deptEl.addEventListener('change', function () { loadGaaPrograms(false); });
+    if (yearEl) yearEl.addEventListener('change', function () { loadGaaPrograms(false); });
+    if (searchBtn) searchBtn.addEventListener('click', function () { loadGaaPrograms(false); });
+    if (queryEl) {
+      queryEl.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          loadGaaPrograms(false);
+        }
+      });
+    }
+    if (loadMoreBtn) loadMoreBtn.addEventListener('click', function () { loadGaaPrograms(true); });
+    if (retryBtn) retryBtn.addEventListener('click', function () { loadGaaPrograms(false); });
+  }
+
   window.__bpLoadMap = loadMapProjects;
   window.__bpOpenProjectDetail = openProjectDetail;
   window.__bpRenderCharts = renderCharts;
   window.__bpLoadOffices = loadOfficesAndDistricts;
+  window.__bpInitGaa = initGaaTab;
 
   /* Expose shared helpers/state for subsequent modular extensions */
   window.__bp = {
@@ -1259,6 +1460,7 @@
     initProjectsControls();
     initDrawer();
     initOfficesControls();
+    initGaaControls();
     updateScopeNotice();
     loadProjects();
   });
