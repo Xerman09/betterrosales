@@ -8462,6 +8462,300 @@ body.gis-fs-lock {
 }
 
 /* ==========================================================================
+   Notable People of Rosales (about/index.html #notable-rosalians)
+   ========================================================================== */
+.about-notable-section {
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.about-notable-header {
+  max-width: 720px;
+  margin-bottom: 28px;
+}
+
+.about-notable-header h2 {
+  margin: 0 0 8px;
+  color: #0f172a;
+}
+
+.about-notable-header p {
+  margin: 0;
+  color: #475569;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.about-notable-spotlight {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+  padding: 26px 28px;
+  margin-bottom: 22px;
+  border-radius: 20px;
+  background:
+    radial-gradient(circle at 95% 12%, rgba(250, 204, 21, 0.16), transparent 44%),
+    linear-gradient(135deg, #061844 0%, #0032a0 62%, #1d4ed8 100%);
+  border: 1px solid rgba(250, 204, 21, 0.35);
+  box-shadow: 0 18px 40px rgba(6, 24, 68, 0.18);
+  color: #ffffff;
+}
+
+.about-notable-spotlight-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px 14px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.about-notable-spotlight-years {
+  font-size: 0.78rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: rgba(255, 255, 255, 0.88);
+  letter-spacing: 0.04em;
+}
+
+.about-notable-spotlight-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.about-notable-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.about-notable-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+
+.about-notable-pill--gold {
+  background: #facc15;
+  color: #061844;
+}
+
+.about-notable-pill--subtle {
+  background: rgba(255, 255, 255, 0.14);
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.about-notable-spotlight-body h3 {
+  margin: 0;
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.015em;
+}
+
+.about-notable-spotlight-body p {
+  margin: 0;
+  font-size: 0.91rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.about-notable-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 22px;
+  margin-top: 4px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.about-notable-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.about-notable-meta i {
+  color: #facc15;
+}
+
+.about-notable-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.about-notable-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 20px 22px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.about-notable-card:hover {
+  transform: translateY(-3px);
+  border-color: #bfdbfe;
+  box-shadow: 0 14px 28px rgba(0, 50, 160, 0.08);
+}
+
+.about-notable-card-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.about-notable-monogram {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  flex-shrink: 0;
+}
+
+.about-notable-monogram--gold {
+  width: 68px;
+  height: 68px;
+  border-radius: 18px;
+  font-size: 1.35rem;
+  background: linear-gradient(135deg, #facc15 0%, #eab308 100%);
+  color: #061844;
+  box-shadow: 0 8px 20px rgba(250, 204, 21, 0.35);
+}
+
+.about-notable-monogram--rose {
+  background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%);
+  color: #be123c;
+  border: 1px solid #fecdd3;
+}
+
+.about-notable-monogram--blue {
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+}
+
+.about-notable-monogram--emerald {
+  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+  color: #047857;
+  border: 1px solid #a7f3d0;
+}
+
+.about-notable-monogram--indigo {
+  background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+  color: #3730a3;
+  border: 1px solid #c7d2fe;
+}
+
+.about-notable-identity {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.about-notable-cat {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #0032a0;
+}
+
+.about-notable-identity h3 {
+  margin: 0;
+  font-size: 1.06rem;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.25;
+}
+
+.about-notable-years {
+  font-size: 0.78rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: #64748b;
+}
+
+.about-notable-card p {
+  margin: 0 0 14px;
+  font-size: 0.87rem;
+  line-height: 1.6;
+  color: #334155;
+}
+
+.about-notable-card-foot {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.about-notable-card-foot i {
+  color: #0032a0;
+  flex-shrink: 0;
+}
+
+@media (max-width: 840px) {
+  .about-notable-spotlight {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 22px 20px;
+  }
+
+  .about-notable-spotlight-badge {
+    flex-direction: row;
+    justify-content: flex-start;
+    padding: 12px 14px;
+  }
+
+  .about-notable-monogram--gold {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    font-size: 1.08rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-notable-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
    Top-of-Site Collapsible Rosales Civic Advisory Banner (#rosales-advisory-banner)
    ========================================================================== */
 .adv-banner {
