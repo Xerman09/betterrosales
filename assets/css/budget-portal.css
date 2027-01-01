@@ -9,6 +9,15 @@
   padding-bottom: 4rem;
 }
 
+.bp-main .breadcrumbs {
+  flex-wrap: wrap;
+  row-gap: 0.25rem;
+}
+
+.bp-nowrap {
+  white-space: nowrap;
+}
+
 .bp-main [hidden] {
   display: none !important;
 }
@@ -68,10 +77,11 @@
 }
 
 .bp-hero h1 {
-  font-size: clamp(1.5rem, 2.5vw, 2.15rem);
+  font-size: clamp(1.45rem, 2.35vw, 2.05rem);
   font-weight: 700;
   letter-spacing: -0.02em;
-  line-height: 1.2;
+  line-height: 1.22;
+  text-wrap: balance;
   color: #ffffff;
   margin: 0 0 0.75rem;
 }
@@ -227,8 +237,9 @@
   background: #ffffff;
   border-bottom: 1px solid #e2e8f0;
   position: sticky;
-  top: 0;
-  z-index: 40;
+  top: 73px;
+  z-index: 35;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
 }
 
 .bp-tablist {
@@ -1746,8 +1757,16 @@
 }
 
 @media (max-width: 600px) {
+  .bp-tabs-bar {
+    position: static;
+    box-shadow: none;
+  }
   .bp-hero {
     padding: 1.5rem 0 1.75rem;
+  }
+  .bp-hero-eyebrow {
+    border-radius: 10px;
+    line-height: 1.35;
   }
   .bp-kpi-grid,
   .bp-gaa-summary,
