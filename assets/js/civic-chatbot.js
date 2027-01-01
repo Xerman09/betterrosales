@@ -12,27 +12,43 @@
 
   var PREFIX = getPrefix();
 
-  function escapeHtml(str) {
-    return String(str)
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;')
-      .replace(/'/g, '&#39;');
+  var MAX_QUERY_LEN = 240;
+  var MAX_MESSAGES = 50;
+  var SEND_COOLDOWN_MS = 400;
+
+  function isSafeUrl(url, external) {
+    if (typeof url !== 'string' || !url) return false;
+    var trimmed = url.trim();
+    if (/^(javascript|data|vbscript):/i.test(trimmed)) return false;
+    if (trimmed.indexOf('//') === 0) return false;
+    if (external) return /^https:\/\//i.test(trimmed);
+    return /^tel:[0-9+()-]+$/i.test(trimmed) || /^[a-zA-Z0-9._/-]+(?:#[a-zA-Z0-9_-]+)?$/.test(trimmed);
   }
 
-  function link(label, href, external) {
-    var url = external ? href : PREFIX + href;
-    var attrs = external ? ' target="_blank" rel="noopener noreferrer"' : '';
-    return (
-      '<a class="brc-link" href="' +
-      escapeHtml(url) +
-      '"' +
-      attrs +
-      '>' +
-      escapeHtml(label) +
-      ' <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>'
-    );
+  function sanitizeInput(str) {
+    return String(str || '')
+      .replace(/[\u0000-\u001F\u007F]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .slice(0, MAX_QUERY_LEN);
+  }
+
+  function createSafeLink(label, href, external) {
+    var rawUrl = external ? href : PREFIX + href;
+    if (!isSafeUrl(rawUrl, !!external)) return null;
+    var a = document.createElement('a');
+    a.className = 'brc-link';
+    a.href = rawUrl;
+    if (external) {
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+    }
+    a.appendChild(document.createTextNode(label + ' '));
+    var ico = document.createElement('i');
+    ico.className = 'bi bi-arrow-up-right';
+    ico.setAttribute('aria-hidden', 'true');
+    a.appendChild(ico);
+    return a;
   }
 
   var QUICK_PROMPTS = [
@@ -306,10 +322,9 @@
 
     return {
       title: 'Let me point you to the right portal',
+      echoQuery: query,
       body:
-        'I couldn&rsquo;t find an exact local guide for &ldquo;' +
-        escapeHtml(query) +
-        '&rdquo;. You can explore all Rosales municipal services, use the National Forms Hub, or ask BetterGov&rsquo;s live national AI assistant (<strong>Kuya J / eGovAI</strong>).',
+        'You can explore all Rosales municipal services, use the Official Forms Hub, or ask BetterGov&rsquo;s live national AI assistant (<strong>Kuya J / eGovAI</strong>).',
       links: [
         { label: 'All Rosales Services', href: 'services/' },
         { label: 'Official Forms & Portals', href: 'services/forms.html' },
@@ -341,16 +356,12 @@
       '      <span class="brc-avatar" aria-hidden="true"><i class="bi bi-robot"></i></span>' +
       '      <div class="brc-bubble">Hello! Ask me about Rosales &amp; Philippine government services &mdash; requirements, steps, fees, offices, and hotlines.</div>' +
       '    </div>' +
-      '    <div class="brc-prompts" id="brc-prompts">' +
-      QUICK_PROMPTS.map(function (p) {
-        return '<button type="button" class="brc-prompt-pill">' + escapeHtml(p) + '</button>';
-      }).join('') +
-      '    </div>' +
+      '    <div class="brc-prompts" id="brc-prompts"></div>' +
       '  </div>' +
       '  <div class="brc-foot">' +
       '    <form class="brc-form" id="brc-form">' +
       '      <label for="brc-input" class="sr-only">Ask about permits, passports, IDs, offices, or hotlines</label>' +
-      '      <input type="text" id="brc-input" class="brc-input" placeholder="Ask about passports, IDs, permits, hotlines..." autocomplete="off" />' +
+      '      <input type="text" id="brc-input" class="brc-input" maxlength="240" placeholder="Ask about passports, IDs, permits, hotlines..." autocomplete="off" />' +
       '      <button type="submit" class="brc-send" aria-label="Send message"><i class="bi bi-send" aria-hidden="true"></i></button>' +
       '    </form>' +
       '    <p class="brc-disclaimer">Answers use verified BetterRosales.org &amp; official agency guides. Confirm requirements with the office before acting. <a href="https://chat.bettergov.ph/" target="_blank" rel="noopener noreferrer">Open eGovAI</a></p>' +
@@ -370,6 +381,28 @@
     var input = document.getElementById('brc-input');
     var messages = document.getElementById('brc-messages');
     var promptsWrap = document.getElementById('brc-prompts');
+    var lastSentAt = 0;
+
+    QUICK_PROMPTS.forEach(function (promptText) {
+      var pill = document.createElement('button');
+      pill.type = 'button';
+      pill.className = 'brc-prompt-pill';
+      pill.textContent = promptText;
+      pill.addEventListener('click', function () {
+        handleQuery(promptText);
+      });
+      promptsWrap.appendChild(pill);
+    });
+
+    function pruneMessages() {
+      var msgNodes = messages.querySelectorAll('.brc-msg');
+      while (msgNodes.length > MAX_MESSAGES) {
+        if (msgNodes[0].parentNode) {
+          msgNodes[0].parentNode.removeChild(msgNodes[0]);
+        }
+        msgNodes = messages.querySelectorAll('.brc-msg');
+      }
+    }
 
     function setOpen(open) {
       root.classList.toggle('is-open', open);
@@ -386,42 +419,74 @@
     function appendUserMessage(text) {
       var row = document.createElement('div');
       row.className = 'brc-msg brc-msg--user';
-      row.innerHTML = '<div class="brc-bubble">' + escapeHtml(text) + '</div>';
+      var bubble = document.createElement('div');
+      bubble.className = 'brc-bubble';
+      bubble.textContent = text;
+      row.appendChild(bubble);
       messages.appendChild(row);
+      pruneMessages();
       messages.scrollTop = Math.max(0, row.offsetTop - 12);
     }
 
     function appendBotAnswer(ans) {
-      var linksHtml =
-        ans.links && ans.links.length
-          ? '<div class="brc-links">' +
-            ans.links
-              .map(function (l) {
-                return link(l.label, l.href, l.external);
-              })
-              .join('') +
-            '</div>'
-          : '';
       var row = document.createElement('div');
       row.className = 'brc-msg brc-msg--bot';
-      row.innerHTML =
-        '<span class="brc-avatar" aria-hidden="true"><i class="bi bi-robot"></i></span>' +
-        '<div class="brc-bubble">' +
-        '  <div class="brc-ans-title">' +
-        escapeHtml(ans.title) +
-        '</div>' +
-        '  <div class="brc-ans-body">' +
-        ans.body +
-        '</div>' +
-        linksHtml +
-        '</div>';
+
+      var avatar = document.createElement('span');
+      avatar.className = 'brc-avatar';
+      avatar.setAttribute('aria-hidden', 'true');
+      var avatarIco = document.createElement('i');
+      avatarIco.className = 'bi bi-robot';
+      avatar.appendChild(avatarIco);
+
+      var bubble = document.createElement('div');
+      bubble.className = 'brc-bubble';
+
+      var titleEl = document.createElement('div');
+      titleEl.className = 'brc-ans-title';
+      titleEl.textContent = ans.title;
+      bubble.appendChild(titleEl);
+
+      if (ans.echoQuery) {
+        var echoEl = document.createElement('div');
+        echoEl.className = 'brc-ans-body';
+        echoEl.textContent =
+          'No exact local guide matched "' + ans.echoQuery + '". ';
+        bubble.appendChild(echoEl);
+      }
+
+      var bodyEl = document.createElement('div');
+      bodyEl.className = 'brc-ans-body';
+      bodyEl.innerHTML = ans.body;
+      bubble.appendChild(bodyEl);
+
+      if (ans.links && ans.links.length) {
+        var linksWrap = document.createElement('div');
+        linksWrap.className = 'brc-links';
+        ans.links.forEach(function (l) {
+          var anchor = createSafeLink(l.label, l.href, l.external);
+          if (anchor) linksWrap.appendChild(anchor);
+        });
+        if (linksWrap.childNodes.length) {
+          bubble.appendChild(linksWrap);
+        }
+      }
+
+      row.appendChild(avatar);
+      row.appendChild(bubble);
       messages.appendChild(row);
+      pruneMessages();
       messages.scrollTop = Math.max(0, row.offsetTop - 12);
     }
 
     function handleQuery(text) {
-      var clean = String(text || '').trim();
+      var now = Date.now();
+      if (now - lastSentAt < SEND_COOLDOWN_MS) return;
+
+      var clean = sanitizeInput(text);
       if (!clean) return;
+      lastSentAt = now;
+
       if (promptsWrap && promptsWrap.parentNode) {
         promptsWrap.style.display = 'none';
       }
@@ -453,13 +518,6 @@
       e.preventDefault();
       handleQuery(input.value);
     });
-
-    var pillBtns = promptsWrap.querySelectorAll('.brc-prompt-pill');
-    for (var i = 0; i < pillBtns.length; i++) {
-      pillBtns[i].addEventListener('click', function () {
-        handleQuery(this.textContent);
-      });
-    }
   }
 
   if (document.readyState === 'loading') {
