@@ -334,9 +334,7 @@
 
     if (!rows.length) {
       tbody.appendChild(
-        el('tr', null, [
-          el('td', { colspan: '6', className: 'bp-loading-cell', textContent: 'No FY 2027 projects matched the current filter.' }),
-        ])
+        el('div', { className: 'bp-loading-cell', textContent: 'No FY 2027 projects matched the current filter.' })
       );
       return;
     }
@@ -344,43 +342,74 @@
     rows.forEach(function (row) {
       const nep = row.nep_php;
       const house = row.hgab3_php !== undefined && row.hgab3_php !== null ? row.hgab3_php : row.house_php;
+      const primaryAmount = (house !== null && house !== undefined) ? house : nep;
       const delta = typeof row.delta_php === 'number'
         ? row.delta_php
         : ((house || 0) - (nep || 0));
 
-      let deltaClass = 'bp-delta-pill bp-delta-pill--zero';
-      let deltaText = '₱0';
-      if (delta > 0) {
-        deltaClass = 'bp-delta-pill bp-delta-pill--pos';
-        deltaText = '+' + formatCompactPHP(delta);
-      } else if (delta < 0) {
-        deltaClass = 'bp-delta-pill bp-delta-pill--neg';
-        deltaText = '-' + formatCompactPHP(Math.abs(delta));
-      }
-
+      const statusText = (row.status_label || row.group_label || row.bridge_group || 'LISTED').toUpperCase();
+      const rawPdf = row.pdf_url && (row.pdf_url.hgab3 || row.pdf_url.hgab2 || row.pdf_url.nep);
+      const safePdfUrl = safeExternalUrl(rawPdf);
       const hasCoords = typeof row.lat === 'number' && typeof row.lon === 'number';
-      const hasPdf = Boolean(row.pdf_url && (row.pdf_url.nep || row.pdf_url.hgab3 || row.pdf_url.hgab2));
 
-      const metaBadges = [];
+      const tagChildren = [
+        el('span', { className: 'bp-ledger-tag bp-ledger-tag--fy', textContent: 'FY 2027 DPWH' }),
+        el('span', { className: 'bp-ledger-tag bp-ledger-tag--status', textContent: statusText }),
+      ];
       if (hasCoords) {
-        metaBadges.push(
-          el('span', { className: 'bp-mini-tag bp-mini-tag--geo', title: 'Includes GPS coordinates' }, [
+        tagChildren.push(
+          el('span', { className: 'bp-ledger-tag bp-ledger-tag--geo', title: 'Includes GPS coordinates' }, [
             el('i', { className: 'bi bi-geo-alt-fill', 'aria-hidden': 'true' }),
-            'Mapped',
+            'MAPPED',
           ])
         );
       }
-      if (hasPdf) {
-        metaBadges.push(
-          el('span', { className: 'bp-mini-tag bp-mini-tag--pdf', title: 'Official PDF source page linked' }, [
+
+      const rightChildren = [
+        el('div', { className: 'bp-ledger-amount-wrap' }, [
+          el('strong', { className: 'bp-ledger-amount', textContent: formatPHP(primaryAmount) }),
+          (nep !== null && nep !== undefined && house !== null && house !== undefined && delta !== 0)
+            ? el('span', {
+                className: 'bp-ledger-delta ' + (delta > 0 ? 'bp-delta-pos' : 'bp-delta-neg'),
+                textContent: (delta > 0 ? '+' : '-') + formatCompactPHP(Math.abs(delta)) + ' vs. NEP',
+              })
+            : null,
+        ]),
+      ];
+
+      if (safePdfUrl) {
+        rightChildren.push(
+          el('a', {
+            href: safePdfUrl,
+            target: '_blank',
+            rel: 'noopener noreferrer',
+            className: 'bp-ledger-pdf-btn',
+            'aria-label': 'Open official PDF for ' + (row.title || 'project'),
+            onClick: function (e) { e.stopPropagation(); },
+          }, [
             el('i', { className: 'bi bi-file-earmark-pdf', 'aria-hidden': 'true' }),
             'PDF',
           ])
         );
+      } else {
+        rightChildren.push(
+          el('button', {
+            type: 'button',
+            className: 'bp-ledger-pdf-btn bp-ledger-pdf-btn--muted',
+            textContent: 'DETAILS',
+            onClick: function (e) {
+              e.stopPropagation();
+              if (typeof window.__bpOpenProjectDetail === 'function') {
+                window.__bpOpenProjectDetail(row);
+              }
+            },
+          })
+        );
       }
 
-      const tr = el('tr', {
-        className: 'bp-project-row',
+      const item = el('article', {
+        className: 'bp-project-row bp-ledger-row',
+        role: 'listitem',
         tabindex: '0',
         'aria-label': 'Inspect details for ' + (row.title || 'project'),
         onClick: function () {
@@ -397,45 +426,18 @@
           }
         },
       }, [
-        el('td', { className: 'bp-cell-title', 'data-label': 'Project' }, [
-          el('div', { className: 'bp-project-title-row' }, [
-            el('span', { className: 'bp-project-title', textContent: row.title || 'Untitled Project' }),
-            el('i', { className: 'bi bi-chevron-right bp-row-chevron', 'aria-hidden': 'true' }),
-          ]),
+        el('div', { className: 'bp-ledger-left' }, [
+          el('div', { className: 'bp-ledger-tags' }, tagChildren),
+          el('h3', { className: 'bp-ledger-title', textContent: row.title || 'Untitled Project' }),
           el('div', {
-            className: 'bp-project-sub',
-            textContent: [row.program, row.pap].filter(Boolean).join(' · ') || 'DPWH FY 2027',
-          }),
-          metaBadges.length ? el('div', { className: 'bp-project-tags' }, metaBadges) : null,
-        ]),
-        el('td', { className: 'bp-cell-office', 'data-label': 'Office' }, [
-          el('span', { className: 'bp-office-chip' }, [
-            el('i', { className: 'bi bi-building', 'aria-hidden': 'true' }),
-            el('span', { textContent: row.office || 'DPWH' }),
-          ]),
-        ]),
-        el('td', { className: 'bp-cell-status', 'data-label': 'Status' }, [
-          el('span', {
-            className: 'bp-badge bp-badge--dot ' + badgeClassForGroup(row.bridge_group),
-            textContent: row.status_label || row.group_label || row.bridge_group || 'Listed',
+            className: 'bp-ledger-sub',
+            textContent: [row.office, row.program].filter(Boolean).join(' · '),
           }),
         ]),
-        el('td', {
-          className: 'bp-num bp-cell-nep' + (nep === null || nep === undefined ? ' bp-num--muted' : ''),
-          'data-label': 'NEP FY 2027',
-          textContent: formatPHP(nep),
-        }),
-        el('td', {
-          className: 'bp-num bp-cell-house' + (house === null || house === undefined ? ' bp-num--muted' : ''),
-          'data-label': 'House Bill 10858',
-          textContent: formatPHP(house),
-        }),
-        el('td', { className: 'bp-num bp-cell-delta', 'data-label': 'Delta', title: formatPHP(delta) }, [
-          el('span', { className: deltaClass, textContent: deltaText }),
-        ]),
+        el('div', { className: 'bp-ledger-right' }, rightChildren),
       ]);
 
-      tbody.appendChild(tr);
+      tbody.appendChild(item);
     });
   }
 
@@ -460,11 +462,9 @@
     if (tbody) {
       clearNode(tbody);
       tbody.appendChild(
-        el('tr', null, [
-          el('td', { colspan: '6', className: 'bp-loading-cell' }, [
-            el('span', { className: 'bp-spinner', 'aria-hidden': 'true' }),
-            'Fetching live FY 2027 projects from BetterGov.ph…',
-          ]),
+        el('div', { className: 'bp-loading-cell' }, [
+          el('span', { className: 'bp-spinner', 'aria-hidden': 'true' }),
+          'Fetching live FY 2027 projects from BetterGov.ph…',
         ])
       );
     }
@@ -500,9 +500,7 @@
       if (tbody) {
         clearNode(tbody);
         tbody.appendChild(
-          el('tr', null, [
-            el('td', { colspan: '6', className: 'bp-loading-cell', textContent: 'Unable to load projects. Use "Try Again" above.' }),
-          ])
+          el('div', { className: 'bp-loading-cell', textContent: 'Unable to load projects. Use "Try Again" above.' })
         );
       }
     }

@@ -528,32 +528,16 @@
 
         <!-- List View -->
         <div id="bp-projects-list-view">
-          <div class="bp-table-card">
+          <div class="bp-ledger-card">
             <div class="bp-table-meta">
               <span id="bp-results-count">Loading FY 2027 projects…</span>
-              <span class="bp-table-hint">Click any project to inspect NEP vs. House PDF sources</span>
+              <span class="bp-table-hint">Click any project to inspect details &amp; map · Click PDF for official source</span>
             </div>
-            <div class="bp-table-scroll">
-              <table class="bp-table" aria-describedby="bp-results-count">
-                <thead>
-                  <tr>
-                    <th scope="col">Project Title &amp; Program</th>
-                    <th scope="col">Office</th>
-                    <th scope="col">Status</th>
-                    <th scope="col" class="bp-num">NEP FY 2027</th>
-                    <th scope="col" class="bp-num">House Bill 10858</th>
-                    <th scope="col" class="bp-num">Delta</th>
-                  </tr>
-                </thead>
-                <tbody id="bp-projects-tbody">
-                  <tr>
-                    <td colspan="6" class="bp-loading-cell">
-                      <span class="bp-spinner" aria-hidden="true"></span>
-                      Fetching live FY 2027 projects from BetterGov.ph…
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
+            <div id="bp-projects-tbody" class="bp-ledger-list" role="list" aria-describedby="bp-results-count">
+              <div class="bp-loading-cell">
+                <span class="bp-spinner" aria-hidden="true"></span>
+                Fetching live FY 2027 projects from BetterGov.ph…
+              </div>
             </div>
           </div>
 
