@@ -1087,9 +1087,153 @@
     }
   }
 
+  /* ------------------------------------------------------------------------
+     Phase 2.2: Tab 3 Offices & Districts (Pangasinan, Region I)
+     ------------------------------------------------------------------------ */
+  function activateDeoScopeInProjectsTab() {
+    state.scope = 'deo';
+    state.offset = 0;
+    state.group = '';
+    state.mapLoadedScope = null;
+
+    document.querySelectorAll('.bp-scope-btn').forEach(function (b) {
+      const active = b.getAttribute('data-scope') === 'deo';
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+
+    const pillContainer = document.getElementById('bp-group-pills');
+    if (pillContainer) {
+      pillContainer.querySelectorAll('.bp-pill').forEach(function (p) {
+        p.classList.toggle('is-active', (p.getAttribute('data-group') || '') === '');
+      });
+    }
+
+    updateScopeNotice();
+    switchTab('projects');
+    loadProjects();
+  }
+
+  async function loadOfficesAndDistricts(forceReload) {
+    if (state.districtsLoaded && !forceReload) return;
+    const grid = document.getElementById('bp-districts-grid');
+    const errBox = document.getElementById('bp-offices-error');
+    const errMsg = document.getElementById('bp-offices-error-msg');
+    if (errBox) errBox.hidden = true;
+    if (!grid) return;
+
+    clearNode(grid);
+    grid.appendChild(
+      el('div', { className: 'bp-loading-card' }, [
+        el('span', { className: 'bp-spinner', 'aria-hidden': 'true' }),
+        'Loading Pangasinan districts & DEO records…',
+      ])
+    );
+
+    try {
+      const url = API_BASE + '/hgab/2027/districts?region=I&q=Pangasinan';
+      const json = await fetchJSON(url, 15000);
+      const list = (json && json.data && Array.isArray(json.data.districts)) ? json.data.districts : [];
+      state.districtsLoaded = true;
+
+      // Sort 6th District (Rosales) first, then 5th District (co-served by 3rd DEO), then rest
+      const sorted = list.slice().sort(function (a, b) {
+        const a6 = String(a.id || '').includes('6th') ? 0 : (String(a.id || '').includes('5th') ? 1 : 2);
+        const b6 = String(b.id || '').includes('6th') ? 0 : (String(b.id || '').includes('5th') ? 1 : 2);
+        return a6 - b6;
+      });
+
+      clearNode(grid);
+      if (!sorted.length) {
+        grid.appendChild(el('div', { className: 'bp-loading-card', textContent: 'No Pangasinan district records returned.' }));
+        return;
+      }
+
+      sorted.forEach(function (d) {
+        const isSixth = String(d.id || '').includes('6th') || String(d.district_label || '').includes('6th');
+        const repName = d.representative && d.representative.name ? d.representative.name : 'Unresolved';
+        const attrCode = d.attribution && d.attribution.code ? 'Tier ' + d.attribution.code : 'Attribution';
+        const attrLabel = d.attribution && d.attribution.label ? d.attribution.label : '';
+        const headline = d.headline || {};
+        const offices = Array.isArray(d.offices) ? d.offices : [];
+        const safeUrl = safeExternalUrl(d.url);
+
+        const officeBadges = offices.map(function (o) {
+          const isThird = String(o.name || '').toLowerCase().includes('3rd');
+          return el('span', {
+            className: 'bp-badge ' + (isThird ? 'bp-badge--primary' : 'bp-badge--neutral'),
+            textContent: (o.name || 'DEO') + (o.tier ? ' (Tier ' + o.tier + ')' : ''),
+          });
+        });
+
+        const card = el('article', {
+          className: 'bp-district-card' + (isSixth ? ' bp-district-card--highlight' : ''),
+        }, [
+          el('div', { className: 'bp-district-top' }, [
+            el('div', null, [
+              el('h3', { textContent: d.label || d.district_label || 'Pangasinan District' }),
+              el('p', { className: 'bp-district-rep', textContent: 'Representative: ' + repName }),
+            ]),
+            el('div', { style: 'display:flex;flex-direction:column;align-items:flex-end;gap:4px;' }, [
+              isSixth ? el('span', { className: 'bp-badge bp-badge--primary', textContent: 'Rosales District' }) : null,
+              el('span', {
+                className: 'bp-badge ' + (attrCode === 'Tier B' ? 'bp-badge--warning' : 'bp-badge--info'),
+                textContent: attrCode,
+              }),
+            ]),
+          ]),
+          el('div', { className: 'bp-district-metrics' }, [
+            el('div', { className: 'bp-district-metric' }, [
+              el('span', { textContent: 'FY 2026 GAA' }),
+              el('strong', { textContent: formatCompactPHP(headline.fy2026_gaa_php) }),
+            ]),
+            el('div', { className: 'bp-district-metric' }, [
+              el('span', { textContent: 'FY 2027 NEP' }),
+              el('strong', { textContent: formatCompactPHP(headline.fy2027_nep_php) }),
+            ]),
+            el('div', { className: 'bp-district-metric' }, [
+              el('span', { textContent: 'House Bill 10858' }),
+              el('strong', { textContent: formatCompactPHP(headline.fy2027_hgab3_php) }),
+            ]),
+          ]),
+          officeBadges.length ? el('div', { className: 'bp-district-offices' }, officeBadges) : null,
+          el('div', { className: 'bp-district-foot' }, [
+            el('span', { textContent: attrLabel || 'Region I · Pangasinan' }),
+            safeUrl ? el('a', {
+              href: safeUrl,
+              target: '_blank',
+              rel: 'noopener noreferrer',
+              textContent: 'BetterGov Card ↗',
+            }) : null,
+          ]),
+        ]);
+
+        grid.appendChild(card);
+      });
+    } catch (err) {
+      if (errBox) errBox.hidden = false;
+      if (errMsg) {
+        errMsg.textContent = 'Unable to load Pangasinan districts (' + (err && err.message ? err.message : 'Network error') + ').';
+      }
+      clearNode(grid);
+    }
+  }
+
+  function initOfficesControls() {
+    const deoBtn = document.getElementById('bp-switch-to-deo-btn');
+    if (deoBtn) deoBtn.addEventListener('click', activateDeoScopeInProjectsTab);
+    const retryBtn = document.getElementById('bp-offices-retry');
+    if (retryBtn) {
+      retryBtn.addEventListener('click', function () {
+        loadOfficesAndDistricts(true);
+      });
+    }
+  }
+
   window.__bpLoadMap = loadMapProjects;
   window.__bpOpenProjectDetail = openProjectDetail;
   window.__bpRenderCharts = renderCharts;
+  window.__bpLoadOffices = loadOfficesAndDistricts;
 
   /* Expose shared helpers/state for subsequent modular extensions */
   window.__bp = {
@@ -1114,6 +1258,7 @@
     initTabs();
     initProjectsControls();
     initDrawer();
+    initOfficesControls();
     updateScopeNotice();
     loadProjects();
   });
