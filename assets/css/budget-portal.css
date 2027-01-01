@@ -9,6 +9,10 @@
   padding-bottom: 4rem;
 }
 
+.bp-main [hidden] {
+  display: none !important;
+}
+
 /* Hero */
 .bp-hero {
   background: linear-gradient(135deg, #061844 0%, #0032a0 65%, #0c44b8 100%);
