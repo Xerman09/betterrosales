@@ -988,3 +988,18 @@ document.addEventListener('DOMContentLoaded', () => {
     s.defer = true;
     document.head.appendChild(s);
 })();
+
+// ============================================================================
+// Auto-load Site-Wide BetterGov Civic Chatbot Widget
+// ============================================================================
+(function () {
+    if (document.querySelector('script[src*="assets/js/civic-chatbot.js"]')) return;
+    const mainScript = document.querySelector('script[src*="assets/js/main.js"]');
+    const src = mainScript ? mainScript.getAttribute('src') : '';
+    const match = src ? src.match(/^((?:\.\.\/)+)/) : null;
+    const prefix = match ? match[1] : '';
+    const s = document.createElement('script');
+    s.src = `${prefix}assets/js/civic-chatbot.js`;
+    s.defer = true;
+    document.head.appendChild(s);
+})();
