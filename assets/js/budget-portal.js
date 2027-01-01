@@ -26,6 +26,8 @@
     mapLoadedScope: null,
     leafletMap: null,
     leafletLayer: null,
+    drawerMap: null,
+    barangayLookup: null,
     districtsLoaded: false,
     gaaDeptsLoaded: false,
     gaaLoaded: false,
@@ -776,8 +778,126 @@
   function closeProjectDetail() {
     const drawer = document.getElementById('bp-detail-drawer');
     const backdrop = document.getElementById('bp-detail-backdrop');
+    if (state.drawerMap) {
+      try { state.drawerMap.remove(); } catch (_) {}
+      state.drawerMap = null;
+    }
     if (drawer) drawer.hidden = true;
     if (backdrop) backdrop.hidden = true;
+  }
+
+  async function ensureBarangayLookup() {
+    if (state.barangayLookup) return state.barangayLookup;
+    try {
+      const json = await fetchJSON('../data/rosales-barangays-map.json', 8000);
+      const list = (json && Array.isArray(json.barangays)) ? json.barangays : [];
+      state.barangayLookup = list.map(function (b) {
+        const shortName = b.shortLabel || b.name || '';
+        const aliases = [shortName.toLowerCase()];
+        if (shortName.toLowerCase().includes('tumana')) {
+          aliases.push(shortName.toLowerCase().replace('tumana', 'tomana'));
+        }
+        return {
+          name: b.name || shortName,
+          shortLabel: shortName,
+          lat: b.lat,
+          lon: b.lon,
+          aliases: aliases,
+        };
+      });
+    } catch (_) {
+      state.barangayLookup = [];
+    }
+    return state.barangayLookup;
+  }
+
+  function matchBarangaysInTitle(title) {
+    if (!title || !state.barangayLookup || !state.barangayLookup.length) return [];
+    const lower = String(title).toLowerCase();
+    // Sort longer names first so "Zone IV" matches before "Zone I", "Carmen West" before "Carmen"
+    const sorted = state.barangayLookup.slice().sort(function (a, b) {
+      return b.shortLabel.length - a.shortLabel.length;
+    });
+    const matched = [];
+    const seen = new Set();
+    sorted.forEach(function (b) {
+      const hit = b.aliases.some(function (alias) {
+        if (!alias) return false;
+        const escaped = alias.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        return new RegExp('\\b' + escaped + '\\b', 'i').test(lower);
+      });
+      if (hit && !seen.has(b.shortLabel) && typeof b.lat === 'number' && typeof b.lon === 'number') {
+        seen.add(b.shortLabel);
+        matched.push(b);
+      }
+    });
+    return matched;
+  }
+
+  function mountDrawerLocationMap(container, data) {
+    if (!container || !window.L) return;
+    if (state.drawerMap) {
+      try { state.drawerMap.remove(); } catch (_) {}
+      state.drawerMap = null;
+    }
+
+    const hasExactGps = typeof data.lat === 'number' && typeof data.lon === 'number' && Number.isFinite(data.lat) && Number.isFinite(data.lon);
+    const matchedBrgys = hasExactGps ? [] : matchBarangaysInTitle(data.title);
+
+    const map = window.L.map(container, {
+      scrollWheelZoom: false,
+      attributionControl: true,
+    });
+    state.drawerMap = map;
+
+    window.L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 18,
+      attribution: '&copy; OpenStreetMap',
+    }).addTo(map);
+
+    if (hasExactGps) {
+      const pt = [data.lat, data.lon];
+      map.setView(pt, 15);
+      window.L.circleMarker(pt, {
+        radius: 9,
+        fillColor: markerColorForGroup(data.bridge_group),
+        color: '#ffffff',
+        weight: 2.5,
+        fillOpacity: 0.95,
+      }).addTo(map).bindPopup(data.title || 'Project Site').openPopup();
+    } else if (matchedBrgys.length) {
+      const pts = [];
+      matchedBrgys.forEach(function (b) {
+        const pt = [b.lat, b.lon];
+        pts.push(pt);
+        window.L.circleMarker(pt, {
+          radius: 8,
+          fillColor: '#0032a0',
+          color: '#ffffff',
+          weight: 2,
+          dashArray: '3 3',
+          fillOpacity: 0.85,
+        }).addTo(map).bindPopup('Brgy. ' + b.shortLabel + ' (Approx. barangay center)');
+      });
+      if (pts.length === 1) {
+        map.setView(pts[0], 14);
+      } else {
+        map.fitBounds(pts, { padding: [28, 28], maxZoom: 14 });
+      }
+    } else {
+      map.setView(ROSALES_CENTER, 12);
+      window.L.circleMarker(ROSALES_CENTER, {
+        radius: 8,
+        fillColor: '#475569',
+        color: '#ffffff',
+        weight: 2,
+        fillOpacity: 0.75,
+      }).addTo(map).bindPopup('Rosales, Pangasinan (General location)');
+    }
+
+    window.setTimeout(function () {
+      if (state.drawerMap === map) map.invalidateSize();
+    }, 100);
   }
 
   function renderDrawerContent(data, isLoading) {
@@ -837,18 +957,57 @@
     });
     body.appendChild(dl);
 
-    if (typeof data.lat === 'number' && typeof data.lon === 'number') {
-      const gmaps = safeExternalUrl('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(data.lat + ',' + data.lon));
-      body.appendChild(
-        el('div', { className: 'bp-callout bp-callout--info' }, [
-          el('i', { className: 'bi bi-geo-alt-fill', 'aria-hidden': 'true' }),
-          el('div', null, [
-            el('strong', { textContent: 'GPS Coordinates: ' }),
-            document.createTextNode(data.lat.toFixed(5) + ', ' + data.lon.toFixed(5) + ' '),
-            gmaps ? el('a', { href: gmaps, target: '_blank', rel: 'noopener noreferrer', textContent: '(Open in Google Maps)' }) : null,
+    const hasExactGps = typeof data.lat === 'number' && typeof data.lon === 'number' && Number.isFinite(data.lat) && Number.isFinite(data.lon);
+    const matchedBrgys = hasExactGps ? [] : matchBarangaysInTitle(data.title);
+    const mapQueryLat = hasExactGps ? data.lat : (matchedBrgys.length ? matchedBrgys[0].lat : ROSALES_CENTER[0]);
+    const mapQueryLon = hasExactGps ? data.lon : (matchedBrgys.length ? matchedBrgys[0].lon : ROSALES_CENTER[1]);
+    const gmaps = safeExternalUrl('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(mapQueryLat + ',' + mapQueryLon));
+
+    let locBadgeClass = 'bp-badge--neutral';
+    let locBadgeText = 'Municipality of Rosales (General)';
+    let locCaption = 'No exact GPS or barangay listed in API — centered on Rosales, Pangasinan.';
+    if (hasExactGps) {
+      locBadgeClass = 'bp-badge--success';
+      locBadgeText = 'Exact GPS (DPWH / BetterGov API)';
+      locCaption = 'Coordinates: ' + data.lat.toFixed(5) + ', ' + data.lon.toFixed(5);
+    } else if (matchedBrgys.length) {
+      locBadgeClass = 'bp-badge--info';
+      locBadgeText = 'Approx. Barangay Center';
+      locCaption = 'Matched from project title: ' + matchedBrgys.map(function (b) { return 'Brgy. ' + b.shortLabel; }).join(', ');
+    }
+
+    const mapCanvas = el('div', {
+      className: 'bp-drawer-map-canvas',
+      'aria-label': 'Project location map',
+    });
+
+    body.appendChild(
+      el('div', { className: 'bp-drawer-map-card' }, [
+        el('div', { className: 'bp-drawer-map-head' }, [
+          el('span', { className: 'bp-drawer-map-title' }, [
+            el('i', { className: 'bi bi-pin-map-fill', 'aria-hidden': 'true' }),
+            'Project Location',
           ]),
-        ])
-      );
+          el('span', { className: 'bp-badge ' + locBadgeClass, textContent: locBadgeText }),
+        ]),
+        mapCanvas,
+        el('div', { className: 'bp-drawer-map-foot' }, [
+          el('span', { textContent: locCaption }),
+          gmaps ? el('a', {
+            href: gmaps,
+            target: '_blank',
+            rel: 'noopener noreferrer',
+            className: 'bp-drawer-map-link',
+          }, [
+            'Google Maps ',
+            el('i', { className: 'bi bi-box-arrow-up-right', 'aria-hidden': 'true' }),
+          ]) : null,
+        ]),
+      ])
+    );
+
+    if (window.L) {
+      mountDrawerLocationMap(mapCanvas, data);
     }
 
     if (isLoading) {
@@ -899,6 +1058,7 @@
     if (drawer) drawer.hidden = false;
     if (backdrop) backdrop.hidden = false;
 
+    await ensureBarangayLookup();
     renderDrawerContent(row, true);
 
     if (!row || !row.id) {
