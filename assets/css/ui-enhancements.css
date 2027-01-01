@@ -8535,48 +8535,6 @@ body.gis-fs-lock {
   transform: scale(1.03);
 }
 
-.about-notable-frame--monogram {
-  background:
-    radial-gradient(circle at 50% 26%, rgba(59, 130, 246, 0.22), transparent 58%),
-    linear-gradient(165deg, #0b2666 0%, #1e3a8a 46%, #cbd5e1 100%);
-}
-
-.about-notable-monogram-stage {
-  position: absolute;
-  inset: 0 0 42% 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 20px;
-}
-
-.about-notable-monogram-ring {
-  width: 96px;
-  height: 96px;
-  border-radius: 50%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: 2rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  color: #ffffff;
-  background: rgba(255, 255, 255, 0.12);
-  border: 2px solid rgba(255, 255, 255, 0.42);
-  box-shadow: 0 12px 28px rgba(2, 8, 28, 0.24);
-}
-
-.about-notable-monogram-label {
-  font-size: 0.7rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: rgba(255, 255, 255, 0.84);
-}
-
 .about-notable-overlay {
   position: absolute;
   inset: 0;

@@ -5,6 +5,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 ## [Unreleased]
 
 ### Added
+- **Removed Emilio Binavince Monogram Card from Notable People** (`about/index.html`, `assets/css/ui-enhancements.css`, `sw.js` `v67`): removed the Emilio Binavince card (no public-domain portrait available) and unused `.about-notable-frame--monogram` CSS so all 5 Notable People cards display verified Wikimedia Commons portraits, and bumped `sw.js` to `v67`.
 - **About BetterRosales.org Open Civic Initiative Section on `/about/`** (`about/index.html`, `assets/css/ui-enhancements.css`, `sw.js` `v66`): added `#about-initiative` explaining the volunteer-built ₱0-cost BetterGov.ph portal, listing verified public data sources, linking to BetterGov.ph, GitHub, and `/contact/`, and bumped `sw.js` to `v66`.
 - **Festivals, Local Economy & OTOP Highlights Section on `/about/`** (`about/index.html`, `assets/css/ui-enhancements.css`): added `#economy-festivals` highlighting the June 13 Patronal Fiesta, November 28 Founding Anniversary, Carmen *Tinapa* (OTOP) & *Tupig*, and agribusiness/commercial economy with links to `/tourism/` and `/statistics/`.
 - **Geographic Boundaries & How to Get Here Section on `/about/`** (`about/index.html`, `assets/css/ui-enhancements.css`): added `#boundaries-access` with a 4-direction neighboring municipality compass (Villasis, Balungao, Cuyapo, Santo Tomas) paired with a TPLEX, Carmen Bus Hub, and Poblacion access card linking to `#gis-directory`.
