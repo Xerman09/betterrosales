@@ -1158,8 +1158,14 @@
    10. History Timeline (Modern High-Contrast Nodes)
    -------------------------------------------------------------------------- */
 .history-section {
-  background: #f8fafc !important;
-  border-top: 1px solid #e2e8f0;
+  background:
+    radial-gradient(circle at 12% 14%, rgba(0, 50, 160, 0.06), transparent 40%),
+    radial-gradient(circle at 88% 86%, rgba(234, 179, 8, 0.07), transparent 42%),
+    radial-gradient(rgba(15, 23, 42, 0.055) 1px, transparent 1px),
+    linear-gradient(180deg, #f0f5ff 0%, #f8fafc 48%, #f1f5f9 100%) !important;
+  background-size: 100% 100%, 100% 100%, 24px 24px, 100% 100% !important;
+  border-top: 1px solid #dbe4f0;
+  border-bottom: 1px solid #dbe4f0;
   padding: 80px 0 !important;
 }
 
@@ -7903,18 +7909,36 @@ body.gis-fs-lock {
 }
 
 /* Literal Alternating Vertical Timeline (about/index.html) */
+.about-timeline-section {
+  position: relative;
+  background:
+    radial-gradient(circle at 10% 12%, rgba(0, 50, 160, 0.07), transparent 42%),
+    radial-gradient(circle at 90% 88%, rgba(234, 179, 8, 0.08), transparent 44%),
+    radial-gradient(rgba(15, 23, 42, 0.06) 1px, transparent 1px),
+    linear-gradient(180deg, #eef4ff 0%, #f8fafc 48%, #f1f5f9 100%);
+  background-size: 100% 100%, 100% 100%, 24px 24px, 100% 100%;
+  border-top: 1px solid #dbe4f0;
+  border-bottom: 1px solid #dbe4f0;
+}
+
 .about-timeline {
   position: relative;
-  max-width: 980px;
+  max-width: 1020px;
   margin: 0 auto;
-  padding: 12px 0;
+  padding: 40px 36px;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid #dbe4f0;
+  border-radius: 24px;
+  box-shadow: 0 18px 44px rgba(15, 23, 42, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.9);
 }
 
 .about-timeline::before {
   content: '';
   position: absolute;
-  top: 0;
-  bottom: 0;
+  top: 36px;
+  bottom: 36px;
   left: 50%;
   width: 3px;
   transform: translateX(-50%);
@@ -8092,8 +8116,15 @@ body.gis-fs-lock {
 }
 
 @media (max-width: 768px) {
+  .about-timeline {
+    padding: 24px 16px;
+    border-radius: 18px;
+  }
+
   .about-timeline::before {
-    left: 14px;
+    top: 24px;
+    bottom: 24px;
+    left: 26px;
     transform: none;
   }
 
@@ -8106,15 +8137,15 @@ body.gis-fs-lock {
 
   .about-tl-node,
   .about-tl-item:nth-child(even) .about-tl-node {
-    left: 4px;
+    left: 0;
     right: auto;
   }
 
   .about-tl-card::after,
   .about-tl-item:nth-child(even) .about-tl-card::after {
-    left: -18px;
+    left: -22px;
     right: auto;
-    width: 18px;
+    width: 22px;
   }
 }
 
