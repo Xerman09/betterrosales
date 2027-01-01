@@ -28,6 +28,7 @@
     leafletLayer: null,
     drawerMap: null,
     barangayLookup: null,
+    rosalesBoundary: null,
     districtsLoaded: false,
     gaaDeptsLoaded: false,
     gaaLoaded: false,
@@ -624,6 +625,40 @@
     }
   }
 
+  async function ensureRosalesBoundary() {
+    if (state.rosalesBoundary) return state.rosalesBoundary;
+    try {
+      const json = await fetchJSON('../data/rosales-gis.json', 8000);
+      if (json && json.boundary && json.boundary.type && json.boundary.coordinates) {
+        state.rosalesBoundary = json.boundary;
+      }
+    } catch (_) {
+      state.rosalesBoundary = null;
+    }
+    return state.rosalesBoundary;
+  }
+
+  function addRosalesBoundaryToMap(map) {
+    if (!map || !window.L) return;
+    ensureRosalesBoundary().then(function (boundary) {
+      if (!boundary || !map || !map._container) return;
+      try {
+        const layer = window.L.geoJSON(boundary, {
+          interactive: false,
+          style: {
+            color: '#0032a0',
+            weight: 2.5,
+            opacity: 0.9,
+            dashArray: '6 4',
+            fillColor: '#0032a0',
+            fillOpacity: 0.08,
+          },
+        }).addTo(map);
+        if (typeof layer.bringToBack === 'function') layer.bringToBack();
+      } catch (_) {}
+    });
+  }
+
   function ensureLeafletMap() {
     const mapEl = document.getElementById('bp-leaflet-map');
     if (!mapEl) return null;
@@ -648,6 +683,7 @@
         maxZoom: 18,
         attribution: '&copy; OpenStreetMap contributors',
       }).addTo(state.leafletMap);
+      addRosalesBoundaryToMap(state.leafletMap);
       state.leafletLayer = window.L.layerGroup().addTo(state.leafletMap);
     }
     window.setTimeout(function () {
@@ -854,6 +890,7 @@
       maxZoom: 18,
       attribution: '&copy; OpenStreetMap',
     }).addTo(map);
+    addRosalesBoundaryToMap(map);
 
     if (hasExactGps) {
       const pt = [data.lat, data.lon];

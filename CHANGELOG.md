@@ -5,6 +5,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 ## [Unreleased]
 
 ### Added
+- **Rosales Municipal Boundary Border & Highlight on Budget Portal Maps** (`assets/js/budget-portal.js`, `sw.js` `v74`): rendered the verified OpenStreetMap Rosales municipal boundary GeoJSON polygon (`data/rosales-gis.json`) as a crisp civic-blue dashed border with subtle `8%` fill highlight across both the full Map View and the Project Detail Drawer map, and bumped `sw.js` to `v74`.
 - **Interactive Project Location Map in Budget Portal Detail Drawer** (`assets/js/budget-portal.js`, `assets/css/budget-portal.css`, `sw.js` `v73`): added an embedded `220px` Leaflet location map inside the FY 2027 project detail drawer that plots exact DPWH/BetterGov API GPS coordinates when available (`Exact GPS`), automatically falls back to verified Rosales barangay center pins matched from `data/rosales-barangays-map.json` (`Approx. Barangay Center`), or centers on Rosales (`General`), complete with a direct Google Maps link (`rel="noopener noreferrer"`), and bumped `sw.js` to `v73`.
 
 ### Changed
