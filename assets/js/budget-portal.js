@@ -879,8 +879,217 @@
     });
   }
 
+  /* ------------------------------------------------------------------------
+     Phase 2.1: Tab 2 Charts (NEP vs. House, Change Groups, Top 10 Projects)
+     ------------------------------------------------------------------------ */
+  function destroyChart(key) {
+    if (state.charts[key]) {
+      try { state.charts[key].destroy(); } catch (_) {}
+      state.charts[key] = null;
+    }
+  }
+
+  function renderCharts() {
+    const scopeBadge = document.getElementById('bp-charts-scope-badge');
+    const subtitle = document.getElementById('bp-charts-subtitle');
+    const totalsFoot = document.getElementById('bp-chart-totals-summary');
+    const groupsFoot = document.getElementById('bp-chart-groups-summary');
+
+    const scopeLabel = state.scope === 'rosales'
+      ? 'Rosales Only (Region I)'
+      : 'Pangasinan 3rd DEO (Shared Office)';
+    if (scopeBadge) scopeBadge.textContent = scopeLabel;
+    if (subtitle) {
+      subtitle.textContent = 'Computed live from ' + state.total + ' matched FY 2027 projects (' + scopeLabel + ').';
+    }
+
+    const nepTotal = state.sums && typeof state.sums.nep_php === 'number' ? state.sums.nep_php : 0;
+    const houseTotal = state.sums && typeof state.sums.hgab3_php === 'number'
+      ? state.sums.hgab3_php
+      : (state.sums && typeof state.sums.hgab2_php === 'number' ? state.sums.hgab2_php : 0);
+
+    if (totalsFoot) {
+      totalsFoot.textContent = 'NEP FY 2027: ' + formatPHP(nepTotal) + ' · House Bill 10858: ' + formatPHP(houseTotal) + ' (non-additive budget versions).';
+    }
+
+    const rows = state.allRowsForCharts.length ? state.allRowsForCharts : state.rows;
+    const groupOrder = [
+      { key: 'house_only', label: 'House Only', color: '#7c3aed' },
+      { key: 'increased', label: 'Increased', color: '#059669' },
+      { key: 'unchanged', label: 'Unchanged', color: '#0032a0' },
+      { key: 'decreased', label: 'Decreased', color: '#d97706' },
+      { key: 'nep_only', label: 'NEP Only', color: '#dc2626' },
+      { key: 'scope_review', label: 'Scope Review', color: '#0284c7' },
+    ];
+    const groupCounts = {};
+    const groupAmounts = {};
+    groupOrder.forEach(function (g) { groupCounts[g.key] = 0; groupAmounts[g.key] = 0; });
+
+    rows.forEach(function (r) {
+      const k = groupCounts[r.bridge_group] !== undefined ? r.bridge_group : 'unchanged';
+      groupCounts[k] += 1;
+      const amt = (r.hgab3_php !== undefined && r.hgab3_php !== null) ? r.hgab3_php : (r.house_php || r.nep_php || 0);
+      groupAmounts[k] += Number(amt || 0);
+    });
+
+    if (groupsFoot) {
+      const parts = groupOrder
+        .filter(function (g) { return groupCounts[g.key] > 0; })
+        .map(function (g) { return g.label + ': ' + groupCounts[g.key] + ' (' + formatCompactPHP(groupAmounts[g.key]) + ')'; });
+      groupsFoot.textContent = parts.length ? parts.join(' · ') : 'Waiting for FY 2027 project data…';
+    }
+
+    if (typeof window.Chart !== 'function') return;
+
+    // 1. NEP vs. House Totals
+    const cTotals = document.getElementById('bp-chart-totals');
+    if (cTotals) {
+      destroyChart('totals');
+      state.charts.totals = new window.Chart(cTotals, {
+        type: 'bar',
+        data: {
+          labels: ['NEP FY 2027 (Proposed)', 'House Bill 10858 (3rd Reading)'],
+          datasets: [{
+            label: 'Total Allocation (PHP)',
+            data: [nepTotal, houseTotal],
+            backgroundColor: ['#2563eb', '#0032a0'],
+            borderRadius: 8,
+            maxBarThickness: 72,
+          }],
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label: function (ctx) { return formatPHP(ctx.raw); },
+              },
+            },
+          },
+          scales: {
+            y: {
+              beginAtZero: true,
+              ticks: {
+                callback: function (v) { return formatCompactPHP(v); },
+              },
+            },
+          },
+        },
+      });
+    }
+
+    // 2. Group Breakdown
+    const cGroups = document.getElementById('bp-chart-groups');
+    if (cGroups) {
+      destroyChart('groups');
+      state.charts.groups = new window.Chart(cGroups, {
+        type: 'bar',
+        data: {
+          labels: groupOrder.map(function (g) { return g.label; }),
+          datasets: [{
+            label: 'Projects',
+            data: groupOrder.map(function (g) { return groupCounts[g.key]; }),
+            backgroundColor: groupOrder.map(function (g) { return g.color; }),
+            borderRadius: 6,
+            maxBarThickness: 44,
+          }],
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                afterLabel: function (ctx) {
+                  const g = groupOrder[ctx.dataIndex];
+                  return 'Allocation: ' + formatPHP(groupAmounts[g.key]);
+                },
+              },
+            },
+          },
+          scales: {
+            y: {
+              beginAtZero: true,
+              ticks: { precision: 0 },
+            },
+          },
+        },
+      });
+    }
+
+    // 3. Top 10 Projects by Allocation
+    const cTop10 = document.getElementById('bp-chart-top10');
+    if (cTop10) {
+      destroyChart('top10');
+      const ranked = rows
+        .map(function (r) {
+          const house = r.hgab3_php !== undefined && r.hgab3_php !== null ? r.hgab3_php : (r.house_php || 0);
+          const nep = r.nep_php || 0;
+          return {
+            title: r.title || 'Untitled Project',
+            house: Number(house || 0),
+            nep: Number(nep || 0),
+            sortVal: Math.max(Number(house || 0), Number(nep || 0)),
+          };
+        })
+        .sort(function (a, b) { return b.sortVal - a.sortVal; })
+        .slice(0, 10);
+
+      state.charts.top10 = new window.Chart(cTop10, {
+        type: 'bar',
+        data: {
+          labels: ranked.map(function (r) {
+            return r.title.length > 52 ? r.title.slice(0, 50) + '…' : r.title;
+          }),
+          datasets: [
+            {
+              label: 'NEP FY 2027',
+              data: ranked.map(function (r) { return r.nep; }),
+              backgroundColor: '#93c5fd',
+              borderRadius: 4,
+            },
+            {
+              label: 'House Bill 10858',
+              data: ranked.map(function (r) { return r.house; }),
+              backgroundColor: '#0032a0',
+              borderRadius: 4,
+            },
+          ],
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            tooltip: {
+              callbacks: {
+                title: function (items) {
+                  const idx = items && items[0] ? items[0].dataIndex : 0;
+                  return ranked[idx] ? ranked[idx].title : '';
+                },
+                label: function (ctx) { return ctx.dataset.label + ': ' + formatPHP(ctx.raw); },
+              },
+            },
+          },
+          scales: {
+            x: {
+              beginAtZero: true,
+              ticks: {
+                callback: function (v) { return formatCompactPHP(v); },
+              },
+            },
+          },
+        },
+      });
+    }
+  }
+
   window.__bpLoadMap = loadMapProjects;
   window.__bpOpenProjectDetail = openProjectDetail;
+  window.__bpRenderCharts = renderCharts;
 
   /* Expose shared helpers/state for subsequent modular extensions */
   window.__bp = {
