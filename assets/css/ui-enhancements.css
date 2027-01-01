@@ -9469,6 +9469,218 @@ body.gis-fs-lock {
   }
 }
 
+/* ==========================================================================
+   Population Trends Chart Section (#population-trends)
+   ========================================================================== */
+.pop-trends-section {
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+}
+
+.pop-trends-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.pop-trends-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: #eef4ff;
+  color: #0032a0;
+  font-size: 0.78rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.pop-trends-header h2 {
+  margin: 0 0 6px;
+  font-size: clamp(1.55rem, 2.6vw, 2rem);
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.pop-trends-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.94rem;
+}
+
+.pop-trends-summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.pop-trends-pill {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 16px 24px;
+  border-radius: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.pop-trends-pill--base {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+  color: #0f172a;
+}
+
+.pop-trends-pill--base .pop-trends-pill-yr {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.pop-trends-pill--current {
+  background: #0032a0;
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(0, 50, 160, 0.24);
+}
+
+.pop-trends-pill--current .pop-trends-pill-yr {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.pop-trends-pill--growth {
+  background: #ecfdf5;
+  border: 1px solid #10b981;
+  color: #059669;
+}
+
+.pop-trends-pill--growth .pop-trends-pill-yr {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.pop-trends-pill-val {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.pop-trends-arrow {
+  font-size: 1.25rem;
+  color: #64748b;
+  font-weight: 700;
+}
+
+.pop-trends-chart-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 20px 20px 12px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+}
+
+.pop-trends-chart-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.pop-trends-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+.pop-trends-axis-lbl {
+  fill: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.pop-trends-dot {
+  fill: #0032a0;
+  stroke: #ffffff;
+  stroke-width: 3;
+  cursor: pointer;
+  transition: r 0.15s ease, fill 0.15s ease;
+}
+
+.pop-trends-dot:hover,
+.pop-trends-dot:focus {
+  r: 8;
+  fill: #1d4ed8;
+  outline: none;
+}
+
+.pop-trends-tooltip {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  padding: 9px 13px;
+  border-radius: 10px;
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.25);
+  z-index: 5;
+}
+
+.pop-trends-tooltip.is-visible {
+  opacity: 1;
+}
+
+.pop-trends-tt-val {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: #fde047;
+  font-variant-numeric: tabular-nums;
+}
+
+.pop-trends-tt-sub {
+  font-size: 0.72rem;
+  color: #cbd5e1;
+}
+
+.pop-trends-source {
+  text-align: center;
+  margin: 16px 0 0;
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.pop-trends-source a {
+  color: #0032a0;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.pop-trends-source a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .pop-trends-pill {
+    padding: 12px 16px;
+  }
+
+  .pop-trends-pill-val {
+    font-size: 1.25rem;
+  }
+
+  .pop-trends-chart-card {
+    padding: 12px 10px 8px;
+  }
+}
+
 @media (max-width: 480px) {
   .brc-root {
     right: 14px;

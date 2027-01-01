@@ -379,9 +379,47 @@
         </div>
 
         <p class="data-source">
-          <i class="bi bi-info-circle"></i> Notice: Granular annual fiscal SRE totals, historical census series, and DTI
+          <i class="bi bi-info-circle"></i> Notice: Granular annual fiscal SRE totals and DTI
           CMCI pillar scores are not connected to a live dataset here; consult the official national portals below for
           authoritative Rosales filings.
+        </p>
+      </div>
+    </section>
+
+    <!-- Population Trends (PSA Census 1990–2020) -->
+    <section class="section pop-trends-section" id="population-trends" aria-labelledby="stats-pop-trends-heading">
+      <div class="container">
+        <div class="pop-trends-header">
+          <span class="pop-trends-eyebrow">
+            <i class="bi bi-graph-up-arrow" aria-hidden="true"></i> Growth
+          </span>
+          <h2 id="stats-pop-trends-heading">Population Trends</h2>
+          <p>Historical growth from 1990 to 2020</p>
+        </div>
+
+        <div class="pop-trends-summary" aria-label="Rosales population growth summary">
+          <div class="pop-trends-pill pop-trends-pill--base">
+            <span class="pop-trends-pill-yr">1990</span>
+            <strong class="pop-trends-pill-val">45,275</strong>
+          </div>
+          <span class="pop-trends-arrow" aria-hidden="true">&rarr;</span>
+          <div class="pop-trends-pill pop-trends-pill--current">
+            <span class="pop-trends-pill-yr">2020</span>
+            <strong class="pop-trends-pill-val">66,711</strong>
+          </div>
+          <div class="pop-trends-pill pop-trends-pill--growth">
+            <span class="pop-trends-pill-yr">Growth</span>
+            <strong class="pop-trends-pill-val">+47.3%</strong>
+          </div>
+        </div>
+
+        <div class="pop-trends-chart-card">
+          <div class="pop-trends-chart-wrap" data-pop-trends-chart></div>
+        </div>
+
+        <p class="pop-trends-source">
+          <i class="bi bi-info-circle" aria-hidden="true"></i>
+          Source: <a href="https://psa.gov.ph/classification/psgc/barangays/0105532000" target="_blank" rel="noopener noreferrer">Philippine Statistics Authority (PSA)</a>
         </p>
       </div>
     </section>
@@ -600,6 +638,7 @@
   <script defer src="../assets/js/translations.js"></script>
   <script defer src="../assets/js/info-bar.js"></script>
   <script defer src="../assets/js/main.js"></script>
+  <script defer src="../assets/js/population-trends.js"></script>
   <script defer src="../assets/js/version.js"></script>
   <script defer src="../assets/js/statistics-new.js"></script>
 </body>
