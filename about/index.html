@@ -303,71 +303,108 @@
       </section>
 
       <!-- Historical Timeline -->
-      <section class="section bg-alt about-timeline-section">
+      <section class="section bg-alt about-timeline-section" aria-labelledby="about-history-heading">
         <div class="container">
           <div class="about-timeline-header">
             <span class="about-rosales-eyebrow">
               <i class="bi bi-clock-history" aria-hidden="true"></i> Historical Milestones
             </span>
-            <h2>History of Rosales (1852 – Present)</h2>
+            <h2 id="about-history-heading">History of Rosales (1852 – Present)</h2>
             <p>From its 1852 Royal Decree founding to becoming Eastern Pangasinan&rsquo;s premier commercial and expressway gateway.</p>
+            <nav class="about-tl-jump-nav" aria-label="Jump to historical milestone">
+              <button type="button" class="about-tl-jump is-active" data-target="tl-1852" aria-current="true">1852</button>
+              <button type="button" class="about-tl-jump" data-target="tl-1853">1853</button>
+              <button type="button" class="about-tl-jump" data-target="tl-1924">1924</button>
+              <button type="button" class="about-tl-jump" data-target="tl-1939">1939</button>
+              <button type="button" class="about-tl-jump" data-target="tl-2008">2008</button>
+              <button type="button" class="about-tl-jump" data-target="tl-2013">2013</button>
+              <button type="button" class="about-tl-jump about-tl-jump--present" data-target="tl-present">Present</button>
+            </nav>
           </div>
 
           <div class="about-timeline">
-            <article class="about-tl-item">
+            <article class="about-tl-item" id="tl-1852" data-year="1852">
               <div class="about-tl-node" aria-hidden="true"></div>
-              <div class="about-tl-card">
-                <span class="about-tl-year"><i class="bi bi-flag-fill" aria-hidden="true"></i> 1852</span>
+              <div class="about-tl-card" data-year="1852">
+                <div class="about-tl-card-top">
+                  <span class="about-tl-year"><i class="bi bi-flag-fill" aria-hidden="true"></i> 1852</span>
+                  <span class="about-tl-era">Founding Era</span>
+                </div>
                 <h3>Royal Decree &amp; Founding</h3>
                 <p>Rosales was formally founded as an independent municipality on <strong>November 28, 1852</strong> by Royal Decree, named in honor of <strong>Don Antonio Rosales</strong>.</p>
+                <div class="about-tl-meta"><i class="bi bi-calendar-event" aria-hidden="true"></i><span>November 28, 1852 &middot; Royal Decree</span></div>
               </div>
             </article>
-            <article class="about-tl-item">
+            <article class="about-tl-item" id="tl-1853" data-year="1853">
               <div class="about-tl-node" aria-hidden="true"></div>
-              <div class="about-tl-card">
-                <span class="about-tl-year"><i class="bi bi-map-fill" aria-hidden="true"></i> 1853</span>
+              <div class="about-tl-card" data-year="1853">
+                <div class="about-tl-card-top">
+                  <span class="about-tl-year"><i class="bi bi-map-fill" aria-hidden="true"></i> 1853</span>
+                  <span class="about-tl-era">Provincial Union</span>
+                </div>
                 <h3>Annexation to Pangasinan</h3>
                 <p>Transferred from Nueva Ecija and formally annexed to the <strong>Province of Pangasinan</strong> due to thriving river trade and geographic proximity.</p>
+                <div class="about-tl-meta"><i class="bi bi-geo-alt" aria-hidden="true"></i><span>Nueva Ecija &rarr; Province of Pangasinan</span></div>
               </div>
             </article>
-            <article class="about-tl-item">
+            <article class="about-tl-item" id="tl-1924" data-year="1924">
               <div class="about-tl-node" aria-hidden="true"></div>
-              <div class="about-tl-card">
-                <span class="about-tl-year"><i class="bi bi-journal-richtext" aria-hidden="true"></i> 1924</span>
+              <div class="about-tl-card" data-year="1924">
+                <div class="about-tl-card-top">
+                  <span class="about-tl-year"><i class="bi bi-journal-richtext" aria-hidden="true"></i> 1924</span>
+                  <span class="about-tl-era">Cultural Heritage</span>
+                </div>
                 <h3>The Presidencia &amp; F. Sionil José</h3>
                 <p>Completion of the historic <strong>Rosales Presidencia</strong> (Municipal Hall) and birth year of National Artist for Literature <strong>Francisco Sionil José (1924–2022)</strong>.</p>
+                <div class="about-tl-meta"><i class="bi bi-award" aria-hidden="true"></i><span>Poblacion &middot; Literary Home of <em>The Rosales Saga</em></span></div>
               </div>
             </article>
-            <article class="about-tl-item">
+            <article class="about-tl-item" id="tl-1939" data-year="1939">
               <div class="about-tl-node" aria-hidden="true"></div>
-              <div class="about-tl-card">
-                <span class="about-tl-year"><i class="bi bi-signpost-split-fill" aria-hidden="true"></i> 1939</span>
+              <div class="about-tl-card" data-year="1939">
+                <div class="about-tl-card-top">
+                  <span class="about-tl-year"><i class="bi bi-signpost-split-fill" aria-hidden="true"></i> 1939</span>
+                  <span class="about-tl-era">Infrastructure</span>
+                </div>
                 <h3>Carmen Bridge Across the Agno</h3>
                 <p>Completion of the <strong>Carmen Bridge</strong> spanning the Agno River established Rosales as Eastern Pangasinan&rsquo;s premier transport crossroads.</p>
+                <div class="about-tl-meta"><i class="bi bi-water" aria-hidden="true"></i><span>Agno River &middot; Barangay Carmen Corridor</span></div>
               </div>
             </article>
-            <article class="about-tl-item">
+            <article class="about-tl-item" id="tl-2008" data-year="2008">
               <div class="about-tl-node" aria-hidden="true"></div>
-              <div class="about-tl-card">
-                <span class="about-tl-year"><i class="bi bi-building-fill" aria-hidden="true"></i> 2008</span>
+              <div class="about-tl-card" data-year="2008">
+                <div class="about-tl-card-top">
+                  <span class="about-tl-year"><i class="bi bi-building-fill" aria-hidden="true"></i> 2008</span>
+                  <span class="about-tl-era">Commercial Hub</span>
+                </div>
                 <h3>SM City Rosales</h3>
                 <p>Opening of <strong>SM City Rosales</strong> in Barangay Carmen East, Pangasinan&rsquo;s first SM supermall, anchoring Rosales as Eastern Pangasinan&rsquo;s commercial hub.</p>
+                <div class="about-tl-meta"><i class="bi bi-shop" aria-hidden="true"></i><span>Barangay Carmen East &middot; 1st SM in Pangasinan</span></div>
               </div>
             </article>
-            <article class="about-tl-item">
+            <article class="about-tl-item" id="tl-2013" data-year="2013">
               <div class="about-tl-node" aria-hidden="true"></div>
-              <div class="about-tl-card">
-                <span class="about-tl-year"><i class="bi bi-car-front-fill" aria-hidden="true"></i> 2013</span>
+              <div class="about-tl-card" data-year="2013">
+                <div class="about-tl-card-top">
+                  <span class="about-tl-year"><i class="bi bi-car-front-fill" aria-hidden="true"></i> 2013</span>
+                  <span class="about-tl-era">Expressway Era</span>
+                </div>
                 <h3>TPLEX Rosales/Carmen Interchange</h3>
                 <p>Opening of the <strong>TPLEX Rosales/Carmen Interchange</strong>, linking Rosales directly to Tarlac, Metro Manila, and Northern Luzon via expressway.</p>
+                <div class="about-tl-meta"><i class="bi bi-sign-turn-right" aria-hidden="true"></i><span>TPLEX Exit &middot; Eastern Pangasinan Gateway</span></div>
               </div>
             </article>
-            <article class="about-tl-item">
+            <article class="about-tl-item" id="tl-present" data-year="NOW">
               <div class="about-tl-node" aria-hidden="true"></div>
-              <div class="about-tl-card">
-                <span class="about-tl-year"><i class="bi bi-stars" aria-hidden="true"></i> Present</span>
+              <div class="about-tl-card" data-year="NOW">
+                <div class="about-tl-card-top">
+                  <span class="about-tl-year"><i class="bi bi-stars" aria-hidden="true"></i> Present</span>
+                  <span class="about-tl-era">Current Era</span>
+                </div>
                 <h3>1st-Class Municipality of 37 Barangays</h3>
                 <p>Home to <strong>66,711</strong> residents (PSA 2020), the DOH Level III <strong>CFERMTC Regional Trauma Center</strong>, and modern civic governance led by Mayor <strong>Hon. William S. Cezar</strong>.</p>
+                <div class="about-tl-meta"><i class="bi bi-patch-check-fill" aria-hidden="true"></i><span>66,711 Residents (PSA 2020) &middot; 37 Barangays</span></div>
               </div>
             </article>
           </div>
@@ -498,6 +535,7 @@
     <script defer src="../assets/js/translations.js"></script>
     <script defer src="../assets/js/info-bar.js"></script>
     <script defer src="../assets/js/main.js"></script>
+    <script defer src="../assets/js/about-timeline.js"></script>
     <script defer src="../assets/js/version.js"></script>
   </body>
 </html>

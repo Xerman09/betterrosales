@@ -7912,11 +7912,12 @@ body.gis-fs-lock {
 .about-timeline-section {
   position: relative;
   overflow: hidden;
-  padding: 64px 0 72px;
+  padding: 68px 0 76px;
   scroll-margin-top: var(--site-header-h, 80px);
   background: linear-gradient(155deg, #061844 0%, #0b2a6f 52%, #071c4d 100%);
   border-top: 1px solid rgba(255, 255, 255, 0.14);
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: inset 0 28px 54px rgba(3, 12, 34, 0.42), inset 0 -28px 54px rgba(3, 12, 34, 0.42);
 }
 
 .about-timeline-section::before {
@@ -7976,6 +7977,51 @@ body.gis-fs-lock {
   color: rgba(226, 232, 240, 0.9);
   font-size: 0.95rem;
   line-height: 1.55;
+}
+
+.about-tl-jump-nav {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+  padding: 6px;
+  border-radius: 999px;
+  background: rgba(6, 20, 56, 0.48);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.about-tl-jump {
+  appearance: none;
+  border: 1px solid transparent;
+  background: transparent;
+  color: rgba(226, 232, 240, 0.92);
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  padding: 6px 13px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
+}
+
+.about-tl-jump:hover {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+.about-tl-jump.is-active {
+  background: #ffffff;
+  color: #061844;
+  box-shadow: 0 4px 12px rgba(2, 8, 28, 0.28);
+}
+
+.about-tl-jump--present.is-active,
+.about-tl-jump--present:hover {
+  background: #facc15;
+  color: #061844;
 }
 
 .about-timeline {
@@ -8051,6 +8097,22 @@ body.gis-fs-lock {
   border-color: #eab308;
   background: #fef9c3;
   box-shadow: 0 0 0 5px rgba(250, 204, 21, 0.34), 0 0 16px rgba(250, 204, 21, 0.55);
+  animation: aboutTlPulse 2.4s ease-in-out infinite;
+}
+
+@keyframes aboutTlPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 5px rgba(250, 204, 21, 0.32), 0 0 14px rgba(250, 204, 21, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(250, 204, 21, 0.12), 0 0 22px rgba(250, 204, 21, 0.72);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-tl-item:last-child .about-tl-node {
+    animation: none;
+  }
 }
 
 .about-tl-card {
@@ -8061,10 +8123,80 @@ body.gis-fs-lock {
   border: 1px solid rgba(255, 255, 255, 0.65);
   border-top: 3px solid #2563eb;
   border-radius: 16px;
-  padding: 20px 22px;
+  padding: 20px 22px 16px;
   box-shadow: 0 14px 34px rgba(2, 8, 28, 0.26);
   transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
   z-index: 2;
+}
+
+.about-tl-card::before {
+  content: attr(data-year);
+  position: absolute;
+  right: 14px;
+  bottom: 24px;
+  font-size: 3.1rem;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+  color: rgba(15, 23, 42, 0.045);
+  pointer-events: none;
+  user-select: none;
+}
+
+.about-tl-item:last-child .about-tl-card::before {
+  color: rgba(255, 255, 255, 0.08);
+}
+
+.about-tl-item.is-highlighted .about-tl-card {
+  box-shadow: 0 0 0 3px #facc15, 0 20px 44px rgba(2, 8, 28, 0.44);
+  transform: translateY(-3px);
+}
+
+.about-tl-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.about-tl-era {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+}
+
+.about-tl-item:last-child .about-tl-era {
+  color: rgba(253, 224, 71, 0.88);
+}
+
+.about-tl-meta {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(15, 23, 42, 0.08);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.about-tl-meta i {
+  color: #0032a0;
+  font-size: 0.82rem;
+}
+
+.about-tl-item:last-child .about-tl-meta {
+  border-top-color: rgba(255, 255, 255, 0.16);
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.about-tl-item:last-child .about-tl-meta i {
+  color: #facc15;
 }
 
 .about-tl-item:nth-child(1) .about-tl-card {
@@ -8179,7 +8311,7 @@ body.gis-fs-lock {
   font-size: 0.78rem;
   font-weight: 800;
   font-variant-numeric: tabular-nums;
-  margin-bottom: 8px;
+  margin-bottom: 0;
 }
 
 .about-tl-card h3 {
@@ -8204,6 +8336,30 @@ body.gis-fs-lock {
   .about-timeline-header {
     text-align: left;
     margin-bottom: 28px;
+  }
+
+  .about-tl-jump-nav {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    border-radius: 999px;
+    padding: 5px;
+    gap: 4px;
+    max-width: 100%;
+  }
+
+  .about-tl-jump-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .about-tl-jump {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding: 6px 11px;
+    font-size: 0.76rem;
   }
 
   .about-tl-item,
