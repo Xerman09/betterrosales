@@ -394,25 +394,49 @@
 
         <!-- KPI Summary Strip -->
         <div class="bp-kpi-grid" aria-label="FY 2027 summary metrics">
-          <article class="bp-kpi-card">
+          <article class="bp-kpi-card bp-kpi-card--projects">
+            <div class="bp-kpi-head">
+              <span class="bp-kpi-icon" aria-hidden="true"><i class="bi bi-folder2-open"></i></span>
+              <span class="bp-kpi-tag">DPWH · FY 2027</span>
+            </div>
             <span class="bp-kpi-label" data-i18n="bp-kpi-matched">Total Matched Projects</span>
             <strong class="bp-kpi-value" id="bp-kpi-total">—</strong>
-            <span class="bp-kpi-sub" id="bp-kpi-total-sub">Loading live dataset…</span>
+            <div class="bp-kpi-foot">
+              <span class="bp-kpi-sub" id="bp-kpi-total-sub">Loading live dataset…</span>
+            </div>
           </article>
-          <article class="bp-kpi-card">
+          <article class="bp-kpi-card bp-kpi-card--nep">
+            <div class="bp-kpi-head">
+              <span class="bp-kpi-icon" aria-hidden="true"><i class="bi bi-file-earmark-text"></i></span>
+              <span class="bp-kpi-tag">Proposed</span>
+            </div>
             <span class="bp-kpi-label" data-i18n="bp-kpi-nep">Total NEP FY 2027</span>
             <strong class="bp-kpi-value" id="bp-kpi-nep">—</strong>
-            <span class="bp-kpi-sub" id="bp-kpi-nep-sub">President's proposed budget</span>
+            <div class="bp-kpi-foot">
+              <span class="bp-kpi-sub" id="bp-kpi-nep-sub">President's proposed budget</span>
+            </div>
           </article>
-          <article class="bp-kpi-card">
+          <article class="bp-kpi-card bp-kpi-card--house">
+            <div class="bp-kpi-head">
+              <span class="bp-kpi-icon" aria-hidden="true"><i class="bi bi-bank2"></i></span>
+              <span class="bp-kpi-tag">3rd Reading</span>
+            </div>
             <span class="bp-kpi-label" data-i18n="bp-kpi-house">Total House Bill 10858</span>
             <strong class="bp-kpi-value" id="bp-kpi-house">—</strong>
-            <span class="bp-kpi-sub" id="bp-kpi-house-sub">HGAB 3rd Reading</span>
+            <div class="bp-kpi-foot">
+              <span class="bp-kpi-sub" id="bp-kpi-house-sub">HGAB 3rd Reading</span>
+            </div>
           </article>
-          <article class="bp-kpi-card">
+          <article class="bp-kpi-card bp-kpi-card--delta" id="bp-kpi-delta-card">
+            <div class="bp-kpi-head">
+              <span class="bp-kpi-icon" aria-hidden="true"><i class="bi bi-graph-up-arrow"></i></span>
+              <span class="bp-kpi-tag" id="bp-kpi-delta-pct">House vs. NEP</span>
+            </div>
             <span class="bp-kpi-label" data-i18n="bp-kpi-delta">Net Change (House vs. NEP)</span>
             <strong class="bp-kpi-value" id="bp-kpi-delta">—</strong>
-            <span class="bp-kpi-sub" id="bp-kpi-delta-sub">Difference across matched rows</span>
+            <div class="bp-kpi-foot">
+              <span class="bp-kpi-sub" id="bp-kpi-delta-sub">Difference across matched rows</span>
+            </div>
           </article>
         </div>
 

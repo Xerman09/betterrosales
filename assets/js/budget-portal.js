@@ -257,6 +257,8 @@
     const elHouseSub = document.getElementById('bp-kpi-house-sub');
     const elDelta = document.getElementById('bp-kpi-delta');
     const elDeltaSub = document.getElementById('bp-kpi-delta-sub');
+    const elDeltaCard = document.getElementById('bp-kpi-delta-card');
+    const elDeltaPct = document.getElementById('bp-kpi-delta-pct');
 
     const nepVal = sums && typeof sums.nep_php === 'number' ? sums.nep_php : 0;
     const houseVal = sums && typeof sums.hgab3_php === 'number'
@@ -286,9 +288,16 @@
       elDelta.classList.toggle('is-positive', diff > 0);
       elDelta.classList.toggle('is-negative', diff < 0);
     }
+    if (elDeltaCard) {
+      elDeltaCard.classList.toggle('is-positive', diff > 0);
+      elDeltaCard.classList.toggle('is-negative', diff < 0);
+    }
+    if (elDeltaPct) {
+      elDeltaPct.textContent = pct !== null ? (diff > 0 ? '+' : '') + pct + '%' : 'House vs. NEP';
+    }
     if (elDeltaSub) {
       elDeltaSub.textContent = pct !== null
-        ? (diff > 0 ? '+' : '') + pct + '% vs. NEP FY 2027'
+        ? (diff > 0 ? 'Increase' : (diff < 0 ? 'Decrease' : 'Unchanged')) + ' vs. NEP FY 2027'
         : 'House vs. NEP difference';
     }
   }

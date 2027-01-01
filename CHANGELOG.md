@@ -5,6 +5,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 ## [Unreleased]
 
 ### Changed
+- **Upgraded Budget Portal KPI Summary Cards** (`budget-portal/index.html`, `assets/css/budget-portal.css`, `assets/js/budget-portal.js`, `sw.js` `v72`): redesigned the 4 FY 2027 KPI summary cards with color-coded `3px` top accent bars, tinted icon medallions (`bi-folder2-open`, `bi-file-earmark-text`, `bi-bank2`, `bi-graph-up-arrow`), top-right context/percentage pills, featured civic-blue styling for House Bill 10858, dynamic emerald/rose tinting for Net Change, anchored hairline footers, and subtle hover elevation; bumped `sw.js` to `v72`.
 - **Refined Budget Portal Projects Table UI & Mobile Card Layout** (`assets/css/budget-portal.css`, `assets/js/budget-portal.js`, `sw.js` `v71`): upgraded the FY 2027 projects table with zebra striping, left-accent row hover feedback + chevron affordance, `Mapped` GPS and `PDF` metadata mini-tags, icon-paired office chips, dot-indicator status pills, tinted compact delta pills (`+₱300.00M`), and a responsive `<= 768px` stacked mobile card layout; bumped `sw.js` to `v71`.
 
 ### Fixed
