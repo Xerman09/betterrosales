@@ -336,14 +336,35 @@
         ? row.delta_php
         : ((house || 0) - (nep || 0));
 
-      let deltaClass = 'bp-delta-zero';
+      let deltaClass = 'bp-delta-pill bp-delta-pill--zero';
       let deltaText = '₱0';
       if (delta > 0) {
-        deltaClass = 'bp-delta-pos';
-        deltaText = '+' + formatPHP(delta);
+        deltaClass = 'bp-delta-pill bp-delta-pill--pos';
+        deltaText = '+' + formatCompactPHP(delta);
       } else if (delta < 0) {
-        deltaClass = 'bp-delta-neg';
-        deltaText = '-' + formatPHP(Math.abs(delta));
+        deltaClass = 'bp-delta-pill bp-delta-pill--neg';
+        deltaText = '-' + formatCompactPHP(Math.abs(delta));
+      }
+
+      const hasCoords = typeof row.lat === 'number' && typeof row.lon === 'number';
+      const hasPdf = Boolean(row.pdf_url && (row.pdf_url.nep || row.pdf_url.hgab3 || row.pdf_url.hgab2));
+
+      const metaBadges = [];
+      if (hasCoords) {
+        metaBadges.push(
+          el('span', { className: 'bp-mini-tag bp-mini-tag--geo', title: 'Includes GPS coordinates' }, [
+            el('i', { className: 'bi bi-geo-alt-fill', 'aria-hidden': 'true' }),
+            'Mapped',
+          ])
+        );
+      }
+      if (hasPdf) {
+        metaBadges.push(
+          el('span', { className: 'bp-mini-tag bp-mini-tag--pdf', title: 'Official PDF source page linked' }, [
+            el('i', { className: 'bi bi-file-earmark-pdf', 'aria-hidden': 'true' }),
+            'PDF',
+          ])
+        );
       }
 
       const tr = el('tr', {
@@ -364,25 +385,42 @@
           }
         },
       }, [
-        el('td', null, [
-          el('div', { className: 'bp-project-title', textContent: row.title || 'Untitled Project' }),
+        el('td', { className: 'bp-cell-title', 'data-label': 'Project' }, [
+          el('div', { className: 'bp-project-title-row' }, [
+            el('span', { className: 'bp-project-title', textContent: row.title || 'Untitled Project' }),
+            el('i', { className: 'bi bi-chevron-right bp-row-chevron', 'aria-hidden': 'true' }),
+          ]),
           el('div', {
             className: 'bp-project-sub',
             textContent: [row.program, row.pap].filter(Boolean).join(' · ') || 'DPWH FY 2027',
           }),
+          metaBadges.length ? el('div', { className: 'bp-project-tags' }, metaBadges) : null,
         ]),
-        el('td', null, [
-          el('span', { textContent: row.office || 'DPWH' }),
+        el('td', { className: 'bp-cell-office', 'data-label': 'Office' }, [
+          el('span', { className: 'bp-office-chip' }, [
+            el('i', { className: 'bi bi-building', 'aria-hidden': 'true' }),
+            el('span', { textContent: row.office || 'DPWH' }),
+          ]),
         ]),
-        el('td', null, [
+        el('td', { className: 'bp-cell-status', 'data-label': 'Status' }, [
           el('span', {
-            className: 'bp-badge ' + badgeClassForGroup(row.bridge_group),
+            className: 'bp-badge bp-badge--dot ' + badgeClassForGroup(row.bridge_group),
             textContent: row.status_label || row.group_label || row.bridge_group || 'Listed',
           }),
         ]),
-        el('td', { className: 'bp-num', textContent: formatPHP(nep) }),
-        el('td', { className: 'bp-num', textContent: formatPHP(house) }),
-        el('td', { className: 'bp-num ' + deltaClass, textContent: deltaText }),
+        el('td', {
+          className: 'bp-num bp-cell-nep' + (nep === null || nep === undefined ? ' bp-num--muted' : ''),
+          'data-label': 'NEP FY 2027',
+          textContent: formatPHP(nep),
+        }),
+        el('td', {
+          className: 'bp-num bp-cell-house' + (house === null || house === undefined ? ' bp-num--muted' : ''),
+          'data-label': 'House Bill 10858',
+          textContent: formatPHP(house),
+        }),
+        el('td', { className: 'bp-num bp-cell-delta', 'data-label': 'Delta', title: formatPHP(delta) }, [
+          el('span', { className: deltaClass, textContent: deltaText }),
+        ]),
       ]);
 
       tbody.appendChild(tr);

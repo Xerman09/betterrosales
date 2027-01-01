@@ -4,6 +4,9 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 
 ## [Unreleased]
 
+### Changed
+- **Refined Budget Portal Projects Table UI & Mobile Card Layout** (`assets/css/budget-portal.css`, `assets/js/budget-portal.js`, `sw.js` `v71`): upgraded the FY 2027 projects table with zebra striping, left-accent row hover feedback + chevron affordance, `Mapped` GPS and `PDF` metadata mini-tags, icon-paired office chips, dot-indicator status pills, tinted compact delta pills (`+₱300.00M`), and a responsive `<= 768px` stacked mobile card layout; bumped `sw.js` to `v71`.
+
 ### Fixed
 - **Budget Portal `[hidden]` Visibility Override** (`assets/css/budget-portal.css`, `sw.js` `v70`): added `.bp-main [hidden] { display: none !important; }` so hidden error cards (`.bp-error-card`), map split panels (`.bp-map-split`), and action buttons do not stay visible when `display: flex`/`grid` is set, and bumped `sw.js` to `v70`.
 
