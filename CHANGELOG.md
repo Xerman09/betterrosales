@@ -13,6 +13,7 @@ All notable changes to the BetterRosales.org portal are documented in this file.
 - **Refined Budget Portal Projects Table UI & Mobile Card Layout** (`assets/css/budget-portal.css`, `assets/js/budget-portal.js`, `sw.js` `v71`): upgraded the FY 2027 projects table with zebra striping, left-accent row hover feedback + chevron affordance, `Mapped` GPS and `PDF` metadata mini-tags, icon-paired office chips, dot-indicator status pills, tinted compact delta pills (`+₱300.00M`), and a responsive `<= 768px` stacked mobile card layout; bumped `sw.js` to `v71`.
 
 ### Fixed
+- **Out-of-Boundary Source GPS Guardrail on Budget Portal Maps** (`assets/js/budget-portal.js`, `sw.js` `v75`): added GeoJSON point-in-polygon validation (`isPointInRosalesBoundary`) so when a Rosales project's published HB 10858 GPS falls outside Rosales (e.g., Brgy. Tomana West MPB printed as `15.72833, 120.61667`), the map pins it to the verified barangay center from `data/rosales-barangays-map.json` while transparently disclosing the raw published coordinates; bumped `sw.js` to `v75`.
 - **Budget Portal `[hidden]` Visibility Override** (`assets/css/budget-portal.css`, `sw.js` `v70`): added `.bp-main [hidden] { display: none !important; }` so hidden error cards (`.bp-error-card`), map split panels (`.bp-map-split`), and action buttons do not stay visible when `display: flex`/`grid` is set, and bumped `sw.js` to `v70`.
 
 ### Added

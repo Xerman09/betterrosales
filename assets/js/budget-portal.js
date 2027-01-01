@@ -692,6 +692,114 @@
     return state.leafletMap;
   }
 
+  function pointInRing(lon, lat, ring) {
+    let inside = false;
+    for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+      const xi = ring[i][0], yi = ring[i][1];
+      const xj = ring[j][0], yj = ring[j][1];
+      const intersect = ((yi > lat) !== (yj > lat)) &&
+        (lon < ((xj - xi) * (lat - yi)) / ((yj - yi) || 1e-12) + xi);
+      if (intersect) inside = !inside;
+    }
+    return inside;
+  }
+
+  function isPointInRosalesBoundary(lat, lon) {
+    const b = state.rosalesBoundary;
+    if (!b || !b.type || !b.coordinates) return true; // If boundary unavailable, don't override
+    if (b.type === 'Polygon') {
+      if (!pointInRing(lon, lat, b.coordinates[0])) return false;
+      for (let h = 1; h < b.coordinates.length; h++) {
+        if (pointInRing(lon, lat, b.coordinates[h])) return false;
+      }
+      return true;
+    }
+    if (b.type === 'MultiPolygon') {
+      return b.coordinates.some(function (poly) {
+        if (!pointInRing(lon, lat, poly[0])) return false;
+        for (let h = 1; h < poly.length; h++) {
+          if (pointInRing(lon, lat, poly[h])) return false;
+        }
+        return true;
+      });
+    }
+    return true;
+  }
+
+  function resolveProjectLocation(data) {
+    const hasRawGps = typeof data.lat === 'number' && typeof data.lon === 'number' &&
+      Number.isFinite(data.lat) && Number.isFinite(data.lon);
+    const matchedBrgys = matchBarangaysInTitle(data.title);
+    const mentionsRosales = /rosales/i.test(String(data.title || '')) || state.scope === 'rosales';
+
+    if (hasRawGps) {
+      const inside = isPointInRosalesBoundary(data.lat, data.lon);
+      if (!inside && mentionsRosales && matchedBrgys.length) {
+        return {
+          mode: 'gps_corrected_to_brgy',
+          lat: matchedBrgys[0].lat,
+          lon: matchedBrgys[0].lon,
+          rawLat: data.lat,
+          rawLon: data.lon,
+          brgys: matchedBrgys,
+          badgeClass: 'bp-badge--warning',
+          badgeText: 'Source GPS Outside Rosales · Pinned to Brgy.',
+          caption: 'Published HB 10858 GPS (' + data.lat.toFixed(5) + ', ' + data.lon.toFixed(5) + ') falls outside Rosales; pinned to verified Brgy. ' + matchedBrgys[0].shortLabel + '.',
+        };
+      }
+      if (!inside && mentionsRosales) {
+        return {
+          mode: 'gps_outside',
+          lat: data.lat,
+          lon: data.lon,
+          rawLat: data.lat,
+          rawLon: data.lon,
+          brgys: [],
+          badgeClass: 'bp-badge--warning',
+          badgeText: 'Published GPS Outside Rosales',
+          caption: 'Published API GPS (' + data.lat.toFixed(5) + ', ' + data.lon.toFixed(5) + ') falls outside the Rosales municipal boundary—verify source PDF.',
+        };
+      }
+      return {
+        mode: 'exact_gps',
+        lat: data.lat,
+        lon: data.lon,
+        rawLat: data.lat,
+        rawLon: data.lon,
+        brgys: matchedBrgys,
+        badgeClass: 'bp-badge--success',
+        badgeText: 'Exact GPS (DPWH / BetterGov API)',
+        caption: 'Coordinates: ' + data.lat.toFixed(5) + ', ' + data.lon.toFixed(5),
+      };
+    }
+
+    if (matchedBrgys.length) {
+      return {
+        mode: 'brgy_matched',
+        lat: matchedBrgys[0].lat,
+        lon: matchedBrgys[0].lon,
+        rawLat: null,
+        rawLon: null,
+        brgys: matchedBrgys,
+        badgeClass: 'bp-badge--info',
+        badgeText: 'Approx. Barangay Center',
+        caption: 'Matched from project title: ' + matchedBrgys.map(function (b) { return 'Brgy. ' + b.shortLabel; }).join(', '),
+      };
+    }
+
+    return {
+      mode: 'general',
+      lat: ROSALES_CENTER[0],
+      lon: ROSALES_CENTER[1],
+      rawLat: null,
+      rawLon: null,
+      brgys: [],
+      badgeClass: 'bp-badge--neutral',
+      badgeText: 'Municipality of Rosales (General)',
+      caption: 'No exact GPS or barangay listed in API — centered on Rosales, Pangasinan.',
+    };
+  }
+
   async function loadMapProjects() {
     const mapList = document.getElementById('bp-map-list');
     const countBadge = document.getElementById('bp-map-count');
@@ -713,6 +821,7 @@
     }
 
     try {
+      await Promise.all([ensureRosalesBoundary(), ensureBarangayLookup()]);
       const url = buildProjectsUrl({ hasCoordinates: true, limit: 200, offset: 0 });
       const json = await fetchJSON(url, 15000);
       const rows = (json && json.data && Array.isArray(json.data.rows)) ? json.data.rows : [];
@@ -742,34 +851,46 @@
 
       const bounds = [];
       state.mapRows.forEach(function (row) {
-        const latlng = [row.lat, row.lon];
+        const loc = resolveProjectLocation(row);
+        const latlng = [loc.lat, loc.lon];
         bounds.push(latlng);
         const house = row.hgab3_php !== undefined && row.hgab3_php !== null ? row.hgab3_php : row.house_php;
         const amountLabel = house ? formatCompactPHP(house) : formatCompactPHP(row.nep_php);
 
         let marker = null;
         if (map && state.leafletLayer && window.L) {
+          const isCorrected = loc.mode === 'gps_corrected_to_brgy';
           marker = window.L.circleMarker(latlng, {
             radius: 8,
             fillColor: markerColorForGroup(row.bridge_group),
-            color: '#ffffff',
-            weight: 2,
+            color: isCorrected ? '#f59e0b' : '#ffffff',
+            weight: isCorrected ? 3 : 2,
             opacity: 1,
             fillOpacity: 0.9,
           }).addTo(state.leafletLayer);
 
-          const popupEl = el('div', null, [
+          const popupChildren = [
             el('strong', { textContent: row.title || 'DPWH Project' }),
             el('div', { textContent: (row.status_label || 'FY 2027') + ' · ' + amountLabel }),
+          ];
+          if (isCorrected) {
+            popupChildren.push(
+              el('div', {
+                style: 'margin-top:4px;font-size:11px;color:#92400e;',
+                textContent: 'Note: Source PDF GPS (' + loc.rawLat.toFixed(4) + ', ' + loc.rawLon.toFixed(4) + ') falls outside Rosales; pinned to Brgy. ' + loc.brgys[0].shortLabel + '.',
+              })
+            );
+          }
+          popupChildren.push(
             el('button', {
               type: 'button',
               className: 'bp-btn bp-btn--primary',
               style: 'margin-top:6px;padding:4px 8px;font-size:12px;',
               textContent: 'Inspect Details',
               onClick: function () { openProjectDetail(row); },
-            }),
-          ]);
-          marker.bindPopup(popupEl);
+            })
+          );
+          marker.bindPopup(el('div', null, popupChildren));
         }
 
         if (mapList) {
@@ -787,7 +908,11 @@
           }, [
             el('span', { className: 'bp-map-item-title', textContent: row.title || 'Untitled Project' }),
             el('span', { className: 'bp-map-item-meta' }, [
-              el('span', { textContent: row.status_label || row.bridge_group || 'FY 2027' }),
+              el('span', {
+                textContent: loc.mode === 'gps_corrected_to_brgy'
+                  ? 'Brgy. ' + loc.brgys[0].shortLabel + ' (Source GPS corrected)'
+                  : (row.status_label || row.bridge_group || 'FY 2027'),
+              }),
               el('strong', { textContent: amountLabel }),
             ]),
           ]);
@@ -870,15 +995,12 @@
     return matched;
   }
 
-  function mountDrawerLocationMap(container, data) {
+  function mountDrawerLocationMap(container, data, loc) {
     if (!container || !window.L) return;
     if (state.drawerMap) {
       try { state.drawerMap.remove(); } catch (_) {}
       state.drawerMap = null;
     }
-
-    const hasExactGps = typeof data.lat === 'number' && typeof data.lon === 'number' && Number.isFinite(data.lat) && Number.isFinite(data.lon);
-    const matchedBrgys = hasExactGps ? [] : matchBarangaysInTitle(data.title);
 
     const map = window.L.map(container, {
       scrollWheelZoom: false,
@@ -892,19 +1014,29 @@
     }).addTo(map);
     addRosalesBoundaryToMap(map);
 
-    if (hasExactGps) {
-      const pt = [data.lat, data.lon];
-      map.setView(pt, 15);
+    if (loc.mode === 'exact_gps' || loc.mode === 'gps_outside') {
+      const pt = [loc.lat, loc.lon];
+      map.setView(pt, loc.mode === 'exact_gps' ? 15 : 11);
       window.L.circleMarker(pt, {
         radius: 9,
         fillColor: markerColorForGroup(data.bridge_group),
-        color: '#ffffff',
+        color: loc.mode === 'gps_outside' ? '#f59e0b' : '#ffffff',
         weight: 2.5,
         fillOpacity: 0.95,
       }).addTo(map).bindPopup(data.title || 'Project Site').openPopup();
-    } else if (matchedBrgys.length) {
+    } else if (loc.mode === 'gps_corrected_to_brgy') {
+      const pt = [loc.lat, loc.lon];
+      map.setView(pt, 14);
+      window.L.circleMarker(pt, {
+        radius: 9,
+        fillColor: markerColorForGroup(data.bridge_group),
+        color: '#f59e0b',
+        weight: 3,
+        fillOpacity: 0.92,
+      }).addTo(map).bindPopup('Brgy. ' + loc.brgys[0].shortLabel + ' (Verified barangay center)').openPopup();
+    } else if (loc.mode === 'brgy_matched' && loc.brgys.length) {
       const pts = [];
-      matchedBrgys.forEach(function (b) {
+      loc.brgys.forEach(function (b) {
         const pt = [b.lat, b.lon];
         pts.push(pt);
         window.L.circleMarker(pt, {
@@ -994,24 +1126,8 @@
     });
     body.appendChild(dl);
 
-    const hasExactGps = typeof data.lat === 'number' && typeof data.lon === 'number' && Number.isFinite(data.lat) && Number.isFinite(data.lon);
-    const matchedBrgys = hasExactGps ? [] : matchBarangaysInTitle(data.title);
-    const mapQueryLat = hasExactGps ? data.lat : (matchedBrgys.length ? matchedBrgys[0].lat : ROSALES_CENTER[0]);
-    const mapQueryLon = hasExactGps ? data.lon : (matchedBrgys.length ? matchedBrgys[0].lon : ROSALES_CENTER[1]);
-    const gmaps = safeExternalUrl('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(mapQueryLat + ',' + mapQueryLon));
-
-    let locBadgeClass = 'bp-badge--neutral';
-    let locBadgeText = 'Municipality of Rosales (General)';
-    let locCaption = 'No exact GPS or barangay listed in API — centered on Rosales, Pangasinan.';
-    if (hasExactGps) {
-      locBadgeClass = 'bp-badge--success';
-      locBadgeText = 'Exact GPS (DPWH / BetterGov API)';
-      locCaption = 'Coordinates: ' + data.lat.toFixed(5) + ', ' + data.lon.toFixed(5);
-    } else if (matchedBrgys.length) {
-      locBadgeClass = 'bp-badge--info';
-      locBadgeText = 'Approx. Barangay Center';
-      locCaption = 'Matched from project title: ' + matchedBrgys.map(function (b) { return 'Brgy. ' + b.shortLabel; }).join(', ');
-    }
+    const loc = resolveProjectLocation(data);
+    const gmaps = safeExternalUrl('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(loc.lat + ',' + loc.lon));
 
     const mapCanvas = el('div', {
       className: 'bp-drawer-map-canvas',
@@ -1025,11 +1141,11 @@
             el('i', { className: 'bi bi-pin-map-fill', 'aria-hidden': 'true' }),
             'Project Location',
           ]),
-          el('span', { className: 'bp-badge ' + locBadgeClass, textContent: locBadgeText }),
+          el('span', { className: 'bp-badge ' + loc.badgeClass, textContent: loc.badgeText }),
         ]),
         mapCanvas,
         el('div', { className: 'bp-drawer-map-foot' }, [
-          el('span', { textContent: locCaption }),
+          el('span', { textContent: loc.caption }),
           gmaps ? el('a', {
             href: gmaps,
             target: '_blank',
@@ -1044,7 +1160,7 @@
     );
 
     if (window.L) {
-      mountDrawerLocationMap(mapCanvas, data);
+      mountDrawerLocationMap(mapCanvas, data, loc);
     }
 
     if (isLoading) {
@@ -1095,7 +1211,7 @@
     if (drawer) drawer.hidden = false;
     if (backdrop) backdrop.hidden = false;
 
-    await ensureBarangayLookup();
+    await Promise.all([ensureBarangayLookup(), ensureRosalesBoundary()]);
     renderDrawerContent(row, true);
 
     if (!row || !row.id) {
