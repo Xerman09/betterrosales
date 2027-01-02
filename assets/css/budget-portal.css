@@ -2063,11 +2063,13 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .bp-charts-grid,
-  .bp-districts-grid,
   .bp-lgu-grid,
-  .bp-lgu-history-grid,
   .bp-about-grid {
     grid-template-columns: 1fr;
+  }
+  .bp-lgu-history-grid,
+  .bp-districts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .bp-gaa-years-strip {
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -2162,6 +2164,8 @@
     line-height: 1.35;
   }
   .bp-kpi-grid,
+  .bp-lgu-history-grid,
+  .bp-districts-grid,
   .bp-gaa-summary,
   .bp-drawer-amounts,
   .bp-drawer-meta-list,
