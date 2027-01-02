@@ -911,10 +911,12 @@
 .bp-table-hint {
   font-size: 0.78rem;
   font-weight: 500;
-  color: #64748b;
+  color: #475569;
   background: #f1f5f9;
-  padding: 0.25rem 0.65rem;
-  border-radius: 999px;
+  border: 1px solid #e2e8f0;
+  padding: 0.25rem 0.55rem;
+  border-radius: 6px;
+  line-height: 1.35;
 }
 
 .bp-table-scroll {
