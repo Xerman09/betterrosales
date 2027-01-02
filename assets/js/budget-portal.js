@@ -31,6 +31,9 @@
     rosalesBoundary: null,
     districtsLoaded: false,
     gaaDeptsLoaded: false,
+    gaaDepts: [
+      { id: '18', label: '18 — Department of Public Works and Highways (DPWH)' },
+    ],
     gaaLoaded: false,
     gaaNextCursor: null,
     gaaRows: [],
@@ -1697,25 +1700,128 @@
       })
     );
   }
+  function renderDeptComboboxOptions(filterText) {
+    const listbox = document.getElementById('bp-gaa-dept-listbox');
+    const hiddenInput = document.getElementById('bp-gaa-dept');
+    const textInput = document.getElementById('bp-gaa-dept-input');
+    if (!listbox) return;
+
+    const currentId = hiddenInput ? hiddenInput.value : '18';
+    const q = (filterText || '').trim().toLowerCase();
+    const matches = state.gaaDepts.filter(function (d) {
+      return !q || d.label.toLowerCase().includes(q) || d.id.toLowerCase().includes(q);
+    });
+
+    clearNode(listbox);
+    if (!matches.length) {
+      listbox.appendChild(el('li', { className: 'bp-combobox-empty', textContent: 'No matching department found.' }));
+      return;
+    }
+
+    matches.forEach(function (d) {
+      const opt = el('li', {
+        className: 'bp-combobox-option',
+        role: 'option',
+        'data-id': d.id,
+        'aria-selected': d.id === currentId ? 'true' : 'false',
+        textContent: d.label,
+        onMousedown: function (e) {
+          e.preventDefault();
+          if (hiddenInput) hiddenInput.value = d.id;
+          if (textInput) {
+            textInput.value = d.label;
+            textInput.setAttribute('aria-expanded', 'false');
+          }
+          listbox.hidden = true;
+          loadGaaYearStrip();
+          loadGaaPrograms(false);
+        },
+      });
+      listbox.appendChild(opt);
+    });
+  }
+
+  function initDeptCombobox() {
+    const input = document.getElementById('bp-gaa-dept-input');
+    const toggle = document.getElementById('bp-gaa-dept-toggle');
+    const listbox = document.getElementById('bp-gaa-dept-listbox');
+    const hiddenInput = document.getElementById('bp-gaa-dept');
+    if (!input || !listbox) return;
+
+    function openList(filter) {
+      renderDeptComboboxOptions(filter);
+      listbox.hidden = false;
+      input.setAttribute('aria-expanded', 'true');
+    }
+
+    function closeList(restoreLabel) {
+      listbox.hidden = true;
+      input.setAttribute('aria-expanded', 'false');
+      if (restoreLabel && hiddenInput) {
+        const match = state.gaaDepts.find(function (d) { return d.id === hiddenInput.value; });
+        if (match) input.value = match.label;
+      }
+    }
+
+    input.addEventListener('focus', function () {
+      input.select();
+      openList('');
+    });
+
+    input.addEventListener('input', function () {
+      openList(input.value);
+    });
+
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        closeList(true);
+      } else if (e.key === 'Enter') {
+        const firstOpt = listbox.querySelector('.bp-combobox-option');
+        if (firstOpt && !listbox.hidden) {
+          e.preventDefault();
+          const id = firstOpt.getAttribute('data-id');
+          const match = state.gaaDepts.find(function (d) { return d.id === id; });
+          if (match) {
+            if (hiddenInput) hiddenInput.value = match.id;
+            input.value = match.label;
+            closeList(false);
+            loadGaaYearStrip();
+            loadGaaPrograms(false);
+          }
+        }
+      }
+    });
+
+    input.addEventListener('blur', function () {
+      window.setTimeout(function () { closeList(true); }, 150);
+    });
+
+    if (toggle) {
+      toggle.addEventListener('click', function () {
+        if (listbox.hidden) {
+          input.focus();
+          openList('');
+        } else {
+          closeList(true);
+        }
+      });
+    }
+  }
+
   async function loadGaaDepartments() {
     if (state.gaaDeptsLoaded) return;
-    const select = document.getElementById('bp-gaa-dept');
-    if (!select) return;
     try {
       const json = await fetchJSON(API_BASE + '/gaa/departments', 15000);
       const depts = (json && Array.isArray(json.data)) ? json.data : [];
       if (!depts.length) return;
-      const currentVal = select.value || '18';
-      clearNode(select);
-      depts.forEach(function (d) {
-        const opt = el('option', {
-          value: String(d.id),
-          textContent: String(d.id) + ' — ' + (d.description || d.slug || 'Department'),
-        });
-        if (String(d.id) === currentVal) opt.selected = true;
-        select.appendChild(opt);
+      state.gaaDepts = depts.map(function (d) {
+        return {
+          id: String(d.id),
+          label: String(d.id) + ' — ' + (d.description || d.slug || 'Department'),
+        };
       });
       state.gaaDeptsLoaded = true;
+      renderDeptComboboxOptions('');
     } catch (_) {
       // Keep default DPWH (18) option if departments endpoint temporarily fails
     }
@@ -1874,14 +1980,13 @@
   }
 
   function initGaaControls() {
-    const deptEl = document.getElementById('bp-gaa-dept');
+    initDeptCombobox();
     const yearEl = document.getElementById('bp-gaa-year');
     const queryEl = document.getElementById('bp-gaa-query');
     const searchBtn = document.getElementById('bp-gaa-search-btn');
     const loadMoreBtn = document.getElementById('bp-gaa-load-more');
     const retryBtn = document.getElementById('bp-gaa-retry');
 
-    if (deptEl) deptEl.addEventListener('change', function () { loadGaaYearStrip(); loadGaaPrograms(false); });
     if (yearEl) {
       yearEl.addEventListener('change', function () {
         const strip = document.getElementById('bp-gaa-years-strip');
