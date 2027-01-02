@@ -2030,6 +2030,26 @@
 }
 
 /* Responsive */
+@media (max-width: 1024px) {
+  .bp-tab-btn,
+  .bp-pill,
+  .bp-scope-btn,
+  .bp-view-btn,
+  .bp-ledger-pdf-btn,
+  .bp-quick-link,
+  .bp-btn,
+  .bp-select,
+  .bp-search-input,
+  .bp-drawer-close,
+  .bp-combobox-toggle {
+    min-height: 44px;
+  }
+  .bp-drawer-close,
+  .bp-combobox-toggle {
+    min-width: 44px;
+  }
+}
+
 @media (max-width: 960px) {
   .bp-hero-inner {
     grid-template-columns: 1fr;
