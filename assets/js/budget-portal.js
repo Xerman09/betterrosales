@@ -540,7 +540,9 @@
         state.group = btn.getAttribute('data-group') || '';
         state.offset = 0;
         pillContainer.querySelectorAll('.bp-pill').forEach(function (p) {
-          p.classList.toggle('is-active', p === btn);
+          const active = p === btn;
+          p.classList.toggle('is-active', active);
+          p.setAttribute('aria-pressed', active ? 'true' : 'false');
         });
         loadProjects();
       });
