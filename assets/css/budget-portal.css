@@ -4,6 +4,16 @@
    hierarchy, functional split views, responsive <= 960px and <= 600px.
    ========================================================================== */
 
+:root {
+  --bp-header-h: 73px;
+}
+
+@media (max-width: 1240px) {
+  :root {
+    --bp-header-h: 78px;
+  }
+}
+
 .bp-main {
   background: #f8fafc;
   padding-bottom: 4rem;
@@ -237,7 +247,7 @@
   background: #ffffff;
   border-bottom: 1px solid #e2e8f0;
   position: sticky;
-  top: 73px;
+  top: var(--bp-header-h, 73px);
   z-index: 35;
   box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
 }

@@ -1932,7 +1932,18 @@
     loadProjects: loadProjects,
   };
 
+  function syncStickyHeaderOffset() {
+    const header = document.querySelector('.site-header');
+    if (!header) return;
+    const h = Math.round(header.getBoundingClientRect().height);
+    if (h > 40) {
+      document.documentElement.style.setProperty('--bp-header-h', h + 'px');
+    }
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
+    syncStickyHeaderOffset();
+    window.addEventListener('resize', syncStickyHeaderOffset, { passive: true });
     initTabs();
     initProjectsControls();
     initDrawer();
