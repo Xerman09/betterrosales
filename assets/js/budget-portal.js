@@ -1843,9 +1843,7 @@
 
     if (!state.gaaRows.length) {
       tbody.appendChild(
-        el('tr', null, [
-          el('td', { colspan: '3', className: 'bp-loading-cell', textContent: 'No GAA 2020–2026 program families matched your current filter.' }),
-        ])
+        el('div', { className: 'bp-loading-cell', textContent: 'No GAA 2020–2026 program families matched your current filter.' })
       );
       return;
     }
@@ -1865,26 +1863,37 @@
         });
       }
 
-      const yearBadges = activeYearKeys.map(function (y) {
-        const isSel = selectedYear && y === selectedYear;
-        return el('span', {
-          className: 'bp-badge ' + (isSel ? 'bp-badge--primary' : 'bp-badge--neutral'),
-          style: 'margin:0 4px 4px 0;',
-          textContent: y + ': ' + formatCompactPHP(yearsObj[y].amount),
-        });
+      const tagChildren = [
+        el('span', { className: 'bp-ledger-tag bp-ledger-tag--gaa', textContent: selectedYear ? 'GAA FY ' + selectedYear : 'GAA 2020–2026' }),
+      ];
+      activeYearKeys.forEach(function (y) {
+        tagChildren.push(
+          el('span', {
+            className: 'bp-ledger-tag bp-ledger-tag--status',
+            textContent: y + ': ' + formatCompactPHP(yearsObj[y].amount),
+          })
+        );
       });
 
       tbody.appendChild(
-        el('tr', null, [
-          el('td', null, [
-            el('div', { className: 'bp-project-title', textContent: item.name || 'Unnamed GAA Program' }),
+        el('article', { className: 'bp-ledger-row bp-ledger-row--static', role: 'listitem' }, [
+          el('div', { className: 'bp-ledger-left' }, [
+            el('div', { className: 'bp-ledger-tags' }, tagChildren),
+            el('h3', { className: 'bp-ledger-title', textContent: item.name || 'Unnamed GAA Program' }),
             el('div', {
-              className: 'bp-project-sub',
+              className: 'bp-ledger-sub',
               textContent: 'Dept ' + (item.department_id || '—') + ' · Agency ' + (item.agency_id || '—') + ' · ' + activeYearKeys.length + (activeYearKeys.length === 1 ? ' active year' : ' active years'),
             }),
           ]),
-          el('td', null, yearBadges.length ? yearBadges : [el('span', { className: 'bp-delta-zero', textContent: '—' })]),
-          el('td', { className: 'bp-num', textContent: formatPHP(displayAmount) }),
+          el('div', { className: 'bp-ledger-right' }, [
+            el('div', { className: 'bp-ledger-amount-wrap' }, [
+              el('strong', { className: 'bp-ledger-amount', textContent: formatPHP(displayAmount) }),
+              el('span', {
+                className: 'bp-ledger-delta bp-delta-zero',
+                textContent: selectedYear ? 'FY ' + selectedYear + ' Enacted' : 'Cumulative Enacted',
+              }),
+            ]),
+          ]),
         ])
       );
     });
@@ -1913,11 +1922,9 @@
       if (tbody) {
         clearNode(tbody);
         tbody.appendChild(
-          el('tr', null, [
-            el('td', { colspan: '3', className: 'bp-loading-cell' }, [
-              el('span', { className: 'bp-spinner', 'aria-hidden': 'true' }),
-              'Searching enacted GAA 2020–2026 records…',
-            ]),
+          el('div', { className: 'bp-loading-cell' }, [
+            el('span', { className: 'bp-spinner', 'aria-hidden': 'true' }),
+            'Searching enacted GAA 2020–2026 records…',
           ])
         );
       }
@@ -1961,9 +1968,7 @@
       if (!append && tbody) {
         clearNode(tbody);
         tbody.appendChild(
-          el('tr', null, [
-            el('td', { colspan: '3', className: 'bp-loading-cell', textContent: 'Could not load GAA data. Use "Try Again" above.' }),
-          ])
+          el('div', { className: 'bp-loading-cell', textContent: 'Could not load GAA data. Use "Try Again" above.' })
         );
       }
     } finally {

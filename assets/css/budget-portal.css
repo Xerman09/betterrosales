@@ -795,6 +795,25 @@
   border: 1px solid #c81e2b;
 }
 
+.bp-ledger-tag--gaa {
+  background: #0032a0;
+  color: #ffffff;
+  border: 1px solid #0032a0;
+}
+
+.bp-ledger-row--static {
+  cursor: default;
+}
+
+.bp-ledger-row--static:hover {
+  box-shadow: none;
+  background: #fafcff;
+}
+
+.bp-ledger-row--static:hover .bp-ledger-title {
+  color: #0f172a;
+}
+
 .bp-ledger-tag--status {
   background: #ffffff;
   color: #334155;
