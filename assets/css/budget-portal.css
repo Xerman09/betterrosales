@@ -20,8 +20,16 @@
 }
 
 .bp-main .breadcrumbs {
-  flex-wrap: wrap;
+  display: flex;
+  flex-wrap: wrap !important;
+  white-space: normal !important;
+  overflow: visible !important;
   row-gap: 0.25rem;
+}
+
+.bp-main .breadcrumbs a,
+.bp-main .breadcrumbs span {
+  white-space: normal;
 }
 
 .bp-nowrap {
